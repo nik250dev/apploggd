@@ -256698,6 +256698,10 @@
       {
         "distributor": "xbox",
         "id": "9PMZB1CF7F90"
+      },
+      {
+        "distributor": "google_play",
+        "id": "com.newstargames.newstargp"
       }
     ],
     "id_igdb": "258418",
