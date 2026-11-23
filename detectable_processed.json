@@ -68,12 +68,7 @@
     ],
     "executables": [
       {
-        "name": "_retail_/wow.exe",
-        "os": "win32",
-        "is_launcher": false
-      },
-      {
-        "name": "_ptr_/wow-64.exe",
+        "name": "_ptr_/wow.exe",
         "os": "win32",
         "is_launcher": false
       },
@@ -88,12 +83,7 @@
         "is_launcher": false
       },
       {
-        "name": "_ptr_/wow.exe",
-        "os": "win32",
-        "is_launcher": false
-      },
-      {
-        "name": "_beta_/wow-64.exe",
+        "name": "_ptr_/wow-64.exe",
         "os": "win32",
         "is_launcher": false
       },
@@ -101,14 +91,19 @@
         "name": "_beta_/wow.exe",
         "os": "win32",
         "is_launcher": false
-      }
-    ],
-    "third_party_skus": [
+      },
       {
-        "distributor": "battlenet",
-        "id": null
+        "name": "_retail_/wow.exe",
+        "os": "win32",
+        "is_launcher": false
+      },
+      {
+        "name": "_beta_/wow-64.exe",
+        "os": "win32",
+        "is_launcher": false
       }
     ],
+    "third_party_skus": [],
     "id_igdb": "123",
     "cover": "co2l7z",
     "artwork": [
@@ -122,21 +117,17 @@
     "aliases": [],
     "executables": [
       {
-        "name": "hearthstone.exe",
-        "os": "win32",
+        "name": "hearthstone.app",
+        "os": "darwin",
         "is_launcher": false
       },
       {
-        "name": "hearthstone.app",
-        "os": "darwin",
+        "name": "hearthstone.exe",
+        "os": "win32",
         "is_launcher": false
       }
     ],
     "third_party_skus": [
-      {
-        "distributor": "battlenet",
-        "id": null
-      },
       {
         "distributor": "google_play",
         "id": "com.blizzard.wtcg.hearthstone"
@@ -354,7 +345,12 @@
     "aliases": [],
     "executables": [
       {
-        "name": "heroes of the storm.exe",
+        "name": "heroesofthestorm.exe",
+        "os": "win32",
+        "is_launcher": false
+      },
+      {
+        "name": "heroesofthestorm_x64.exe",
         "os": "win32",
         "is_launcher": false
       },
@@ -364,22 +360,12 @@
         "is_launcher": false
       },
       {
-        "name": "heroesofthestorm_x64.exe",
-        "os": "win32",
-        "is_launcher": false
-      },
-      {
-        "name": "heroesofthestorm.exe",
+        "name": "heroes of the storm.exe",
         "os": "win32",
         "is_launcher": false
       }
     ],
-    "third_party_skus": [
-      {
-        "distributor": "battlenet",
-        "id": null
-      }
-    ],
+    "third_party_skus": [],
     "id_igdb": "7313",
     "cover": "co9sx0",
     "artwork": [
@@ -1553,10 +1539,15 @@
     "id": "358425751197974528",
     "name": "Diablo III",
     "aliases": [
-      "디아블로 III",
-      "Diablo 3"
+      "Diablo 3",
+      "디아블로 III"
     ],
     "executables": [
+      {
+        "name": "diablo iii.exe",
+        "os": "win32",
+        "is_launcher": false
+      },
       {
         "name": "diablo iii64.exe",
         "os": "win32",
@@ -1566,21 +1557,12 @@
         "name": "diablo iii.app",
         "os": "darwin",
         "is_launcher": false
-      },
-      {
-        "name": "diablo iii.exe",
-        "os": "win32",
-        "is_launcher": false
       }
     ],
     "third_party_skus": [
       {
         "distributor": "battlenet",
         "id": "D3"
-      },
-      {
-        "distributor": "battlenet",
-        "id": null
       }
     ],
     "id_igdb": "120",
@@ -1592,13 +1574,13 @@
     "id": "358425800766128128",
     "name": "StarCraft II: Battle Chest",
     "aliases": [
-      "Starcraft II",
-      "Starcraft 2"
+      "Starcraft 2",
+      "Starcraft II"
     ],
     "executables": [
       {
-        "name": "sc2.app",
-        "os": "darwin",
+        "name": "sc2_x64.exe",
+        "os": "win32",
         "is_launcher": false
       },
       {
@@ -1607,8 +1589,8 @@
         "is_launcher": false
       },
       {
-        "name": "sc2_x64.exe",
-        "os": "win32",
+        "name": "sc2.app",
+        "os": "darwin",
         "is_launcher": false
       },
       {
@@ -1617,12 +1599,7 @@
         "is_launcher": false
       }
     ],
-    "third_party_skus": [
-      {
-        "distributor": "battlenet",
-        "id": null
-      }
-    ],
+    "third_party_skus": [],
     "id_igdb": "136312",
     "cover": "co2upp",
     "artwork": null,
@@ -1674,20 +1651,32 @@
     "aliases": [],
     "executables": [
       {
-        "name": "thedivision.exe",
+        "name": "the division.exe",
         "os": "win32",
         "is_launcher": false
       },
       {
-        "name": "the division.exe",
+        "name": "thedivision.exe",
         "os": "win32",
         "is_launcher": false
       }
     ],
     "third_party_skus": [
       {
-        "distributor": "epic",
-        "id": "03ECCA4E19A9483AA05B3D99948C43CE"
+        "distributor": "xbox",
+        "id": "BP9JL0BT2QQ0"
+      },
+      {
+        "distributor": "xbox",
+        "id": "BRGPD72KHM3Q"
+      },
+      {
+        "distributor": "xbox",
+        "id": "C1BJP5P7HVFG"
+      },
+      {
+        "distributor": "uplay",
+        "id": "568"
       },
       {
         "distributor": "steam",
@@ -1695,27 +1684,11 @@
       },
       {
         "distributor": "xbox",
-        "id": "C1BJP5P7HVFG"
-      },
-      {
-        "distributor": "xbox",
-        "id": "BP9JL0BT2QQ0"
-      },
-      {
-        "distributor": "uplay",
-        "id": null
-      },
-      {
-        "distributor": "xbox",
         "id": "9NDJPHS21XXG"
       },
       {
-        "distributor": "xbox",
-        "id": "BRGPD72KHM3Q"
-      },
-      {
-        "distributor": "uplay",
-        "id": "568"
+        "distributor": "epic",
+        "id": "03ECCA4E19A9483AA05B3D99948C43CE"
       }
     ],
     "id_igdb": "2114",
@@ -2091,20 +2064,16 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "xbox",
-        "id": "BX3JNK07Z6QK"
-      },
-      {
         "distributor": "steam",
         "id": "13435"
       },
       {
-        "distributor": "gog",
-        "id": ""
-      },
-      {
         "distributor": "steam",
         "id": "22380"
+      },
+      {
+        "distributor": "xbox",
+        "id": "BX3JNK07Z6QK"
       },
       {
         "distributor": "epic",
@@ -2833,12 +2802,7 @@
         "is_launcher": false
       }
     ],
-    "third_party_skus": [
-      {
-        "distributor": "battlenet",
-        "id": null
-      }
-    ],
+    "third_party_skus": [],
     "id_igdb": "230",
     "cover": "co9n6m",
     "artwork": null,
@@ -7338,20 +7302,16 @@
     ],
     "third_party_skus": [
       {
+        "distributor": "steam",
+        "id": "305620"
+      },
+      {
         "distributor": "xbox",
         "id": "C41ZDFQ82M1G"
       },
       {
         "distributor": "xbox",
         "id": "9NFKN56ZBMR0"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
-      },
-      {
-        "distributor": "steam",
-        "id": "305620"
       },
       {
         "distributor": "epic",
@@ -8370,12 +8330,12 @@
     ],
     "executables": [
       {
-        "name": "warcraft iii/frozen throne.exe",
+        "name": "wc3.exe",
         "os": "win32",
         "is_launcher": false
       },
       {
-        "name": "wc3.exe",
+        "name": "war3.exe",
         "os": "win32",
         "is_launcher": false
       },
@@ -8385,22 +8345,17 @@
         "is_launcher": false
       },
       {
-        "name": "war3.exe",
+        "name": "warcraft iii.exe",
         "os": "win32",
         "is_launcher": false
       },
       {
-        "name": "warcraft iii.exe",
+        "name": "warcraft iii/frozen throne.exe",
         "os": "win32",
         "is_launcher": false
       }
     ],
-    "third_party_skus": [
-      {
-        "distributor": "battlenet",
-        "id": ""
-      }
-    ],
+    "third_party_skus": [],
     "id_igdb": "132",
     "cover": "co1xuq",
     "artwork": null,
@@ -8949,8 +8904,8 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "steam",
-        "id": null
+        "distributor": "uplay",
+        "id": "569"
       },
       {
         "distributor": "xbox",
@@ -8958,23 +8913,7 @@
       },
       {
         "distributor": "xbox",
-        "id": "9P49M8J94DQM"
-      },
-      {
-        "distributor": "xbox",
-        "id": "9P1GVKM7MWJC"
-      },
-      {
-        "distributor": "xbox",
-        "id": "9P82LXD5RH31"
-      },
-      {
-        "distributor": "steam",
-        "id": "304390"
-      },
-      {
-        "distributor": "xbox",
-        "id": "C3HQKX3B35PD"
+        "id": "9PDWSL3BZ6WS"
       },
       {
         "distributor": "epic",
@@ -8982,11 +8921,23 @@
       },
       {
         "distributor": "xbox",
-        "id": "9PDWSL3BZ6WS"
+        "id": "C3HQKX3B35PD"
       },
       {
-        "distributor": "uplay",
-        "id": "569"
+        "distributor": "xbox",
+        "id": "9P82LXD5RH31"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P1GVKM7MWJC"
+      },
+      {
+        "distributor": "steam",
+        "id": "304390"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P49M8J94DQM"
       }
     ],
     "id_igdb": "11162",
@@ -9989,10 +9940,6 @@
       {
         "distributor": "epic",
         "id": "WEAVER"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "11719",
@@ -10141,12 +10088,7 @@
         "is_launcher": false
       }
     ],
-    "third_party_skus": [
-      {
-        "distributor": "gog",
-        "id": ""
-      }
-    ],
+    "third_party_skus": [],
     "id_igdb": "7444",
     "cover": "cobaa7",
     "artwork": [
@@ -10645,10 +10587,6 @@
       {
         "distributor": "steam",
         "id": "9480"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "826",
@@ -13426,10 +13364,6 @@
       }
     ],
     "third_party_skus": [
-      {
-        "distributor": "gog",
-        "id": ""
-      },
       {
         "distributor": "steam",
         "id": "282400"
@@ -16571,12 +16505,7 @@
         "is_launcher": false
       }
     ],
-    "third_party_skus": [
-      {
-        "distributor": "battlenet",
-        "id": ""
-      }
-    ],
+    "third_party_skus": [],
     "cover": null,
     "artwork": null,
     "url": null
@@ -30507,12 +30436,7 @@
         "is_launcher": false
       }
     ],
-    "third_party_skus": [
-      {
-        "distributor": "gog",
-        "id": ""
-      }
-    ],
+    "third_party_skus": [],
     "id_igdb": "27832",
     "cover": "co2lgw",
     "artwork": [
@@ -31372,16 +31296,12 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "battlenet",
-        "id": ""
+        "distributor": "xbox",
+        "id": "C0JGM6GN04BV"
       },
       {
         "distributor": "xbox",
         "id": "C19N0723PHFL"
-      },
-      {
-        "distributor": "xbox",
-        "id": "C0JGM6GN04BV"
       }
     ],
     "id_igdb": "83727",
@@ -32078,6 +31998,11 @@
         "is_launcher": false
       },
       {
+        "name": "hoi3game.exe",
+        "os": "win32",
+        "is_launcher": false
+      },
+      {
         "name": "hoi3_tfh.exe",
         "os": "win32",
         "is_launcher": false
@@ -32086,18 +32011,9 @@
         "name": "hoi3.exe",
         "os": "win32",
         "is_launcher": false
-      },
-      {
-        "name": "hoi3game.exe",
-        "os": "win32",
-        "is_launcher": false
       }
     ],
     "third_party_skus": [
-      {
-        "distributor": "gog",
-        "id": ""
-      },
       {
         "distributor": "steam",
         "id": "25890"
@@ -32123,16 +32039,12 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "gog",
-        "id": ""
+        "distributor": "steam",
+        "id": "73230"
       },
       {
         "distributor": "steam",
         "id": "25990"
-      },
-      {
-        "distributor": "steam",
-        "id": "73230"
       }
     ],
     "id_igdb": "24528",
@@ -32187,16 +32099,12 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "steam",
-        "id": "41500"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
-      },
-      {
         "distributor": "epic",
         "id": "D0230EF21B1F4EF29AEC0D49946912FC"
+      },
+      {
+        "distributor": "steam",
+        "id": "41500"
       }
     ],
     "id_igdb": "2480",
@@ -33088,10 +32996,6 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "gog",
-        "id": ""
-      },
-      {
         "distributor": "steam",
         "id": "397270"
       }
@@ -33246,10 +33150,6 @@
       {
         "distributor": "steam",
         "id": "40400"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "7720",
@@ -33272,16 +33172,12 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "steam",
-        "id": "202750"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
-      },
-      {
         "distributor": "epic",
         "id": "4D2A12AFF0484D699B1806AB104D259B"
+      },
+      {
+        "distributor": "steam",
+        "id": "202750"
       }
     ],
     "id_igdb": "2602",
@@ -33426,19 +33322,15 @@
     "third_party_skus": [
       {
         "distributor": "steam",
-        "id": "33250"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
-      },
-      {
-        "distributor": "steam",
         "id": "33210"
       },
       {
         "distributor": "uplay",
         "id": "89"
+      },
+      {
+        "distributor": "steam",
+        "id": "33250"
       }
     ],
     "id_igdb": "662",
@@ -33463,20 +33355,16 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "epic",
-        "id": "CBBB7E8728A3476F97E44F3856C3CB13"
-      },
-      {
-        "distributor": "uplay",
-        "id": null
-      },
-      {
         "distributor": "steam",
         "id": "375910"
       },
       {
         "distributor": "uplay",
         "id": "1253"
+      },
+      {
+        "distributor": "epic",
+        "id": "CBBB7E8728A3476F97E44F3856C3CB13"
       }
     ],
     "id_igdb": "11205",
@@ -33571,10 +33459,6 @@
       {
         "distributor": "steam",
         "id": "283680"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "8356",
@@ -33794,10 +33678,6 @@
       {
         "distributor": "steam",
         "id": "358310"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "8490",
@@ -33918,10 +33798,6 @@
       {
         "distributor": "steam",
         "id": "26800"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "2853",
@@ -34182,12 +34058,7 @@
         "is_launcher": false
       }
     ],
-    "third_party_skus": [
-      {
-        "distributor": "gog",
-        "id": ""
-      }
-    ],
+    "third_party_skus": [],
     "id_igdb": "636",
     "cover": "co1zuh",
     "artwork": null,
@@ -34320,20 +34191,20 @@
     "aliases": [],
     "executables": [
       {
-        "name": "csdsteambuild.exe",
+        "name": "csdgogbuild.exe",
         "os": "win32",
         "is_launcher": false
       },
       {
-        "name": "csdgogbuild.exe",
+        "name": "csdsteambuild.exe",
         "os": "win32",
         "is_launcher": false
       }
     ],
     "third_party_skus": [
       {
-        "distributor": "gog",
-        "id": ""
+        "distributor": "steam",
+        "id": "247020"
       },
       {
         "distributor": "xbox",
@@ -34342,10 +34213,6 @@
       {
         "distributor": "google_play",
         "id": "net.vertigogaming.cookservedeliciousglp"
-      },
-      {
-        "distributor": "steam",
-        "id": "247020"
       }
     ],
     "id_igdb": "11238",
@@ -34396,24 +34263,20 @@
         "id": "9WZDNCRDMZDR"
       },
       {
-        "distributor": "gog",
-        "id": ""
+        "distributor": "epic",
+        "id": "04D22E276F144358875F1789BD49F135"
       },
       {
         "distributor": "xbox",
         "id": "C52GX7JZ5HR6"
       },
       {
-        "distributor": "steam",
-        "id": "262830"
-      },
-      {
         "distributor": "google_play",
         "id": "com.the10tons.crimsonland"
       },
       {
-        "distributor": "epic",
-        "id": "04D22E276F144358875F1789BD49F135"
+        "distributor": "steam",
+        "id": "262830"
       }
     ],
     "id_igdb": "7587",
@@ -34485,16 +34348,12 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "xbox",
-        "id": "9NB993S1TWSH"
-      },
-      {
         "distributor": "steam",
         "id": "17300"
       },
       {
-        "distributor": "gog",
-        "id": ""
+        "distributor": "xbox",
+        "id": "9NB993S1TWSH"
       }
     ],
     "id_igdb": "296",
@@ -34595,10 +34454,6 @@
       }
     ],
     "third_party_skus": [
-      {
-        "distributor": "gog",
-        "id": ""
-      },
       {
         "distributor": "steam",
         "id": "12330"
@@ -35088,10 +34943,6 @@
         "id": "com.devolver.downwell_rerelease"
       },
       {
-        "distributor": "gog",
-        "id": ""
-      },
-      {
         "distributor": "steam",
         "id": "360740"
       }
@@ -35318,10 +35169,6 @@
       {
         "distributor": "steam",
         "id": "236090"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "2130",
@@ -35422,10 +35269,6 @@
       {
         "distributor": "google_play",
         "id": "com.playdigious.evoland2"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "11798",
@@ -35855,25 +35698,17 @@
     ],
     "executables": [
       {
-        "name": "fran bow/fran bow.exe",
+        "name": "fran bow.exe",
         "os": "win32",
         "is_launcher": false
       },
       {
-        "name": "fran bow.exe",
+        "name": "fran bow/fran bow.exe",
         "os": "win32",
         "is_launcher": false
       }
     ],
     "third_party_skus": [
-      {
-        "distributor": "gog",
-        "id": ""
-      },
-      {
-        "distributor": "google_play",
-        "id": "com.KillmondayGamesAB.FranBow"
-      },
       {
         "distributor": "steam",
         "id": "362680"
@@ -35881,6 +35716,10 @@
       {
         "distributor": "xbox",
         "id": "9N3NCMM6NK7S"
+      },
+      {
+        "distributor": "google_play",
+        "id": "com.KillmondayGamesAB.FranBow"
       }
     ],
     "id_igdb": "11821",
@@ -35902,10 +35741,6 @@
       }
     ],
     "third_party_skus": [
-      {
-        "distributor": "gog",
-        "id": ""
-      },
       {
         "distributor": "steam",
         "id": "248310"
@@ -36245,20 +36080,16 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "xbox",
-        "id": "BVF0R0WZZW1Q"
+        "distributor": "steam",
+        "id": "266510"
       },
       {
         "distributor": "xbox",
         "id": "BP41KKZCBLZT"
       },
       {
-        "distributor": "gog",
-        "id": ""
-      },
-      {
-        "distributor": "steam",
-        "id": "266510"
+        "distributor": "xbox",
+        "id": "BVF0R0WZZW1Q"
       }
     ],
     "id_igdb": "9101",
@@ -36281,10 +36112,6 @@
       }
     ],
     "third_party_skus": [
-      {
-        "distributor": "gog",
-        "id": ""
-      },
       {
         "distributor": "steam",
         "id": "307670"
@@ -36341,10 +36168,6 @@
       {
         "distributor": "steam",
         "id": "310080"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "8874",
@@ -36600,10 +36423,6 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "gog",
-        "id": ""
-      },
-      {
         "distributor": "steam",
         "id": "219830"
       }
@@ -36837,16 +36656,12 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "gog",
-        "id": ""
+        "distributor": "xbox",
+        "id": "9PM1C5M5W8FM"
       },
       {
         "distributor": "steam",
         "id": "251990"
-      },
-      {
-        "distributor": "xbox",
-        "id": "9PM1C5M5W8FM"
       }
     ],
     "id_igdb": "9722",
@@ -36901,10 +36716,6 @@
       {
         "distributor": "steam",
         "id": "252110"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "12520",
@@ -37667,10 +37478,6 @@
       {
         "distributor": "steam",
         "id": "248860"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "8756",
@@ -38422,10 +38229,6 @@
       {
         "distributor": "steam",
         "id": "15060"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "843",
@@ -39157,16 +38960,12 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "steam",
-        "id": "204630"
-      },
-      {
         "distributor": "google_play",
         "id": "com.vblank.RCRDX"
       },
       {
-        "distributor": "gog",
-        "id": ""
+        "distributor": "steam",
+        "id": "204630"
       }
     ],
     "id_igdb": "15276",
@@ -39197,10 +38996,6 @@
       {
         "distributor": "steam",
         "id": "222730"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "5523",
@@ -39439,10 +39234,6 @@
       {
         "distributor": "steam",
         "id": "2500"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "9019",
@@ -39507,20 +39298,16 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "xbox",
-        "id": "C0MYPG5JQSN9"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
-      },
-      {
         "distributor": "steam",
         "id": "345820"
       },
       {
         "distributor": "xbox",
         "id": "BTQP8RRP1PKD"
+      },
+      {
+        "distributor": "xbox",
+        "id": "C0MYPG5JQSN9"
       }
     ],
     "id_igdb": "8430",
@@ -39570,16 +39357,12 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "google_play",
-        "id": "com.feralinteractive.railroads_android"
-      },
-      {
         "distributor": "steam",
         "id": "7600"
       },
       {
-        "distributor": "gog",
-        "id": ""
+        "distributor": "google_play",
+        "id": "com.feralinteractive.railroads_android"
       }
     ],
     "id_igdb": "10743",
@@ -39761,10 +39544,6 @@
       {
         "distributor": "steam",
         "id": "107200"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "2989",
@@ -39789,10 +39568,6 @@
       {
         "distributor": "steam",
         "id": "92800"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "8390",
@@ -39937,10 +39712,6 @@
       }
     ],
     "third_party_skus": [
-      {
-        "distributor": "gog",
-        "id": ""
-      },
       {
         "distributor": "steam",
         "id": "442780"
@@ -40275,20 +40046,16 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "steam",
-        "id": "330830"
-      },
-      {
         "distributor": "xbox",
         "id": "BV5623GKKLGV"
       },
       {
-        "distributor": "epic",
-        "id": "DA0FA474B1C04BFE8EE6C1F980285214"
+        "distributor": "steam",
+        "id": "330830"
       },
       {
-        "distributor": "gog",
-        "id": ""
+        "distributor": "epic",
+        "id": "DA0FA474B1C04BFE8EE6C1F980285214"
       }
     ],
     "id_igdb": "6707",
@@ -40313,10 +40080,6 @@
       {
         "distributor": "steam",
         "id": "259680"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "8796",
@@ -40540,12 +40303,12 @@
     ],
     "executables": [
       {
-        "name": "oblivion.exe",
+        "name": "oblivion/oblivion.exe",
         "os": "win32",
         "is_launcher": false
       },
       {
-        "name": "oblivion/oblivion.exe",
+        "name": "oblivion.exe",
         "os": "win32",
         "is_launcher": false
       },
@@ -40556,10 +40319,6 @@
       }
     ],
     "third_party_skus": [
-      {
-        "distributor": "gog",
-        "id": ""
-      },
       {
         "distributor": "xbox",
         "id": "C5K89TFLSV19"
@@ -40635,10 +40394,6 @@
       }
     ],
     "third_party_skus": [
-      {
-        "distributor": "gog",
-        "id": ""
-      },
       {
         "distributor": "steam",
         "id": "327310"
@@ -40825,16 +40580,12 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "gog",
-        "id": ""
+        "distributor": "steam",
+        "id": "400430"
       },
       {
         "distributor": "epic",
         "id": "F401D7E187E349138380D22E991B29CA"
-      },
-      {
-        "distributor": "steam",
-        "id": "400430"
       },
       {
         "distributor": "xbox",
@@ -40913,10 +40664,6 @@
       {
         "distributor": "steam",
         "id": "370360"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "22726",
@@ -41193,16 +40940,12 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "google_play",
-        "id": "com.spryfox.tripletown"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
-      },
-      {
         "distributor": "steam",
         "id": "209950"
+      },
+      {
+        "distributor": "google_play",
+        "id": "com.spryfox.tripletown"
       }
     ],
     "id_igdb": "14405",
@@ -41307,10 +41050,6 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "gog",
-        "id": ""
-      },
-      {
         "distributor": "steam",
         "id": "1510"
       }
@@ -41354,22 +41093,17 @@
     ],
     "executables": [
       {
-        "name": "warsow_x64.exe",
+        "name": "warsow_x86.exe",
         "os": "win32",
         "is_launcher": false
       },
       {
-        "name": "warsow_x86.exe",
+        "name": "warsow_x64.exe",
         "os": "win32",
         "is_launcher": false
       }
     ],
-    "third_party_skus": [
-      {
-        "distributor": "gog",
-        "id": ""
-      }
-    ],
+    "third_party_skus": [],
     "id_igdb": "11555",
     "cover": "co1no7",
     "artwork": [
@@ -41543,10 +41277,6 @@
       {
         "distributor": "steam",
         "id": "223830"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "8508",
@@ -42609,10 +42339,6 @@
       {
         "distributor": "steam",
         "id": "330390"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "21657",
@@ -42853,10 +42579,6 @@
       }
     ],
     "third_party_skus": [
-      {
-        "distributor": "gog",
-        "id": ""
-      },
       {
         "distributor": "steam",
         "id": "243970"
@@ -44651,10 +44373,6 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "gog",
-        "id": ""
-      },
-      {
         "distributor": "steam",
         "id": "251150"
       }
@@ -44935,20 +44653,16 @@
     ],
     "third_party_skus": [
       {
+        "distributor": "steam",
+        "id": "973760"
+      },
+      {
         "distributor": "xbox",
         "id": "C09LFD39HKLW"
       },
       {
         "distributor": "google_play",
         "id": "com.cdprojektred.gwentthronebreaker"
-      },
-      {
-        "distributor": "steam",
-        "id": "973760"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "107300",
@@ -57446,23 +57160,11 @@
     "third_party_skus": [
       {
         "distributor": "xbox",
-        "id": "9P7PFH4RMFZD"
+        "id": "9N41CR72ZVSL"
       },
       {
         "distributor": "steam",
         "id": "1985810"
-      },
-      {
-        "distributor": "battlenet",
-        "id": null
-      },
-      {
-        "distributor": "xbox",
-        "id": "9NPLRJ9CC870"
-      },
-      {
-        "distributor": "xbox",
-        "id": "9N41CR72ZVSL"
       },
       {
         "distributor": "xbox",
@@ -57470,11 +57172,19 @@
       },
       {
         "distributor": "xbox",
-        "id": "9MV5SG2QHX8W"
+        "id": "9NPLRJ9CC870"
       },
       {
         "distributor": "xbox",
         "id": "9NKRZ9PL3FJ4"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P7PFH4RMFZD"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9MV5SG2QHX8W"
       }
     ],
     "id_igdb": "137001",
@@ -60754,19 +60464,19 @@
     "third_party_skus": [
       {
         "distributor": "xbox",
-        "id": "9NQQ8B4PJR25"
+        "id": "9NW3D3NCCXD0"
       },
       {
         "distributor": "xbox",
-        "id": "9NW3D3NCCXD0"
+        "id": "9PHP6HF58MB5"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NQQ8B4PJR25"
       },
       {
         "distributor": "steam",
         "id": "1985820"
-      },
-      {
-        "distributor": "battlenet",
-        "id": null
       },
       {
         "distributor": "xbox",
@@ -60779,10 +60489,6 @@
       {
         "distributor": "xbox",
         "id": "9N0SNSC9PK4D"
-      },
-      {
-        "distributor": "xbox",
-        "id": "9PHP6HF58MB5"
       }
     ],
     "id_igdb": "165067",
@@ -70675,10 +70381,6 @@
       }
     ],
     "third_party_skus": [
-      {
-        "distributor": "battlenet",
-        "id": null
-      },
       {
         "distributor": "google_play",
         "id": "com.blizzard.diablo.immortal"
@@ -139764,10 +139466,6 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "microsoft",
-        "id": ""
-      },
-      {
         "distributor": "xbox",
         "id": "9P8CP1L72JXS"
       }
@@ -150022,15 +149720,11 @@
     "third_party_skus": [
       {
         "distributor": "xbox",
-        "id": "9N2CTV36Z5S6"
-      },
-      {
-        "distributor": "battlenet",
-        "id": ""
+        "id": "BP0R26GR9ZHH"
       },
       {
         "distributor": "xbox",
-        "id": "BP0R26GR9ZHH"
+        "id": "9N2CTV36Z5S6"
       }
     ],
     "id_igdb": "95062",
@@ -175951,7 +175645,7 @@
     ],
     "executables": [
       {
-        "name": "tanki online — копия/tanki online.exe",
+        "name": "gtanki online.exe",
         "os": "win32",
         "is_launcher": false
       },
@@ -175966,7 +175660,7 @@
         "is_launcher": false
       },
       {
-        "name": "common/tanki online.exe",
+        "name": "backup/tanki online.exe",
         "os": "win32",
         "is_launcher": false
       },
@@ -175976,12 +175670,7 @@
         "is_launcher": false
       },
       {
-        "name": "gtanki online.exe",
-        "os": "win32",
-        "is_launcher": false
-      },
-      {
-        "name": "backup/tanki online.exe",
+        "name": "tanki online/tankionline.exe",
         "os": "win32",
         "is_launcher": false
       },
@@ -175991,23 +175680,24 @@
         "is_launcher": false
       },
       {
-        "name": "tanki online/tankionline.exe",
+        "name": "tanki online — копия/tanki online.exe",
+        "os": "win32",
+        "is_launcher": false
+      },
+      {
+        "name": "common/tanki online.exe",
         "os": "win32",
         "is_launcher": false
       }
     ],
     "third_party_skus": [
       {
-        "distributor": "steam",
-        "id": "562010"
-      },
-      {
-        "distributor": "steam",
-        "id": null
-      },
-      {
         "distributor": "google_play",
         "id": "com.tankionline.mobile.production"
+      },
+      {
+        "distributor": "steam",
+        "id": "562010"
       }
     ],
     "id_igdb": "23614",
@@ -229213,11 +228903,15 @@
     "third_party_skus": [
       {
         "distributor": "xbox",
+        "id": "9PF528M6CRHQ"
+      },
+      {
+        "distributor": "xbox",
         "id": "9MZ1RZTJTZKB"
       },
       {
-        "distributor": "steam",
-        "id": "2933620"
+        "distributor": "xbox",
+        "id": "9P4RL1XBDMSN"
       },
       {
         "distributor": "xbox",
@@ -229225,27 +228919,19 @@
       },
       {
         "distributor": "xbox",
-        "id": "9P22THR57FV7"
+        "id": "9PNCL2R6G8D0"
       },
       {
         "distributor": "xbox",
         "id": "9PNKSTGVNPJH"
       },
       {
-        "distributor": "battlenet",
-        "id": ""
+        "distributor": "xbox",
+        "id": "9P22THR57FV7"
       },
       {
-        "distributor": "xbox",
-        "id": "9PF528M6CRHQ"
-      },
-      {
-        "distributor": "xbox",
-        "id": "9PNCL2R6G8D0"
-      },
-      {
-        "distributor": "xbox",
-        "id": "9P4RL1XBDMSN"
+        "distributor": "steam",
+        "id": "2933620"
       }
     ],
     "id_igdb": "302156",
@@ -248258,20 +247944,16 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "microsoft",
-        "id": ""
-      },
-      {
         "distributor": "steam",
         "id": "2623190"
       },
       {
         "distributor": "xbox",
-        "id": "9NF62X1QH3CM"
+        "id": "9NQR437K7PQH"
       },
       {
         "distributor": "xbox",
-        "id": "9NQR437K7PQH"
+        "id": "9NF62X1QH3CM"
       }
     ],
     "id_igdb": "267306",
@@ -261617,21 +261299,17 @@
     ],
     "executables": [
       {
-        "name": "wingdk/grounded2-wingdk-shipping.exe",
+        "name": "wingrts/grounded2-wingrts-shipping.exe",
         "os": "win32",
         "is_launcher": false
       },
       {
-        "name": "wingrts/grounded2-wingrts-shipping.exe",
+        "name": "wingdk/grounded2-wingdk-shipping.exe",
         "os": "win32",
         "is_launcher": false
       }
     ],
     "third_party_skus": [
-      {
-        "distributor": "microsoft",
-        "id": ""
-      },
       {
         "distributor": "steam",
         "id": "2661300"
@@ -263224,16 +262902,12 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "xbox",
-        "id": "BVVP3LXMLP85"
-      },
-      {
         "distributor": "steam",
         "id": "107100"
       },
       {
-        "distributor": "gog",
-        "id": ""
+        "distributor": "xbox",
+        "id": "BVVP3LXMLP85"
       }
     ],
     "id_igdb": "1983",
@@ -264353,10 +264027,6 @@
         "id": "301970"
       },
       {
-        "distributor": "gog",
-        "id": ""
-      },
-      {
         "distributor": "xbox",
         "id": "BPJPX9FHSBXF"
       }
@@ -264626,20 +264296,16 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "gog",
-        "id": null
-      },
-      {
         "distributor": "google_play",
         "id": "com.cdprojektred.gwent"
       },
       {
-        "distributor": "steam",
-        "id": "1284410"
-      },
-      {
         "distributor": "xbox",
         "id": "9NBLGGH51QT4"
+      },
+      {
+        "distributor": "steam",
+        "id": "1284410"
       }
     ],
     "id_igdb": "19474",
@@ -264994,10 +264660,6 @@
       }
     ],
     "third_party_skus": [
-      {
-        "distributor": "gog",
-        "id": null
-      },
       {
         "distributor": "steam",
         "id": "286000"
@@ -265354,16 +265016,12 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "steam",
-        "id": "606800"
-      },
-      {
         "distributor": "xbox",
         "id": "9N43WGRSM8NX"
       },
       {
-        "distributor": "gog",
-        "id": ""
+        "distributor": "steam",
+        "id": "606800"
       }
     ],
     "id_igdb": "29173",
@@ -266053,10 +265711,6 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "gog",
-        "id": ""
-      },
-      {
         "distributor": "steam",
         "id": "314660"
       },
@@ -266086,19 +265740,15 @@
     "third_party_skus": [
       {
         "distributor": "xbox",
+        "id": "C308TKBJMZ8W"
+      },
+      {
+        "distributor": "xbox",
         "id": "9MXJ7J5QVTWK"
       },
       {
         "distributor": "steam",
         "id": "485460"
-      },
-      {
-        "distributor": "xbox",
-        "id": "C308TKBJMZ8W"
-      },
-      {
-        "distributor": "gog",
-        "id": ""
       }
     ],
     "id_igdb": "26940",
@@ -268343,8 +267993,8 @@
     "id": "1402418073365119047",
     "name": "Call of Duty: Modern Warfare",
     "aliases": [
-      "Call of Duty: Modern Warfare",
-      "Call of Duty Modern Warfare"
+      "Call of Duty Modern Warfare",
+      "Call of Duty: Modern Warfare"
     ],
     "executables": [
       {
@@ -268356,11 +268006,7 @@
     "third_party_skus": [
       {
         "distributor": "xbox",
-        "id": "9NVQBQ3F6W9W"
-      },
-      {
-        "distributor": "battlenet",
-        "id": null
+        "id": "C5910MG77GD8"
       },
       {
         "distributor": "steam",
@@ -268372,7 +268018,7 @@
       },
       {
         "distributor": "xbox",
-        "id": "C5910MG77GD8"
+        "id": "9NVQBQ3F6W9W"
       },
       {
         "distributor": "xbox",
@@ -268846,10 +268492,6 @@
       {
         "distributor": "steam",
         "id": "70300"
-      },
-      {
-        "distributor": "steam",
-        "id": null
       },
       {
         "distributor": "google_play",
@@ -270194,7 +269836,7 @@
     ],
     "executables": [
       {
-        "name": "content/minecraft.exe",
+        "name": ">javaw.exe",
         "os": "win32",
         "is_launcher": false
       },
@@ -270209,32 +269851,28 @@
         "is_launcher": false
       },
       {
-        "name": "minecraft/runtime/jre-x64/1.8.0_25/bin/javaw.exe",
+        "name": "content/minecraft.exe",
         "os": "win32",
         "is_launcher": false
       },
       {
-        "name": ">javaw.exe",
+        "name": "minecraft/runtime/jre-x64/1.8.0_25/bin/javaw.exe",
         "os": "win32",
         "is_launcher": false
       }
     ],
     "third_party_skus": [
       {
-        "distributor": "xbox",
-        "id": "9NBLGGH2JHXJ"
-      },
-      {
-        "distributor": "microsoft",
-        "id": ""
-      },
-      {
-        "distributor": "xbox",
-        "id": "BT6HNJH658C6"
+        "distributor": "google_play",
+        "id": "com.mojang.minecraftpe"
       },
       {
         "distributor": "xbox",
         "id": "9PGW18NPBZV5"
+      },
+      {
+        "distributor": "xbox",
+        "id": "BT6HNJH658C6"
       },
       {
         "distributor": "xbox",
@@ -270249,8 +269887,8 @@
         "id": "9NBLGGH537BL"
       },
       {
-        "distributor": "google_play",
-        "id": "com.mojang.minecraftpe"
+        "distributor": "xbox",
+        "id": "9NBLGGH2JHXJ"
       }
     ],
     "id_igdb": "135400",
@@ -270617,28 +270255,24 @@
     ],
     "executables": [
       {
-        "name": "bloons td battles/battles-win.exe",
+        "name": "battles-win.exe",
         "os": "win32",
         "is_launcher": false
       },
       {
-        "name": "battles-win.exe",
+        "name": "bloons td battles/battles-win.exe",
         "os": "win32",
         "is_launcher": false
       }
     ],
     "third_party_skus": [
       {
-        "distributor": "steam",
-        "id": "444640"
-      },
-      {
-        "distributor": "steam",
-        "id": null
-      },
-      {
         "distributor": "google_play",
         "id": "com.ninjakiwi.bloonstdbattles"
+      },
+      {
+        "distributor": "steam",
+        "id": "444640"
       }
     ],
     "id_igdb": "33501",
@@ -547757,5 +547391,131 @@
       "ar260r"
     ],
     "url": "professor-layton-and-the-new-world-of-steam"
+  },
+  {
+    "id": "1574274256852877412",
+    "name": "Nekopara Sekai Connect",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "120434",
+    "cover": "cobxi4",
+    "artwork": [
+      "ar5pzp",
+      "ar5jnp"
+    ],
+    "url": "nekopara-sekai-connect"
+  },
+  {
+    "id": "1574274281276440636",
+    "name": "Furniture Restoration Simulator: Garage Edition",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "373908",
+    "cover": "cod51u",
+    "artwork": [
+      "ar4haa"
+    ],
+    "url": "furniture-restoration-simulator-garage-edition"
+  },
+  {
+    "id": "1574274308015128766",
+    "name": "Internet Cafe 98",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "412441",
+    "cover": "cocmn7",
+    "artwork": [
+      "ar6dw4",
+      "ar6k78"
+    ],
+    "url": "internet-cafe-98"
+  },
+  {
+    "id": "1574274332388106251",
+    "name": "Heroes of Might and Magic III: Remake",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "414996",
+    "cover": "cocrjh",
+    "artwork": [
+      "ar6hnt"
+    ],
+    "url": "heroes-of-might-and-magic-iii-remake"
+  },
+  {
+    "id": "1574274340667531376",
+    "name": "Digbound",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1574274377904685076",
+    "name": "The Cozy Board Game Shop: Tidy Up",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "426663",
+    "cover": "cod9bk",
+    "artwork": [
+      "ar6x4q"
+    ],
+    "url": "the-cozy-board-game-shop-tidy-up"
+  },
+  {
+    "id": "1574274384175177864",
+    "name": "A Game About Breaking a Wall",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "429034",
+    "cover": "codcg6",
+    "artwork": [
+      "ar72uf"
+    ],
+    "url": "a-game-about-breaking-a-wall"
+  },
+  {
+    "id": "1574274413002756226",
+    "name": "Escape the Walls",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "426483",
+    "cover": "cod93t",
+    "artwork": [
+      "ar6wv6"
+    ],
+    "url": "escape-the-walls"
+  },
+  {
+    "id": "1574274416492158997",
+    "name": "Moonkey",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1574274422817423513",
+    "name": "DataCenter Tycoon",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
   }
 ]
