@@ -536196,7 +536196,7 @@
   },
   {
     "id": "1562315215683592292",
-    "name": "FAKE ME",
+    "name": "Fake Me",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -547397,7 +547397,12 @@
     "name": "Nekopara Sekai Connect",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4437450"
+      }
+    ],
     "id_igdb": "120434",
     "cover": "cobxi4",
     "artwork": [
@@ -547411,7 +547416,12 @@
     "name": "Furniture Restoration Simulator: Garage Edition",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3859070"
+      }
+    ],
     "id_igdb": "373908",
     "cover": "cod51u",
     "artwork": [
@@ -547424,7 +547434,12 @@
     "name": "Internet Cafe 98",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4224490"
+      }
+    ],
     "id_igdb": "412441",
     "cover": "cocmn7",
     "artwork": [
@@ -547435,10 +547450,23 @@
   },
   {
     "id": "1574274332388106251",
-    "name": "Heroes of Might and Magic III: Remake",
+    "name": "Heroes of Might and Magic III Remake",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "xbox",
+        "id": "9NR73L60LGX3"
+      },
+      {
+        "distributor": "steam",
+        "id": "3809850"
+      },
+      {
+        "distributor": "epic",
+        "id": "1FD63C5265AF4C119AC87A5580EA8491"
+      }
+    ],
     "id_igdb": "414996",
     "cover": "cocrjh",
     "artwork": [
@@ -547451,7 +547479,12 @@
     "name": "Digbound",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5130880"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -547462,7 +547495,12 @@
     "name": "The Cozy Board Game Shop: Tidy Up",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5404460"
+      }
+    ],
     "id_igdb": "426663",
     "cover": "cod9bk",
     "artwork": [
@@ -547475,7 +547513,12 @@
     "name": "A Game About Breaking a Wall",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5360930"
+      }
+    ],
     "id_igdb": "429034",
     "cover": "codcg6",
     "artwork": [
@@ -547488,7 +547531,12 @@
     "name": "Escape the Walls",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5450560"
+      }
+    ],
     "id_igdb": "426483",
     "cover": "cod93t",
     "artwork": [
@@ -547501,7 +547549,12 @@
     "name": "Moonkey",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5465130"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -547512,7 +547565,12 @@
     "name": "DataCenter Tycoon",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5458740"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -547523,7 +547581,12 @@
     "name": "Astral Hunter: Homebound",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3540610"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -547534,7 +547597,12 @@
     "name": "Automon",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "1822710"
+      }
+    ],
     "id_igdb": "192226",
     "cover": "co5aau",
     "artwork": [
@@ -547547,7 +547615,12 @@
     "name": "Kill Your Darlings",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3824760"
+      }
+    ],
     "id_igdb": "352718",
     "cover": "coa2t2",
     "artwork": [
@@ -547561,7 +547634,12 @@
     "name": "Cinderwake",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4142730"
+      }
+    ],
     "id_igdb": "429430",
     "cover": "coddfp",
     "artwork": [
@@ -547571,10 +547649,15 @@
   },
   {
     "id": "1574636106375241749",
-    "name": "MAW",
+    "name": "Maw",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3273860"
+      }
+    ],
     "id_igdb": "353975",
     "cover": "cod58l",
     "artwork": null,
@@ -547585,7 +547668,12 @@
     "name": "Bodycam 1997",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3824510"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -547596,7 +547684,12 @@
     "name": "END US",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4178540"
+      }
+    ],
     "id_igdb": "115033",
     "cover": "co1j5e",
     "artwork": null,
@@ -547607,7 +547700,12 @@
     "name": "Cardaire: Eternal Aces",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4077320"
+      }
+    ],
     "id_igdb": "378441",
     "cover": "ar5qnc",
     "artwork": [
@@ -547621,7 +547719,12 @@
     "name": "Grand Theft Timeline",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4928450"
+      }
+    ],
     "id_igdb": "410456",
     "cover": "cocjcm",
     "artwork": [
@@ -547634,7 +547737,12 @@
     "name": "Sardoinky",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4778330"
+      }
+    ],
     "id_igdb": "430904",
     "cover": "codfb5",
     "artwork": [
@@ -547647,7 +547755,12 @@
     "name": "Pinata Smash: Incremental Circus",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4918810"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -547658,7 +547771,12 @@
     "name": "Re2 I Rise Alone",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3816120"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -547669,7 +547787,12 @@
     "name": "The Cozy Funemployment",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5051090"
+      }
+    ],
     "id_igdb": "423019",
     "cover": "cod491",
     "artwork": [
@@ -547682,7 +547805,12 @@
     "name": "Leviathan: Rhino",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4784510"
+      }
+    ],
     "id_igdb": "413486",
     "cover": "cod9sl",
     "artwork": [
@@ -547692,10 +547820,15 @@
   },
   {
     "id": "1574636213174927521",
-    "name": "Please Confirm The Deceased",
+    "name": "PLEASE CONFIRM THE DECEASED",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5036870"
+      }
+    ],
     "id_igdb": "422893",
     "cover": "cod43d",
     "artwork": [
@@ -547708,7 +547841,12 @@
     "name": "TCG Card Chaos",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5125130"
+      }
+    ],
     "id_igdb": "415660",
     "cover": "cocsmp",
     "artwork": [
@@ -547721,7 +547859,12 @@
     "name": "Volvy’s Adventure: Reslimed",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4523120"
+      }
+    ],
     "id_igdb": "323369",
     "cover": "cocxz6",
     "artwork": [
@@ -547734,7 +547877,12 @@
     "name": "Tactical Commanders R",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4595270"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -547745,7 +547893,12 @@
     "name": "I Only Moved My Mouse",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5242350"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -547756,7 +547909,12 @@
     "name": "Potions Galore",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5079620"
+      }
+    ],
     "id_igdb": "421863",
     "cover": "cod3pk",
     "artwork": null,
@@ -547767,7 +547925,12 @@
     "name": "Dejinochi",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5277000"
+      }
+    ],
     "id_igdb": "431037",
     "cover": "codfio",
     "artwork": [
@@ -547780,7 +547943,12 @@
     "name": "Sort Them Fish",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5296640"
+      }
+    ],
     "id_igdb": "430953",
     "cover": "codfdj",
     "artwork": [
@@ -547793,7 +547961,12 @@
     "name": "Chair Chase",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5149300"
+      }
+    ],
     "id_igdb": "421155",
     "cover": "cod1bx",
     "artwork": [
@@ -547806,7 +547979,12 @@
     "name": "Idle Abyss Princesses",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5335850"
+      }
+    ],
     "id_igdb": "428872",
     "cover": "codc5z",
     "artwork": [
@@ -547819,7 +547997,12 @@
     "name": "Hardpack Rally",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5337420"
+      }
+    ],
     "id_igdb": "427991",
     "cover": "codcdj",
     "artwork": [
@@ -547832,7 +548015,12 @@
     "name": "Elementys",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5300300"
+      }
+    ],
     "id_igdb": "423389",
     "cover": "cod6na",
     "artwork": [
@@ -547845,7 +548033,12 @@
     "name": "687 Days on Mars: First Steps",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5186400"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -547856,7 +548049,12 @@
     "name": "Cable Management Simulator",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5318160"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -547867,7 +548065,12 @@
     "name": "My Dirty Little Lake",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5375170"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -547878,7 +548081,12 @@
     "name": "Arteria",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5373210"
+      }
+    ],
     "id_igdb": "429452",
     "cover": "codd68",
     "artwork": null,
@@ -547889,7 +548097,12 @@
     "name": "Frog Collector",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5395920"
+      }
+    ],
     "id_igdb": "428580",
     "cover": "codbmk",
     "artwork": [
@@ -547902,7 +548115,12 @@
     "name": "Revving: Engine Simulator",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5358500"
+      }
+    ],
     "id_igdb": "427775",
     "cover": "codaqx",
     "artwork": [
@@ -547915,7 +548133,12 @@
     "name": "Volleyball",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5312860"
+      }
+    ],
     "id_igdb": "287574",
     "cover": null,
     "artwork": null,
@@ -547926,7 +548149,12 @@
     "name": "Underbloom",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5340870"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -547937,7 +548165,12 @@
     "name": "Horde Below",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5408930"
+      }
+    ],
     "id_igdb": "220379",
     "cover": "coaueq",
     "artwork": [
@@ -547950,7 +548183,12 @@
     "name": "Silver Service",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5413320"
+      }
+    ],
     "id_igdb": "424740",
     "cover": "cod6sm",
     "artwork": [
@@ -547963,7 +548201,12 @@
     "name": "Mini Legends Idle",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5449680"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -547971,10 +548214,15 @@
   },
   {
     "id": "1574636403504062596",
-    "name": "Ammo Dump",
+    "name": "AMMO DUMP",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5487150"
+      }
+    ],
     "id_igdb": "426664",
     "cover": "cod9vh",
     "artwork": [
@@ -547987,7 +548235,12 @@
     "name": "Code Market",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5451260"
+      }
+    ],
     "id_igdb": "428309",
     "cover": "codb96",
     "artwork": [
@@ -547997,10 +548250,15 @@
   },
   {
     "id": "1574636418494505011",
-    "name": "Mobile Suit Gundam: Battle Operation 3",
+    "name": "MOBILE SUIT GUNDAM BATTLE OPERATION 3",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2303000"
+      }
+    ],
     "id_igdb": "426387",
     "cover": "cod909",
     "artwork": null,
@@ -548011,7 +548269,12 @@
     "name": "Rocket Scrapyard",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5484410"
+      }
+    ],
     "id_igdb": "428479",
     "cover": "codbhs",
     "artwork": [
@@ -548024,7 +548287,12 @@
     "name": "100,000 Tickets",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5523250"
+      }
+    ],
     "id_igdb": "430856",
     "cover": "codf82",
     "artwork": [
@@ -548037,7 +548305,12 @@
     "name": "Moochy",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2504980"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -548048,7 +548321,12 @@
     "name": "Dustronauts",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5557260"
+      }
+    ],
     "id_igdb": "428856",
     "cover": "codc4m",
     "artwork": [
@@ -548061,7 +548339,12 @@
     "name": "The Archives of Trevosa",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5308420"
+      }
+    ],
     "id_igdb": "400144",
     "cover": "coc063",
     "artwork": [
@@ -548074,7 +548357,12 @@
     "name": "Geo Book",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "xbox",
+        "id": "9PBCSPVH57N2"
+      }
+    ],
     "id_igdb": "429340",
     "cover": "codczr",
     "artwork": [
@@ -548084,10 +548372,15 @@
   },
   {
     "id": "1574636455672676412",
-    "name": "Meccha Horror",
+    "name": "MECCHA HORROR",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5006850"
+      }
+    ],
     "id_igdb": "429947",
     "cover": "codfje",
     "artwork": null,
@@ -548109,7 +548402,12 @@
     "name": "Kingdoms Assemble",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4831140"
+      }
+    ],
     "id_igdb": "279980",
     "cover": null,
     "artwork": null,
@@ -548117,7 +548415,95 @@
   },
   {
     "id": "1574636469694242967",
-    "name": "Gyodon Shop Simulator",
+    "name": "Gyudon Shop Simulator",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5462360"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1574998909141393459",
+    "name": "10 Second Mixtape",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "308935",
+    "cover": "codcvr",
+    "artwork": [
+      "ar30xn"
+    ],
+    "url": "10-second-mixtape"
+  },
+  {
+    "id": "1574999033163030581",
+    "name": "Graviteam Tactics: Mius Front",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "18173",
+    "cover": "co41fv",
+    "artwork": [
+      "arrgp"
+    ],
+    "url": "graviteam-tactics-mius-front"
+  },
+  {
+    "id": "1574999050141302884",
+    "name": "Guixu Cultivation: Mortal Realm",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1574999060014825583",
+    "name": "Dragon's Tear",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "427301",
+    "cover": "codarg",
+    "artwork": null,
+    "url": "dragons-tear"
+  },
+  {
+    "id": "1574999087898697818",
+    "name": "Sort Them Dice",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "425002",
+    "cover": "coda4t",
+    "artwork": [
+      "ar6uvz"
+    ],
+    "url": "dice-sort-together-arcane-hall"
+  },
+  {
+    "id": "1574999101274067005",
+    "name": "Mythhunt",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1574999110833016879",
+    "name": "Bee Shrimp Aquarium",
     "aliases": [],
     "executables": [],
     "third_party_skus": [],
