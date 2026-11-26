@@ -225421,6 +225421,10 @@
       {
         "distributor": "steam",
         "id": "1442430"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NH3VS82L0TL"
       }
     ],
     "id_igdb": "317979",
@@ -294705,7 +294709,13 @@
     "id": "1428186199440228452",
     "name": "Arkheron",
     "aliases": [],
-    "executables": [],
+    "executables": [
+      {
+        "name": "arkheron.exe",
+        "os": "win32",
+        "is_launcher": false
+      }
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -474151,6 +474161,10 @@
     "executables": [],
     "third_party_skus": [
       {
+        "distributor": "google_play",
+        "id": "com.Diamondhenge.Tyrion1"
+      },
+      {
         "distributor": "steam",
         "id": "1590230"
       }
@@ -513529,7 +513543,7 @@
   },
   {
     "id": "1521727715055767662",
-    "name": "The Few",
+    "name": "The Brave Few",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -546547,7 +546561,7 @@
   },
   {
     "id": "1572463405703503913",
-    "name": "777 HERO ~The One Who Defies Time~",
+    "name": "777 HERO: The One Who Defies Time",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -547681,7 +547695,7 @@
   },
   {
     "id": "1574636147445997628",
-    "name": "END US",
+    "name": "End Us",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -547753,7 +547767,9 @@
   {
     "id": "1574636192190824538",
     "name": "Pinata Smash: Incremental Circus",
-    "aliases": [],
+    "aliases": [
+      "Piñata Smash: Incremental Circus"
+    ],
     "executables": [],
     "third_party_skus": [
       {
@@ -547768,7 +547784,7 @@
   },
   {
     "id": "1574636196762620015",
-    "name": "Re2 I Rise Alone",
+    "name": "Re2: I Rise Alone",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -548434,7 +548450,12 @@
     "name": "10 Second Mixtape",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3046540"
+      }
+    ],
     "id_igdb": "308935",
     "cover": "codcvr",
     "artwork": [
@@ -548447,7 +548468,12 @@
     "name": "Graviteam Tactics: Mius Front",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "312980"
+      }
+    ],
     "id_igdb": "18173",
     "cover": "co41fv",
     "artwork": [
@@ -548460,7 +548486,12 @@
     "name": "Guixu Cultivation: Mortal Realm",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5264930"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -548471,7 +548502,12 @@
     "name": "Dragon's Tear",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5307400"
+      }
+    ],
     "id_igdb": "427301",
     "cover": "codarg",
     "artwork": null,
@@ -548482,7 +548518,12 @@
     "name": "Sort Them Dice",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5375890"
+      }
+    ],
     "id_igdb": "425002",
     "cover": "coda4t",
     "artwork": [
@@ -548495,7 +548536,12 @@
     "name": "Mythhunt",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5423890"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -548506,10 +548552,166 @@
     "name": "Bee Shrimp Aquarium",
     "aliases": [],
     "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5472200"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1575360659762184202",
+    "name": "Muv-Luv Girls Garden",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "373425",
+    "cover": "cod63z",
+    "artwork": [
+      "ar4gxe",
+      "ar6tpg",
+      "ar6tpf"
+    ],
+    "url": "muv-luv-girls-garden--1"
+  },
+  {
+    "id": "1575360717576736810",
+    "name": "Traveloot",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "392163",
+    "cover": "cobm07",
+    "artwork": [
+      "ar5fhx"
+    ],
+    "url": "traveloot"
+  },
+  {
+    "id": "1575360760719089756",
+    "name": "Frontier Tale",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "416073",
+    "cover": "coctg4",
+    "artwork": [
+      "ar6zm3"
+    ],
+    "url": "frontier-tale"
+  },
+  {
+    "id": "1575360820077002832",
+    "name": "Dub With Friends",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "429676",
+    "cover": "coddha",
+    "artwork": [
+      "ar71fw"
+    ],
+    "url": "dub-with-friends"
+  },
+  {
+    "id": "1575360827090014290",
+    "name": "P.A.L.S: Lost at Sea",
+    "aliases": [],
+    "executables": [],
     "third_party_skus": [],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
     "url": null
+  },
+  {
+    "id": "1575360831997091850",
+    "name": "Sort Them Frogs",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1575360840624902195",
+    "name": "The Hero's Legacy",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "429968",
+    "cover": "coddza",
+    "artwork": null,
+    "url": "the-heros-legacy"
+  },
+  {
+    "id": "1575360850854944818",
+    "name": "Bamboo Ronin: The Last Cut",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "427923",
+    "cover": "codawg",
+    "artwork": [
+      "ar72qy"
+    ],
+    "url": "bamboo-ronin-the-last-cut"
+  },
+  {
+    "id": "1575360854931804180",
+    "name": "Trigger Tails",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "430989",
+    "cover": "codfgg",
+    "artwork": [
+      "ar72rf"
+    ],
+    "url": "trigger-tails"
+  },
+  {
+    "id": "1575360866621329418",
+    "name": "Blood Rails",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1575360875311800320",
+    "name": "Tidy Up the Flower Shop: Christmas",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "429102",
+    "cover": "codck2",
+    "artwork": [
+      "ar70cq"
+    ],
+    "url": "tidy-up-the-flower-shop-christmas"
+  },
+  {
+    "id": "1575360881989263441",
+    "name": "Supermarket: Tidy Up!",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "425953",
+    "cover": "cod8kg",
+    "artwork": [
+      "ar6ycl",
+      "ar6ycm"
+    ],
+    "url": "supermarket-tidy-up"
   }
 ]
