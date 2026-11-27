@@ -6375,7 +6375,7 @@
   },
   {
     "id": "376181248596508672",
-    "name": "Life is Strange: Before the Storm",
+    "name": "Life Is Strange: Before the Storm",
     "aliases": [],
     "executables": [
       {
@@ -6386,20 +6386,20 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "google_play",
-        "id": "com.squareenix.lis.bts"
+        "distributor": "xbox",
+        "id": "C374DZ0SCT26"
       },
       {
         "distributor": "steam",
         "id": "3691"
       },
       {
-        "distributor": "xbox",
-        "id": "C374DZ0SCT26"
-      },
-      {
         "distributor": "steam",
         "id": "554620"
+      },
+      {
+        "distributor": "google_play",
+        "id": "com.squareenix.lis.bts"
       }
     ],
     "id_igdb": "29004",
@@ -23228,7 +23228,7 @@
   },
   {
     "id": "451545806806319104",
-    "name": "Emily is Away",
+    "name": "Emily Is Away",
     "aliases": [],
     "executables": [
       {
@@ -60387,6 +60387,10 @@
     ],
     "third_party_skus": [
       {
+        "distributor": "xbox",
+        "id": "9NP6BK1VHFW5"
+      },
+      {
         "distributor": "steam",
         "id": "39500"
       }
@@ -64671,7 +64675,7 @@
   },
   {
     "id": "1124352949800423474",
-    "name": "Life is Strange: True Colors",
+    "name": "Life Is Strange: True Colors",
     "aliases": [],
     "executables": [
       {
@@ -64683,15 +64687,7 @@
     "third_party_skus": [
       {
         "distributor": "steam",
-        "id": "936790"
-      },
-      {
-        "distributor": "xbox",
-        "id": "9NFWSNN4JWKB"
-      },
-      {
-        "distributor": "steam",
-        "id": "18799"
+        "id": "18798"
       },
       {
         "distributor": "xbox",
@@ -64702,8 +64698,16 @@
         "id": "9NF72HCBTH51"
       },
       {
+        "distributor": "xbox",
+        "id": "9NFWSNN4JWKB"
+      },
+      {
         "distributor": "steam",
-        "id": "18798"
+        "id": "936790"
+      },
+      {
+        "distributor": "steam",
+        "id": "18799"
       }
     ],
     "id_igdb": "144765",
@@ -77416,7 +77420,7 @@
   },
   {
     "id": "1124353879551787148",
-    "name": "Emily is Away <3",
+    "name": "Emily Is Away <3",
     "aliases": [],
     "executables": [
       {
@@ -83482,7 +83486,7 @@
   },
   {
     "id": "1124354328929513622",
-    "name": "Dr. Langeskov, The Tiger, and The Terribly Cursed Emerald: A Whirlwind Heist",
+    "name": "Dr. Langeskov, the Tiger, and the Terribly Cursed Emerald: A Whirlwind Heist",
     "aliases": [],
     "executables": [
       {
@@ -96294,7 +96298,7 @@
   },
   {
     "id": "1124355296379285695",
-    "name": "12 is Better than 6",
+    "name": "12 Is Better Than 6",
     "aliases": [],
     "executables": [
       {
@@ -108165,7 +108169,7 @@
   },
   {
     "id": "1124356125811294348",
-    "name": "Neighbours back From Hell",
+    "name": "Neighbours Back From Hell",
     "aliases": [],
     "executables": [
       {
@@ -108175,10 +108179,6 @@
       }
     ],
     "third_party_skus": [
-      {
-        "distributor": "epic",
-        "id": "5D24ED888F9542A09DC406F66705631A"
-      },
       {
         "distributor": "xbox",
         "id": "9NQBFK993V7C"
@@ -108190,6 +108190,10 @@
       {
         "distributor": "steam",
         "id": "1283190"
+      },
+      {
+        "distributor": "epic",
+        "id": "5D24ED888F9542A09DC406F66705631A"
       }
     ],
     "id_igdb": "139447",
@@ -200182,7 +200186,7 @@
   },
   {
     "id": "1213244582477692948",
-    "name": "Please, Touch The Artwork 2",
+    "name": "Please, Touch the Artwork 2",
     "aliases": [],
     "executables": [
       {
@@ -208942,7 +208946,7 @@
   },
   {
     "id": "1244621156518985838",
-    "name": "Lemonade Apocalypse",
+    "name": "Lemonade Apocalypse: First Squeeze",
     "aliases": [],
     "executables": [
       {
@@ -225425,6 +225429,10 @@
       {
         "distributor": "xbox",
         "id": "9NH3VS82L0TL"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P8KGV37K77D"
       }
     ],
     "id_igdb": "317979",
@@ -241439,7 +241447,7 @@
   },
   {
     "id": "1345440503465906216",
-    "name": "Hitler is my crash",
+    "name": "Hitler Is My Crush",
     "aliases": [],
     "executables": [
       {
@@ -278083,7 +278091,7 @@
   },
   {
     "id": "1428171968846499901",
-    "name": "Star Wars Episode I: The Phantom Menace",
+    "name": "Star Wars: Episode I - The Phantom Menace",
     "aliases": [],
     "executables": [],
     "third_party_skus": [],
@@ -316709,7 +316717,7 @@
   },
   {
     "id": "1439067459796734063",
-    "name": "Life is Strange: Before the Storm - Episode 1: Awake",
+    "name": "Life Is Strange: Before the Storm - Episode 1: Awake",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -318055,7 +318063,7 @@
   },
   {
     "id": "1439429109959753849",
-    "name": "Life is Strange 2: Episode 1 - Roads",
+    "name": "Life Is Strange 2: Episode 1 - Roads",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -341043,7 +341051,7 @@
   },
   {
     "id": "1440138220825346281",
-    "name": "Nukitashi 2",
+    "name": "NUKITASHI 2",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -347956,21 +347964,21 @@
   },
   {
     "id": "1440142506531622922",
-    "name": "Hell is Other Demons",
+    "name": "Hell Is Other Demons",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
       {
-        "distributor": "xbox",
-        "id": "9P5HWTB22WT9"
+        "distributor": "epic",
+        "id": "643A8667D7A940B8B36094020FCD0DCF"
       },
       {
         "distributor": "steam",
         "id": "595790"
       },
       {
-        "distributor": "epic",
-        "id": "643A8667D7A940B8B36094020FCD0DCF"
+        "distributor": "xbox",
+        "id": "9P5HWTB22WT9"
       }
     ],
     "id_igdb": "56062",
@@ -351715,17 +351723,17 @@
   },
   {
     "id": "1440541125633900584",
-    "name": "Life is Strange Remastered Collection",
+    "name": "Life Is Strange Remastered Collection",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
       {
-        "distributor": "xbox",
-        "id": "9P8MJ31FBTVF"
-      },
-      {
         "distributor": "steam",
         "id": "440247"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P8MJ31FBTVF"
       }
     ],
     "id_igdb": "144770",
@@ -351737,7 +351745,7 @@
   },
   {
     "id": "1440541138082857041",
-    "name": "Life is Strange: Before the Storm Remastered",
+    "name": "Life Is Strange: Before the Storm Remastered",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -353240,17 +353248,17 @@
   },
   {
     "id": "1440541635896152104",
-    "name": "Hell is Others",
+    "name": "Hell Is Others",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
       {
-        "distributor": "epic",
-        "id": "BD75186521AB40B5840774B78BB287E3"
-      },
-      {
         "distributor": "steam",
         "id": "964440"
+      },
+      {
+        "distributor": "epic",
+        "id": "BD75186521AB40B5840774B78BB287E3"
       }
     ],
     "id_igdb": "142773",
@@ -353541,7 +353549,7 @@
   },
   {
     "id": "1440541730171519006",
-    "name": "Memento Mori",
+    "name": "MementoMori",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -480141,7 +480149,7 @@
   },
   {
     "id": "1477143794897125507",
-    "name": "Summer’s Heartbeat",
+    "name": "Summer's Heartbeat",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -490721,22 +490729,10 @@
   },
   {
     "id": "1488737269316718713",
-    "name": "Life is Strange: Reunion",
+    "name": "Life Is Strange: Reunion",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
-      {
-        "distributor": "xbox",
-        "id": "9P5KJSG9S66N"
-      },
-      {
-        "distributor": "xbox",
-        "id": "9P0QPR08J4CV"
-      },
-      {
-        "distributor": "xbox",
-        "id": "9P1B71HG8V06"
-      },
       {
         "distributor": "xbox",
         "id": "9NVQJ53NFRT9"
@@ -490744,6 +490740,18 @@
       {
         "distributor": "steam",
         "id": "2624870"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P5KJSG9S66N"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P1B71HG8V06"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P0QPR08J4CV"
       }
     ],
     "id_igdb": "386431",
@@ -493952,17 +493960,17 @@
   },
   {
     "id": "1496346101324972152",
-    "name": "Hidden in my Paradise",
+    "name": "Hidden in My Paradise",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
       {
-        "distributor": "steam",
-        "id": "2834330"
-      },
-      {
         "distributor": "google_play",
         "id": "com.crunchyroll.gv.hiddeninmyparadise.game"
+      },
+      {
+        "distributor": "steam",
+        "id": "2834330"
       }
     ],
     "id_igdb": "291242",
@@ -521197,7 +521205,7 @@
   },
   {
     "id": "1536947942370447391",
-    "name": "Toy Shop: Tidy Up",
+    "name": "Toy Shop Tidy Up",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -539614,8 +539622,10 @@
   },
   {
     "id": "1565214167734943775",
-    "name": "IT THINKS!",
-    "aliases": [],
+    "name": "It Thinks!: Build Your Own GPU",
+    "aliases": [
+      "IT THINKS! - Build Your Own GPU"
+    ],
     "executables": [],
     "third_party_skus": [
       {
@@ -548565,10 +548575,15 @@
   },
   {
     "id": "1575360659762184202",
-    "name": "Muv-Luv Girls Garden",
+    "name": "MUV-LUV GIRLS GARDEN",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4789870"
+      }
+    ],
     "id_igdb": "373425",
     "cover": "cod63z",
     "artwork": [
@@ -548583,7 +548598,12 @@
     "name": "Traveloot",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4349140"
+      }
+    ],
     "id_igdb": "392163",
     "cover": "cobm07",
     "artwork": [
@@ -548596,7 +548616,12 @@
     "name": "Frontier Tale",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4829780"
+      }
+    ],
     "id_igdb": "416073",
     "cover": "coctg4",
     "artwork": [
@@ -548609,7 +548634,12 @@
     "name": "Dub With Friends",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5391940"
+      }
+    ],
     "id_igdb": "429676",
     "cover": "coddha",
     "artwork": [
@@ -548622,7 +548652,12 @@
     "name": "P.A.L.S: Lost at Sea",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5396330"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -548630,10 +548665,15 @@
   },
   {
     "id": "1575360831997091850",
-    "name": "Sort Them Frogs",
+    "name": "Sort Them Dogs",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5421940"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -548644,7 +548684,12 @@
     "name": "The Hero's Legacy",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5416430"
+      }
+    ],
     "id_igdb": "429968",
     "cover": "coddza",
     "artwork": null,
@@ -548655,7 +548700,12 @@
     "name": "Bamboo Ronin: The Last Cut",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5399320"
+      }
+    ],
     "id_igdb": "427923",
     "cover": "codawg",
     "artwork": [
@@ -548668,7 +548718,12 @@
     "name": "Trigger Tails",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5386220"
+      }
+    ],
     "id_igdb": "430989",
     "cover": "codfgg",
     "artwork": [
@@ -548681,7 +548736,12 @@
     "name": "Blood Rails",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5558940"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -548692,7 +548752,12 @@
     "name": "Tidy Up the Flower Shop: Christmas",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5524170"
+      }
+    ],
     "id_igdb": "429102",
     "cover": "codck2",
     "artwork": [
@@ -548705,7 +548770,12 @@
     "name": "Supermarket: Tidy Up!",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "xbox",
+        "id": "9PLGW467P7LQ"
+      }
+    ],
     "id_igdb": "425953",
     "cover": "cod8kg",
     "artwork": [
@@ -548713,5 +548783,94 @@
       "ar6ycm"
     ],
     "url": "supermarket-tidy-up"
+  },
+  {
+    "id": "1575723245934743603",
+    "name": "Link Loop",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "424106",
+    "cover": "cod5ub",
+    "artwork": [
+      "ar71t8"
+    ],
+    "url": "link-loop"
+  },
+  {
+    "id": "1575723252959944816",
+    "name": "Terminus: Day Zero",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "428884",
+    "cover": "codc6d",
+    "artwork": [
+      "ar73ly"
+    ],
+    "url": "terminus-day-zero"
+  },
+  {
+    "id": "1575723257137729557",
+    "name": "Loamward",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "429677",
+    "cover": "coddhg",
+    "artwork": [
+      "ar71fr"
+    ],
+    "url": "loamward"
+  },
+  {
+    "id": "1575723261529161790",
+    "name": "Lucky Scoop",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1575723265622802462",
+    "name": "Zero Mass",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "428018",
+    "cover": "codaz3",
+    "artwork": [
+      "ar71a7"
+    ],
+    "url": "zero-mass"
+  },
+  {
+    "id": "1575723270311903428",
+    "name": "Do You Know Me?",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "16784",
+    "cover": "co3l64",
+    "artwork": [
+      "ariej"
+    ],
+    "url": "you-dont-know-jack-vol-4-the-ride"
+  },
+  {
+    "id": "1575723275877875875",
+    "name": "Dispatch Simulator",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "290464",
+    "cover": "co7vhr",
+    "artwork": [
+      "ar2sti"
+    ],
+    "url": "air-traffic-sim-airport-dispatcher-simulator"
   }
 ]
