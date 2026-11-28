@@ -3225,16 +3225,16 @@
   },
   {
     "id": "363412799117852672",
-    "name": "Crossout",
+    "name": "Crossout Remastered",
     "aliases": [],
     "executables": [
       {
-        "name": "crossout-d3d9.exe",
+        "name": "crossout.exe",
         "os": "win32",
         "is_launcher": false
       },
       {
-        "name": "crossout.exe",
+        "name": "crossout-d3d9.exe",
         "os": "win32",
         "is_launcher": false
       }
@@ -3245,12 +3245,12 @@
         "id": "C0FZNGPNQQRQ"
       },
       {
-        "distributor": "xbox",
-        "id": "9PMPPXZSF88C"
-      },
-      {
         "distributor": "steam",
         "id": "386180"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PMPPXZSF88C"
       }
     ],
     "id_igdb": "34894",
@@ -63126,7 +63126,7 @@
   },
   {
     "id": "1124352848000466964",
-    "name": "Serious Sam Fusion 2017",
+    "name": "Serious Sam Fusion",
     "aliases": [],
     "executables": [
       {
@@ -107446,6 +107446,10 @@
         "id": "C14DD3D3C8214149B27477DD4619F029"
       },
       {
+        "distributor": "google_play",
+        "id": "com.unexpected.asfarastheeye"
+      },
+      {
         "distributor": "xbox",
         "id": "9N7NNSMLBN6T"
       },
@@ -128248,8 +128252,16 @@
     ],
     "third_party_skus": [
       {
+        "distributor": "google_play",
+        "id": "com.hitcents.drawastickmanepic2free"
+      },
+      {
         "distributor": "steam",
         "id": "403180"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NBLGGH3G2JR"
       },
       {
         "distributor": "xbox",
@@ -128257,11 +128269,7 @@
       },
       {
         "distributor": "google_play",
-        "id": "com.hitcents.drawastickmanepic2free"
-      },
-      {
-        "distributor": "xbox",
-        "id": "9NBLGGH3G2JR"
+        "id": "com.hitcents.drawastickmanepic2"
       }
     ],
     "id_igdb": "34433",
@@ -224170,16 +224178,20 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "xbox",
-        "id": "9PF5H31CQP37"
-      },
-      {
         "distributor": "google_play",
         "id": "com.Valorware.NinthDawnRemake"
       },
       {
+        "distributor": "google_play",
+        "id": "com.Valorware.NinthDawnRemakeFreeDemo"
+      },
+      {
         "distributor": "steam",
         "id": "1550180"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PF5H31CQP37"
       }
     ],
     "id_igdb": "301042",
@@ -297405,7 +297417,7 @@
   },
   {
     "id": "1428187989183565854",
-    "name": "Pizzapocalypse",
+    "name": "Pizzapocalypse (Student Version)",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -394791,7 +394803,7 @@
   },
   {
     "id": "1442721503799152723",
-    "name": "Big Hops",
+    "name": "Big Hops Together",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -452213,12 +452225,16 @@
     "executables": [],
     "third_party_skus": [
       {
-        "distributor": "steam",
-        "id": "3526710"
+        "distributor": "xbox",
+        "id": "9P4QXZHK5K1K"
       },
       {
         "distributor": "epic",
         "id": "8F500B576FB64161B9EC814E69C304E5"
+      },
+      {
+        "distributor": "steam",
+        "id": "3526710"
       }
     ],
     "id_igdb": "363945",
@@ -477815,6 +477831,10 @@
       {
         "distributor": "steam",
         "id": "3693650"
+      },
+      {
+        "distributor": "google_play",
+        "id": "com.spellgarden.thriftybusiness"
       }
     ],
     "id_igdb": "380953",
@@ -480565,6 +480585,10 @@
     "aliases": [],
     "executables": [],
     "third_party_skus": [
+      {
+        "distributor": "xbox",
+        "id": "9N3CR0SQ9W9G"
+      },
       {
         "distributor": "steam",
         "id": "3976500"
@@ -491530,7 +491554,7 @@
   },
   {
     "id": "1489102469425266810",
-    "name": "FBL - Floorball League",
+    "name": "Floorball League 2010",
     "aliases": [],
     "executables": [],
     "third_party_skus": [],
@@ -518346,7 +518370,7 @@
   },
   {
     "id": "1531874664177995786",
-    "name": "DJ Life Simulator: From Your Bedroom to the Mainstage",
+    "name": "DJ Life Simulator: Learn to DJ for Real",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -519645,6 +519669,10 @@
         "id": "com.freeforallgame.freeforallgame"
       },
       {
+        "distributor": "epic",
+        "id": "9C8E82B7D63D47A2A8973E9C845D62C6"
+      },
+      {
         "distributor": "steam",
         "id": "3542780"
       }
@@ -519818,6 +519846,10 @@
       {
         "distributor": "steam",
         "id": "4108000"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NGJSB0WDWRP"
       }
     ],
     "id_igdb": "397811",
@@ -520630,7 +520662,7 @@
   },
   {
     "id": "1535861244232204339",
-    "name": "Cleaning up the Puzzle Gallery",
+    "name": "Cleaning Up the Puzzle Gallery",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -533437,7 +533469,7 @@
   },
   {
     "id": "1557604326581477478",
-    "name": "SMS Returns",
+    "name": "Slenderman's Shadow Returns",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -539022,7 +539054,7 @@
   },
   {
     "id": "1564490117903814666",
-    "name": "Pack A Plush!",
+    "name": "Pack a Plush!",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -548789,7 +548821,12 @@
     "name": "Link Loop",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5375410"
+      }
+    ],
     "id_igdb": "424106",
     "cover": "cod5ub",
     "artwork": [
@@ -548802,7 +548839,12 @@
     "name": "Terminus: Day Zero",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4416390"
+      }
+    ],
     "id_igdb": "428884",
     "cover": "codc6d",
     "artwork": [
@@ -548815,7 +548857,12 @@
     "name": "Loamward",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5464210"
+      }
+    ],
     "id_igdb": "429677",
     "cover": "coddhg",
     "artwork": [
@@ -548828,7 +548875,12 @@
     "name": "Lucky Scoop",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3220460"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -548839,7 +548891,12 @@
     "name": "Zero Mass",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5504190"
+      }
+    ],
     "id_igdb": "428018",
     "cover": "codaz3",
     "artwork": [
@@ -548852,7 +548909,12 @@
     "name": "Do You Know Me?",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5504370"
+      }
+    ],
     "id_igdb": "16784",
     "cover": "co3l64",
     "artwork": [
@@ -548865,12 +548927,181 @@
     "name": "Dispatch Simulator",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5526720"
+      }
+    ],
     "id_igdb": "290464",
     "cover": "co7vhr",
     "artwork": [
       "ar2sti"
     ],
     "url": "air-traffic-sim-airport-dispatcher-simulator"
+  },
+  {
+    "id": "1576085908904611942",
+    "name": "Jyoka",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5318580"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1576085700036796578",
+    "name": "Azur Promilia",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "292809",
+    "cover": "co9pfv",
+    "artwork": null,
+    "url": "azur-promilia"
+  },
+  {
+    "id": "1576085749952937995",
+    "name": "Echograph",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "370967",
+    "cover": "coda7t",
+    "artwork": [
+      "ar6xso",
+      "ar6xsn"
+    ],
+    "url": "echograph"
+  },
+  {
+    "id": "1576085770781990932",
+    "name": "Moomin: Midsummer Madness",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "404859",
+    "cover": "coc6tu",
+    "artwork": [
+      "ar6u5j"
+    ],
+    "url": "moomin-midsummer-madness"
+  },
+  {
+    "id": "1576085829850501270",
+    "name": "Traymon World",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "431382",
+    "cover": "codgaa",
+    "artwork": [
+      "ar73gh",
+      "ar73gi"
+    ],
+    "url": "traymon-world-taskbar-monster-rpg"
+  },
+  {
+    "id": "1576085840109768856",
+    "name": "TV Station Tycoon",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "424621",
+    "cover": "cod6nf",
+    "artwork": [
+      "ar6ua5"
+    ],
+    "url": "tv-station-tycoon"
+  },
+  {
+    "id": "1576085867716411395",
+    "name": "Psst!",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "179043",
+    "cover": null,
+    "artwork": [
+      "ar18af"
+    ],
+    "url": "psst-dot-dot-dot-i-have-a-secret"
+  },
+  {
+    "id": "1576085888868548710",
+    "name": "Tidy Up the Wonderlands of Mirad",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1576085899257581708",
+    "name": "Fish It!: Sort the Aquarium Shop",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "430953",
+    "cover": "codfdj",
+    "artwork": [
+      "ar72nn"
+    ],
+    "url": "fish-it-sort-the-aquarium-shop"
+  },
+  {
+    "id": "1576085931230761080",
+    "name": "DeCube",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "428459",
+    "cover": "codbgp",
+    "artwork": [
+      "ar6zaf"
+    ],
+    "url": "decube"
+  },
+  {
+    "id": "1576085939619500114",
+    "name": "Desert Diggers",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1576085949685694606",
+    "name": "Drawing Impostor",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "430138",
+    "cover": "code8t",
+    "artwork": null,
+    "url": "drawing-impostor"
+  },
+  {
+    "id": "1576085959580065872",
+    "name": "Zero Ops: Covert Warfare",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
   }
 ]
