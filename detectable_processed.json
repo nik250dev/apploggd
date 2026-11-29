@@ -16148,7 +16148,9 @@
   {
     "id": "425778620187803658",
     "name": "Dirt 3: Complete Edition",
-    "aliases": [],
+    "aliases": [
+      "DiRT 3 Complete Edition"
+    ],
     "executables": [
       {
         "name": "dirt3_game.exe",
@@ -62871,6 +62873,10 @@
       {
         "distributor": "steam",
         "id": "263760"
+      },
+      {
+        "distributor": "google_play",
+        "id": "com.secretexit.turbodismount"
       }
     ],
     "id_igdb": "16845",
@@ -211144,7 +211150,7 @@
   },
   {
     "id": "1251038428578189345",
-    "name": "Banana & Cucumber",
+    "name": "Cucumber",
     "aliases": [],
     "executables": [
       {
@@ -211157,6 +211163,10 @@
       {
         "distributor": "steam",
         "id": "3015610"
+      },
+      {
+        "distributor": "steam",
+        "id": "3058500"
       }
     ],
     "id_igdb": "303437",
@@ -287689,6 +287699,10 @@
     "executables": [],
     "third_party_skus": [
       {
+        "distributor": "xbox",
+        "id": "9NZL3SM2Q3WB"
+      },
+      {
         "distributor": "steam",
         "id": "3031890"
       }
@@ -294887,6 +294901,10 @@
       {
         "distributor": "steam",
         "id": "3058660"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NK3M66QZN38"
       }
     ],
     "id_igdb": "318359",
@@ -485618,6 +485636,10 @@
       {
         "distributor": "steam",
         "id": "4174310"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PJGL95PR0XL"
       }
     ],
     "id_igdb": "380983",
@@ -498100,6 +498122,10 @@
     "executables": [],
     "third_party_skus": [
       {
+        "distributor": "xbox",
+        "id": "9N866DVL5X9Q"
+      },
+      {
         "distributor": "steam",
         "id": "4009490"
       }
@@ -508212,6 +508238,10 @@
       {
         "distributor": "steam",
         "id": "4253570"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P7CRZQG31RJ"
       }
     ],
     "id_igdb": "399078",
@@ -548972,7 +549002,12 @@
     "name": "Echograph",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3460960"
+      }
+    ],
     "id_igdb": "370967",
     "cover": "coda7t",
     "artwork": [
@@ -548983,10 +549018,15 @@
   },
   {
     "id": "1576085770781990932",
-    "name": "Moomin: Midsummer Madness",
+    "name": "Moomin Midsummer Madness",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4463520"
+      }
+    ],
     "id_igdb": "404859",
     "cover": "coc6tu",
     "artwork": [
@@ -548996,10 +549036,15 @@
   },
   {
     "id": "1576085829850501270",
-    "name": "Traymon World",
+    "name": "Traymon World: Taskbar Monster RPG",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5045040"
+      }
+    ],
     "id_igdb": "431382",
     "cover": "codgaa",
     "artwork": [
@@ -549013,7 +549058,12 @@
     "name": "TV Station Tycoon",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5080430"
+      }
+    ],
     "id_igdb": "424621",
     "cover": "cod6nf",
     "artwork": [
@@ -549026,7 +549076,12 @@
     "name": "Psst!",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5306870"
+      }
+    ],
     "id_igdb": "179043",
     "cover": null,
     "artwork": [
@@ -549039,7 +549094,12 @@
     "name": "Tidy Up the Wonderlands of Mirad",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5348620"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -549050,7 +549110,12 @@
     "name": "Fish It!: Sort the Aquarium Shop",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5391260"
+      }
+    ],
     "id_igdb": "430953",
     "cover": "codfdj",
     "artwork": [
@@ -549063,7 +549128,12 @@
     "name": "DeCube",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5478190"
+      }
+    ],
     "id_igdb": "428459",
     "cover": "codbgp",
     "artwork": [
@@ -549076,7 +549146,12 @@
     "name": "Desert Diggers",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5556030"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -549087,7 +549162,12 @@
     "name": "Drawing Impostor",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5392070"
+      }
+    ],
     "id_igdb": "430138",
     "cover": "code8t",
     "artwork": null,
@@ -549095,7 +549175,18 @@
   },
   {
     "id": "1576085959580065872",
-    "name": "Zero Ops: Covert Warfare",
+    "name": "Zero Ops",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1576448359122739270",
+    "name": "Project Babble: Baballonia",
     "aliases": [],
     "executables": [],
     "third_party_skus": [],
