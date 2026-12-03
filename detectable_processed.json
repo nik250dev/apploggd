@@ -3491,13 +3491,18 @@
     "aliases": [],
     "executables": [
       {
+        "name": "exefile.exe",
+        "os": "win32",
+        "is_launcher": false
+      },
+      {
         "name": "evelauncher.exe",
         "os": "win32",
         "is_launcher": true
       },
       {
-        "name": "exefile.exe",
-        "os": "win32",
+        "name": "eve online.app",
+        "os": "darwin",
         "is_launcher": false
       }
     ],
@@ -270678,6 +270683,10 @@
     ],
     "third_party_skus": [
       {
+        "distributor": "google_play",
+        "id": "com.nabistudios.toribash"
+      },
+      {
         "distributor": "steam",
         "id": "248570"
       }
@@ -355324,7 +355333,9 @@
   {
     "id": "1440901562523320331",
     "name": "My Voice Zoo",
-    "aliases": [],
+    "aliases": [
+      "MyVoiceZoo"
+    ],
     "executables": [],
     "third_party_skus": [
       {
@@ -389598,7 +389609,7 @@
   },
   {
     "id": "1442719521021624381",
-    "name": "I am an Air Traffic Controller: Airport Hero Centrair - 20th Anniversary",
+    "name": "I Am an Air Traffic Controller: Airport Hero Centrair - 20th Anniversary",
     "aliases": [
       "I am an Air Traffic Controller: AIRPORT HERO Centrair 20TH ANNIVERSARY Edition"
     ],
@@ -396875,7 +396886,7 @@
   },
   {
     "id": "1442726483029131354",
-    "name": "I am an Air Traffic Controller: Airport Hero Haneda",
+    "name": "I Am an Air Traffic Controller: Airport Hero Haneda",
     "aliases": [],
     "executables": [],
     "third_party_skus": [],
@@ -528897,6 +528908,10 @@
       {
         "distributor": "steam",
         "id": "5160800"
+      },
+      {
+        "distributor": "epic",
+        "id": "FD344C13A77B4FD8ADC85E2F6F414E94"
       }
     ],
     "id_igdb": "415859",
@@ -547462,7 +547477,7 @@
   },
   {
     "id": "1573186656692084907",
-    "name": "PAPERWORKS: Paper Shredder Inc.",
+    "name": "PAPERWORKS",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -549997,7 +550012,12 @@
     "name": "Deep Panic",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3473920"
+      }
+    ],
     "id_igdb": "402271",
     "cover": "coc373",
     "artwork": [
@@ -550010,7 +550030,12 @@
     "name": "Batography",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3351430"
+      }
+    ],
     "id_igdb": "323007",
     "cover": "co93vp",
     "artwork": [
@@ -550020,10 +550045,15 @@
   },
   {
     "id": "1577535572614971453",
-    "name": "Cam4Z",
+    "name": "Cam4Z: Bodycam Zombie Elevator Survivor",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3789160"
+      }
+    ],
     "id_igdb": "373682",
     "cover": "coaoux",
     "artwork": [
@@ -550036,7 +550066,12 @@
     "name": "Cornerwitch",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4443690"
+      }
+    ],
     "id_igdb": "431443",
     "cover": "codgdg",
     "artwork": [
@@ -550049,7 +550084,12 @@
     "name": "Jurassic Architect",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "1737370"
+      }
+    ],
     "id_igdb": "210980",
     "cover": "co5kku",
     "artwork": [
@@ -550062,7 +550102,16 @@
     "name": "Winx Club: Moonlight Quest",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "xbox",
+        "id": "9N23G94798FF"
+      },
+      {
+        "distributor": "steam",
+        "id": "5189950"
+      }
+    ],
     "id_igdb": "430605",
     "cover": "codevy",
     "artwork": [
@@ -550075,7 +550124,12 @@
     "name": "Paydirt",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5074300"
+      }
+    ],
     "id_igdb": "387036",
     "cover": "cobcs5",
     "artwork": null,
@@ -550086,7 +550140,12 @@
     "name": "FragField",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5313210"
+      }
+    ],
     "id_igdb": "427279",
     "cover": "codbhc",
     "artwork": null,
@@ -550097,7 +550156,12 @@
     "name": "Too Angry to Clean",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5390660"
+      }
+    ],
     "id_igdb": "431831",
     "cover": "codsrj",
     "artwork": [
@@ -550110,7 +550174,12 @@
     "name": "Winky!: Find the Golden Ticket",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5364230"
+      }
+    ],
     "id_igdb": "425058",
     "cover": "cod77o",
     "artwork": [
@@ -550123,7 +550192,12 @@
     "name": "Sort It Together",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3242050"
+      }
+    ],
     "id_igdb": "428044",
     "cover": "codb07",
     "artwork": [
@@ -550136,7 +550210,12 @@
     "name": "Clip Out: Backrooms",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5520650"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -550147,7 +550226,12 @@
     "name": "Slimetopia",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5497770"
+      }
+    ],
     "id_igdb": "427784",
     "cover": "codar6",
     "artwork": [
@@ -550160,7 +550244,12 @@
     "name": "Darts Player Simulator",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5537490"
+      }
+    ],
     "id_igdb": "429359",
     "cover": "codd0z",
     "artwork": [
@@ -550171,6 +550260,157 @@
   {
     "id": "1577535777179705354",
     "name": "Warung Life Simulator",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1577777717884092597",
+    "name": "Rayman Legends Retold",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4084710"
+      }
+    ],
+    "id_igdb": "404044",
+    "cover": "codsz7",
+    "artwork": [
+      "ar5zbo",
+      "ar5zcx"
+    ],
+    "url": "rayman-legends-retold"
+  },
+  {
+    "id": "1577897631630360669",
+    "name": "Attack on Titan 3",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "404715",
+    "cover": "cocn7y",
+    "artwork": [
+      "ar6d63"
+    ],
+    "url": "attack-on-titan-3"
+  },
+  {
+    "id": "1577897682188509185",
+    "name": "Double Whammy",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "302084",
+    "cover": "codf5i",
+    "artwork": [
+      "ar51y3",
+      "ar51y4"
+    ],
+    "url": "double-whammy"
+  },
+  {
+    "id": "1577897689129943182",
+    "name": "Space Delivery",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "329081",
+    "cover": "cob0rj",
+    "artwork": [
+      "ar4vdw"
+    ],
+    "url": "deep-space-delivery"
+  },
+  {
+    "id": "1577897716493844520",
+    "name": "Gold Miner: Party Rush",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1577897766548668448",
+    "name": "Weiß Schwarz Online",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1577897786349723648",
+    "name": "771: Smile and work",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "430267",
+    "cover": "codeet",
+    "artwork": [
+      "ar71vl"
+    ],
+    "url": "771-smile-and-work"
+  },
+  {
+    "id": "1577897793736155156",
+    "name": "Kintsugi Cottage",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "428734",
+    "cover": "codbvf",
+    "artwork": [
+      "ar6znu"
+    ],
+    "url": "kintsugi-cottage"
+  },
+  {
+    "id": "1577897800585445386",
+    "name": "Specimen Zero",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "338661",
+    "cover": "co9mnz",
+    "artwork": null,
+    "url": "specimen-zero--1"
+  },
+  {
+    "id": "1577897811050242078",
+    "name": "Rally Panic with the BRO!",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1577897826351063080",
+    "name": "Elancia Replay Online",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1577897834211053568",
+    "name": "Fresh Today",
     "aliases": [],
     "executables": [],
     "third_party_skus": [],
