@@ -8180,12 +8180,16 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "google_play",
-        "id": "net.wargaming.wot.blitz"
-      },
-      {
         "distributor": "steam",
         "id": "444200"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9MWBFDRGH1SW"
+      },
+      {
+        "distributor": "google_play",
+        "id": "net.wargaming.wot.blitz"
       }
     ],
     "id_igdb": "7393",
@@ -308695,6 +308699,10 @@
     "executables": [],
     "third_party_skus": [
       {
+        "distributor": "xbox",
+        "id": "9PKZZT5HXJ8C"
+      },
+      {
         "distributor": "steam",
         "id": "3432750"
       }
@@ -435671,7 +435679,12 @@
     "name": "Sky Gamblers: Air Supremacy 2",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "google_play",
+        "id": "com.atypicalgames.sgas2"
+      }
+    ],
     "id_igdb": "194752",
     "cover": "co4oj1",
     "artwork": [
@@ -480881,6 +480894,10 @@
       {
         "distributor": "steam",
         "id": "2986590"
+      },
+      {
+        "distributor": "google_play",
+        "id": "com.BASEDKICK.HYPNOSYNC"
       }
     ],
     "id_igdb": "375040",
@@ -507823,12 +507840,20 @@
     "executables": [],
     "third_party_skus": [
       {
+        "distributor": "steam",
+        "id": "2738170"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9N3WDBQSFHVF"
+      },
+      {
         "distributor": "xbox",
         "id": "9P43B4SRJK0S"
       },
       {
-        "distributor": "steam",
-        "id": "2738170"
+        "distributor": "xbox",
+        "id": "9N7HF9LX23D1"
       }
     ],
     "id_igdb": "333201",
@@ -550292,7 +550317,20 @@
     "name": "Attack on Titan 3",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2916700"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9MT4F57F7CVW"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P9HX57F81QN"
+      }
+    ],
     "id_igdb": "404715",
     "cover": "cocn7y",
     "artwork": [
@@ -550305,7 +550343,12 @@
     "name": "Double Whammy",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2984800"
+      }
+    ],
     "id_igdb": "302084",
     "cover": "codf5i",
     "artwork": [
@@ -550319,7 +550362,12 @@
     "name": "Space Delivery",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4141230"
+      }
+    ],
     "id_igdb": "329081",
     "cover": "cob0rj",
     "artwork": [
@@ -550332,7 +550380,12 @@
     "name": "Gold Miner: Party Rush",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4815320"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -550343,7 +550396,12 @@
     "name": "Weiß Schwarz Online",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3101840"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -550351,10 +550409,15 @@
   },
   {
     "id": "1577897786349723648",
-    "name": "771: Smile and work",
+    "name": "771: Smile and Work",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3916430"
+      }
+    ],
     "id_igdb": "430267",
     "cover": "codeet",
     "artwork": [
@@ -550367,7 +550430,12 @@
     "name": "Kintsugi Cottage",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5085380"
+      }
+    ],
     "id_igdb": "428734",
     "cover": "codbvf",
     "artwork": [
@@ -550380,7 +550448,12 @@
     "name": "Specimen Zero",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5392300"
+      }
+    ],
     "id_igdb": "338661",
     "cover": "co9mnz",
     "artwork": null,
@@ -550391,7 +550464,12 @@
     "name": "Rally Panic with the BRO!",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5111930"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -550402,7 +550480,12 @@
     "name": "Elancia Replay Online",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5302530"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -550411,6 +550494,186 @@
   {
     "id": "1577897834211053568",
     "name": "Fresh Today",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1578260461332467722",
+    "name": "Agent of Strange: Arrival",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1578260488872009829",
+    "name": "Biofactory",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "331037",
+    "cover": "cobqm3",
+    "artwork": null,
+    "url": "biofactory"
+  },
+  {
+    "id": "1578260497172533361",
+    "name": "Chess You",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "209896",
+    "cover": "co93g6",
+    "artwork": [
+      "ar37g0"
+    ],
+    "url": "fritz-and-chesster-learn-to-play-chess-vol-1"
+  },
+  {
+    "id": "1578260582375886960",
+    "name": "DISK-Y",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "424533",
+    "cover": "cod6vj",
+    "artwork": [
+      "ar6us3",
+      "ar705k"
+    ],
+    "url": "disk-y"
+  },
+  {
+    "id": "1578260590902775858",
+    "name": "The Blood of Yidhra",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1578260631033749627",
+    "name": "Defilade",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "419311",
+    "cover": "cod1ap",
+    "artwork": [
+      "ar6p64"
+    ],
+    "url": "defilade"
+  },
+  {
+    "id": "1578260639875604480",
+    "name": "Lootale Slash",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "398330",
+    "cover": "codtbl",
+    "artwork": null,
+    "url": "lootale-slash"
+  },
+  {
+    "id": "1578260645110091787",
+    "name": "Carnival: Tidy Up!",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "431635",
+    "cover": null,
+    "artwork": [
+      "ar73v8"
+    ],
+    "url": "carnival-tidy-up"
+  },
+  {
+    "id": "1578260653347442799",
+    "name": "Amberfall: Village Defense",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1578260660620497078",
+    "name": "Grave Benders",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1578260689523572809",
+    "name": "Wing Commander II: Vengeance of the Kilrathi - 35th Anniversary Edition",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "428357",
+    "cover": "codbbf",
+    "artwork": [
+      "ar6z51"
+    ],
+    "url": "wing-commander-ii-vengeance-of-the-kilrathi-35th-anniversary-edition"
+  },
+  {
+    "id": "1578260710495100988",
+    "name": "SCRAPSCRAP",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "432343",
+    "cover": "codt91",
+    "artwork": [
+      "ar759v"
+    ],
+    "url": "scrapscrap"
+  },
+  {
+    "id": "1578260723543580672",
+    "name": "Tidy Up The Christmas Shop",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "428999",
+    "cover": "codce9",
+    "artwork": [
+      "ar70ma"
+    ],
+    "url": "tidy-up-the-christmas-shop"
+  },
+  {
+    "id": "1578260729952211044",
+    "name": "RC Tandems",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "427142",
+    "cover": null,
+    "artwork": null,
+    "url": "rc-tandems"
+  },
+  {
+    "id": "1578260735568650331",
+    "name": "Dotti.fy",
     "aliases": [],
     "executables": [],
     "third_party_skus": [],
