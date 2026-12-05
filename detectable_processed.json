@@ -221097,7 +221097,7 @@
   },
   {
     "id": "1282445419770806365",
-    "name": "Monument Valley II",
+    "name": "Monument Valley II: Panoramic Edition",
     "aliases": [],
     "executables": [
       {
@@ -221107,6 +221107,10 @@
       }
     ],
     "third_party_skus": [
+      {
+        "distributor": "xbox",
+        "id": "9NTXJP9733WK"
+      },
       {
         "distributor": "epic",
         "id": "E6ABEBFDA00F45E2B3B9BA79970BC511"
@@ -221118,10 +221122,6 @@
       {
         "distributor": "google_play",
         "id": "com.ustwo.monumentvalley2"
-      },
-      {
-        "distributor": "xbox",
-        "id": "9NTXJP9733WK"
       }
     ],
     "id_igdb": "203388",
@@ -227185,7 +227185,7 @@
   },
   {
     "id": "1301229204310065254",
-    "name": "The Legend of Heroes: Trails Through Daybreak",
+    "name": "The Legend of Heroes: Trails through Daybreak",
     "aliases": [],
     "executables": [
       {
@@ -227197,7 +227197,7 @@
     "third_party_skus": [
       {
         "distributor": "steam",
-        "id": "2138610"
+        "id": "1811950"
       },
       {
         "distributor": "epic",
@@ -227205,7 +227205,7 @@
       },
       {
         "distributor": "steam",
-        "id": "1811950"
+        "id": "2138610"
       }
     ],
     "id_igdb": "141833",
@@ -272568,6 +272568,10 @@
       {
         "distributor": "steam",
         "id": "3587610"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9MSMZMS1TV65"
       }
     ],
     "id_igdb": "325202",
@@ -304899,6 +304903,10 @@
         "id": "1209970"
       },
       {
+        "distributor": "xbox",
+        "id": "9NC10HW6XF01"
+      },
+      {
         "distributor": "epic",
         "id": "E7EDF6103A6543FABEE1C567589909F1"
       }
@@ -309004,6 +309012,10 @@
       {
         "distributor": "steam",
         "id": "3616280"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PL89ZX5XBNG"
       }
     ],
     "id_igdb": "349047",
@@ -394792,7 +394804,7 @@
   },
   {
     "id": "1442721500196241579",
-    "name": "Botsu",
+    "name": "ROBOBASH",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -476763,7 +476775,7 @@
   },
   {
     "id": "1473517543330152642",
-    "name": "MANIFESTO",
+    "name": "MANIFESTO: The Capitalism Roguelike",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -549996,6 +550008,10 @@
       {
         "distributor": "google_play",
         "id": "com.HoYoverse.Planet"
+      },
+      {
+        "distributor": "epic",
+        "id": "05614EB832A74C13BB1EB1DA37792DF7"
       }
     ],
     "id_igdb": "370095",
@@ -550507,7 +550523,12 @@
     "name": "Agent of Strange: Arrival",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4424740"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -550518,7 +550539,12 @@
     "name": "Biofactory",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3469420"
+      }
+    ],
     "id_igdb": "331037",
     "cover": "cobqm3",
     "artwork": null,
@@ -550529,7 +550555,12 @@
     "name": "Chess You",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4200020"
+      }
+    ],
     "id_igdb": "209896",
     "cover": "co93g6",
     "artwork": [
@@ -550542,7 +550573,12 @@
     "name": "DISK-Y",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5088960"
+      }
+    ],
     "id_igdb": "424533",
     "cover": "cod6vj",
     "artwork": [
@@ -550556,7 +550592,12 @@
     "name": "The Blood of Yidhra",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4643800"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -550567,7 +550608,12 @@
     "name": "Defilade",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5246700"
+      }
+    ],
     "id_igdb": "419311",
     "cover": "cod1ap",
     "artwork": [
@@ -550580,7 +550626,12 @@
     "name": "Lootale Slash",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5253350"
+      }
+    ],
     "id_igdb": "398330",
     "cover": "codtbl",
     "artwork": null,
@@ -550591,7 +550642,12 @@
     "name": "Carnival: Tidy Up!",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5360050"
+      }
+    ],
     "id_igdb": "431635",
     "cover": null,
     "artwork": [
@@ -550604,7 +550660,12 @@
     "name": "Amberfall: Village Defense",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5372890"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -550615,7 +550676,12 @@
     "name": "Grave Benders",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3558830"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -550626,7 +550692,12 @@
     "name": "Wing Commander II: Vengeance of the Kilrathi - 35th Anniversary Edition",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2008730"
+      }
+    ],
     "id_igdb": "428357",
     "cover": "codbbf",
     "artwork": [
@@ -550639,7 +550710,12 @@
     "name": "SCRAPSCRAP",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5279840"
+      }
+    ],
     "id_igdb": "432343",
     "cover": "codt91",
     "artwork": [
@@ -550649,10 +550725,15 @@
   },
   {
     "id": "1578260723543580672",
-    "name": "Tidy Up The Christmas Shop",
+    "name": "Tidy Up the Christmas Shop",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5191240"
+      }
+    ],
     "id_igdb": "428999",
     "cover": "codce9",
     "artwork": [
@@ -550665,7 +550746,12 @@
     "name": "RC Tandems",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "epic",
+        "id": "CB65CCDD9CE94BAEB0417E791000CF69"
+      }
+    ],
     "id_igdb": "427142",
     "cover": null,
     "artwork": null,
@@ -550681,5 +550767,153 @@
     "cover": null,
     "artwork": null,
     "url": null
+  },
+  {
+    "id": "1578622365552877602",
+    "name": "Keyframes",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "309185",
+    "cover": "co91kg",
+    "artwork": null,
+    "url": "keyframes"
+  },
+  {
+    "id": "1578622428681347112",
+    "name": "High Voltage",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "418103",
+    "cover": "cocwqv",
+    "artwork": [
+      "ar6llc"
+    ],
+    "url": "high-voltage--1"
+  },
+  {
+    "id": "1578622464219549848",
+    "name": "President FC: Football Club Owner",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1578622470494228634",
+    "name": "Ashram Online",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "419128",
+    "cover": "cocy8i",
+    "artwork": [
+      "ar6mmc"
+    ],
+    "url": "ashram-online"
+  },
+  {
+    "id": "1578622483085660332",
+    "name": "OUTLIER",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "431129",
+    "cover": "codfou",
+    "artwork": [
+      "ar759w"
+    ],
+    "url": "outlier--1"
+  },
+  {
+    "id": "1578622494103969883",
+    "name": "An Eggcellent Sorting Game",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "428301",
+    "cover": "code86",
+    "artwork": [
+      "ar6z6m",
+      "ar6z6l"
+    ],
+    "url": "an-eggcellent-sorting-game"
+  },
+  {
+    "id": "1578622501234413710",
+    "name": "One Tank Trip",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "432914",
+    "cover": "codukl",
+    "artwork": null,
+    "url": "one-tank-trip"
+  },
+  {
+    "id": "1578622504438866102",
+    "name": "Unfit",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "431941",
+    "cover": "codpej",
+    "artwork": [
+      "ar74fy"
+    ],
+    "url": "unfit"
+  },
+  {
+    "id": "1578622508695949354",
+    "name": "Crazy Volleyball",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1578622522327568519",
+    "name": "Carrot Planet",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "431420",
+    "cover": "codgch",
+    "artwork": [
+      "ar73je",
+      "ar73jf"
+    ],
+    "url": "carrot-planet"
+  },
+  {
+    "id": "1578622529348575404",
+    "name": "Rayman Origins Enhanced Edition",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "403490",
+    "cover": "coc4uv",
+    "artwork": [
+      "ar74w8"
+    ],
+    "url": "rayman-origins-enhanced-edition"
+  },
+  {
+    "id": "1578622537145782352",
+    "name": "Flowbound",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "429946",
+    "cover": "codgec",
+    "artwork": null,
+    "url": "flowbound"
   }
 ]
