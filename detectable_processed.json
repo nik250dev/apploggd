@@ -251402,6 +251402,10 @@
     ],
     "third_party_skus": [
       {
+        "distributor": "xbox",
+        "id": "9PNTQNFWG75Z"
+      },
+      {
         "distributor": "steam",
         "id": "1601330"
       }
@@ -257512,7 +257516,7 @@
   },
   {
     "id": "1387900409267355860",
-    "name": "Cats Hidden in Bali",
+    "name": "Travellin Cats in Bali",
     "aliases": [],
     "executables": [
       {
@@ -294025,7 +294029,9 @@
   {
     "id": "1428185799777587230",
     "name": "The Black Guards of Odom: Desert Town Prison",
-    "aliases": [],
+    "aliases": [
+      "The Black Guards of Odom - Desert Town Prison"
+    ],
     "executables": [],
     "third_party_skus": [
       {
@@ -474159,12 +474165,32 @@
     "executables": [],
     "third_party_skus": [
       {
+        "distributor": "steam",
+        "id": "4004820"
+      },
+      {
+        "distributor": "steam",
+        "id": "104548"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P33Z32FH139"
+      },
+      {
+        "distributor": "steam",
+        "id": "104500"
+      },
+      {
         "distributor": "xbox",
         "id": "9NL8MF491NRZ"
       },
       {
-        "distributor": "steam",
-        "id": "4004820"
+        "distributor": "xbox",
+        "id": "9N40V65R2R3R"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NQNFXH7CVBF"
       }
     ],
     "id_igdb": "362044",
@@ -507852,20 +507878,24 @@
     "executables": [],
     "third_party_skus": [
       {
-        "distributor": "steam",
-        "id": "2738170"
+        "distributor": "xbox",
+        "id": "9N4K9N3HSF89"
       },
       {
         "distributor": "xbox",
-        "id": "9N3WDBQSFHVF"
+        "id": "9N7HF9LX23D1"
       },
       {
         "distributor": "xbox",
         "id": "9P43B4SRJK0S"
       },
       {
+        "distributor": "steam",
+        "id": "2738170"
+      },
+      {
         "distributor": "xbox",
-        "id": "9N7HF9LX23D1"
+        "id": "9N3WDBQSFHVF"
       }
     ],
     "id_igdb": "333201",
@@ -550316,8 +550346,20 @@
     "executables": [],
     "third_party_skus": [
       {
+        "distributor": "epic",
+        "id": "CE26A4CFB7A446EC9802B0CBBA18B47C"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9N9QP9WZXTK1"
+      },
+      {
         "distributor": "steam",
         "id": "4084710"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9N604NGFJS4X"
       }
     ],
     "id_igdb": "404044",
@@ -550773,7 +550815,12 @@
     "name": "Keyframes",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2540650"
+      }
+    ],
     "id_igdb": "309185",
     "cover": "co91kg",
     "artwork": null,
@@ -550784,7 +550831,12 @@
     "name": "High Voltage",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5132310"
+      }
+    ],
     "id_igdb": "418103",
     "cover": "cocwqv",
     "artwork": [
@@ -550797,7 +550849,12 @@
     "name": "President FC: Football Club Owner",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5129200"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -550808,7 +550865,12 @@
     "name": "Ashram Online",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5188230"
+      }
+    ],
     "id_igdb": "419128",
     "cover": "cocy8i",
     "artwork": [
@@ -550818,10 +550880,15 @@
   },
   {
     "id": "1578622483085660332",
-    "name": "OUTLIER",
+    "name": "OUTLiER",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5207980"
+      }
+    ],
     "id_igdb": "431129",
     "cover": "codfou",
     "artwork": [
@@ -550834,7 +550901,16 @@
     "name": "An Eggcellent Sorting Game",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5258490"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PFTB6R1011X"
+      }
+    ],
     "id_igdb": "428301",
     "cover": "code86",
     "artwork": [
@@ -550848,7 +550924,12 @@
     "name": "One Tank Trip",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5483960"
+      }
+    ],
     "id_igdb": "432914",
     "cover": "codukl",
     "artwork": null,
@@ -550859,7 +550940,12 @@
     "name": "Unfit",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5402540"
+      }
+    ],
     "id_igdb": "431941",
     "cover": "codpej",
     "artwork": [
@@ -550872,7 +550958,12 @@
     "name": "Crazy Volleyball",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5500490"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -550883,7 +550974,12 @@
     "name": "Carrot Planet",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5520870"
+      }
+    ],
     "id_igdb": "431420",
     "cover": "codgch",
     "artwork": [
@@ -550894,10 +550990,19 @@
   },
   {
     "id": "1578622529348575404",
-    "name": "Rayman Origins Enhanced Edition",
+    "name": "Rayman Origins: Enhanced Edition",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "xbox",
+        "id": "9PHH9TN3PSCG"
+      },
+      {
+        "distributor": "steam",
+        "id": "4315530"
+      }
+    ],
     "id_igdb": "403490",
     "cover": "coc4uv",
     "artwork": [
