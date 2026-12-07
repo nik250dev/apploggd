@@ -15717,7 +15717,7 @@
   },
   {
     "id": "425751000477990922",
-    "name": "Who's Your Daddy",
+    "name": "Who's Your Daddy?!",
     "aliases": [],
     "executables": [
       {
@@ -15728,16 +15728,16 @@
     ],
     "third_party_skus": [
       {
+        "distributor": "xbox",
+        "id": "9NG3C8RL2SLN"
+      },
+      {
         "distributor": "epic",
         "id": "63D0293742C943D68B88AF4173B1A5D0"
       },
       {
         "distributor": "steam",
         "id": "427730"
-      },
-      {
-        "distributor": "xbox",
-        "id": "9NG3C8RL2SLN"
       }
     ],
     "id_igdb": "15746",
@@ -36231,7 +36231,7 @@
     ],
     "executables": [
       {
-        "name": "hex.exe",
+        "name": "hex shards of fate/hex.exe",
         "os": "win32",
         "is_launcher": false
       }
@@ -232263,6 +232263,10 @@
     ],
     "third_party_skus": [
       {
+        "distributor": "google_play",
+        "id": "com.aihasto.miside.android"
+      },
+      {
         "distributor": "steam",
         "id": "2527500"
       }
@@ -294848,7 +294852,7 @@
   },
   {
     "id": "1428186286539149484",
-    "name": "Winion Virus",
+    "name": "WINION VIRUS",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
