@@ -16801,6 +16801,10 @@
     ],
     "third_party_skus": [
       {
+        "distributor": "xbox",
+        "id": "BNGT6SZBFM2T"
+      },
+      {
         "distributor": "steam",
         "id": "367500"
       }
@@ -489703,6 +489707,10 @@
       {
         "distributor": "steam",
         "id": "4005090"
+      },
+      {
+        "distributor": "google_play",
+        "id": "com.shiromofufactory.dungeonantiqua2"
       }
     ],
     "id_igdb": "384193",
@@ -537673,6 +537681,10 @@
     "executables": [],
     "third_party_skus": [
       {
+        "distributor": "xbox",
+        "id": "9NT0WK0QG9P2"
+      },
+      {
         "distributor": "steam",
         "id": "2870790"
       }
@@ -551024,5 +551036,23 @@
     "cover": "codgec",
     "artwork": null,
     "url": "flowbound"
+  },
+  {
+    "id": "1579636392680751104",
+    "name": "EXODUS",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3230960"
+      }
+    ],
+    "id_igdb": "279621",
+    "cover": "coaott",
+    "artwork": [
+      "ar4h0l"
+    ],
+    "url": "exodus--5"
   }
 ]
