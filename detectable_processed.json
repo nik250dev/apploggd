@@ -160511,6 +160511,10 @@
     ],
     "third_party_skus": [
       {
+        "distributor": "google_play",
+        "id": "com.xtreaming.eternalquest"
+      },
+      {
         "distributor": "steam",
         "id": "1385300"
       }
@@ -173256,6 +173260,14 @@
       {
         "distributor": "steam",
         "id": "2225070"
+      },
+      {
+        "distributor": "epic",
+        "id": "B04882669B2E495E9F747C8560488C93"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9N01MR5LF53S"
       }
     ],
     "id_igdb": "133807",
@@ -314863,6 +314875,10 @@
     "executables": [],
     "third_party_skus": [
       {
+        "distributor": "xbox",
+        "id": "9NVS570HF8L5"
+      },
+      {
         "distributor": "steam",
         "id": "3981950"
       }
@@ -379722,12 +379738,16 @@
     "executables": [],
     "third_party_skus": [
       {
+        "distributor": "steam",
+        "id": "2381430"
+      },
+      {
         "distributor": "xbox",
         "id": "9N8HZGHN55JD"
       },
       {
-        "distributor": "steam",
-        "id": "2381430"
+        "distributor": "xbox",
+        "id": "9NBXK6BR210D"
       },
       {
         "distributor": "xbox",
@@ -488829,6 +488849,10 @@
       {
         "distributor": "steam",
         "id": "4180840"
+      },
+      {
+        "distributor": "epic",
+        "id": "9054B8BBE77348439E4982D567932ADF"
       }
     ],
     "id_igdb": "388342",
@@ -549320,7 +549344,12 @@
     "name": "Zero Ops",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5633330"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -551069,8 +551098,23 @@
     "id": "1579636392680751104",
     "name": "EXODUS",
     "aliases": [],
-    "executables": [],
+    "executables": [
+      {
+        "name": "exodus-win64-shipping.exe",
+        "os": "win32",
+        "is_launcher": false
+      },
+      {
+        "name": "exodus.exe",
+        "os": "win32",
+        "is_launcher": false
+      }
+    ],
     "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5008520"
+      },
       {
         "distributor": "steam",
         "id": "3230960"
@@ -551088,7 +551132,20 @@
     "name": "Aeterna Lucis",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2710920"
+      },
+      {
+        "distributor": "epic",
+        "id": "08443DE91961490B94E722227AC0CC1E"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9N238BVKP988"
+      }
+    ],
     "id_igdb": "280572",
     "cover": "codssi",
     "artwork": [
@@ -551102,7 +551159,24 @@
     "name": "Thief: The Dark Project Remastered",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "xbox",
+        "id": "9P858BX7N341"
+      },
+      {
+        "distributor": "steam",
+        "id": "4200960"
+      },
+      {
+        "distributor": "epic",
+        "id": "D1105AF541D64F00B925D6CDBA7192FB"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NTX60XKGBP1"
+      }
+    ],
     "id_igdb": "405156",
     "cover": "ar60zi",
     "artwork": [
@@ -551119,7 +551193,12 @@
     "name": "Among the Waves",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3347690"
+      }
+    ],
     "id_igdb": "350929",
     "cover": "coa184",
     "artwork": [
@@ -551133,7 +551212,12 @@
     "name": "Charm Studies",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4541930"
+      }
+    ],
     "id_igdb": "400215",
     "cover": "coc07o",
     "artwork": [
@@ -551146,7 +551230,12 @@
     "name": "Rule of Iron: Dark Age",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4010050"
+      }
+    ],
     "id_igdb": "433954",
     "cover": "codwhk",
     "artwork": [
@@ -551156,10 +551245,15 @@
   },
   {
     "id": "1580072293810307082",
-    "name": "Sushi On Wheels",
+    "name": "Sushi on Wheels",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3749760"
+      }
+    ],
     "id_igdb": "386292",
     "cover": "cobhyy",
     "artwork": [
@@ -551172,7 +551266,12 @@
     "name": "Little Writer Desktop Companion",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4672770"
+      }
+    ],
     "id_igdb": "432376",
     "cover": null,
     "artwork": null,
@@ -551183,7 +551282,12 @@
     "name": "Factory Time",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4021110"
+      }
+    ],
     "id_igdb": "382325",
     "cover": "cobi2o",
     "artwork": [
@@ -551196,7 +551300,12 @@
     "name": "Froguelike",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2315020"
+      }
+    ],
     "id_igdb": "244836",
     "cover": "co7hax",
     "artwork": [
@@ -551209,7 +551318,12 @@
     "name": "Neighborhoods",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3922000"
+      }
+    ],
     "id_igdb": "403820",
     "cover": "coc5ew",
     "artwork": [
@@ -551219,10 +551333,15 @@
   },
   {
     "id": "1580072350802645182",
-    "name": "Ship or Burn: coop express",
+    "name": "Ship or Burn! Coop express",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4595980"
+      }
+    ],
     "id_igdb": "424728",
     "cover": "cod874",
     "artwork": [
@@ -551235,7 +551354,12 @@
     "name": "The False Alice: Retold Tale",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4013270"
+      }
+    ],
     "id_igdb": "371528",
     "cover": "cocsff",
     "artwork": null,
@@ -551246,7 +551370,12 @@
     "name": "AetherCycle",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4504970"
+      }
+    ],
     "id_igdb": "399767",
     "cover": "coc0dq",
     "artwork": [
@@ -551259,7 +551388,12 @@
     "name": "Paint it Back!",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "385250"
+      }
+    ],
     "id_igdb": "16311",
     "cover": "co3qri",
     "artwork": [
@@ -551272,7 +551406,12 @@
     "name": "Love is Undead",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4535780"
+      }
+    ],
     "id_igdb": "80611",
     "cover": "co2h80",
     "artwork": [
@@ -551285,7 +551424,16 @@
     "name": "Blitzkrieg 3",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "366650"
+      },
+      {
+        "distributor": "steam",
+        "id": "235380"
+      }
+    ],
     "id_igdb": "10243",
     "cover": "co1r87",
     "artwork": [
@@ -551295,10 +551443,15 @@
   },
   {
     "id": "1580072402220486697",
-    "name": "Secrets Of Suburbia",
+    "name": "Secrets of Suburbia",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3111050"
+      }
+    ],
     "id_igdb": "372920",
     "cover": "codsw4",
     "artwork": [
@@ -551311,7 +551464,12 @@
     "name": "Heretic's Rapture",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4332550"
+      }
+    ],
     "id_igdb": "399242",
     "cover": "cobyve",
     "artwork": [
@@ -551324,7 +551482,12 @@
     "name": "MetalMercs",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3045070"
+      }
+    ],
     "id_igdb": "311886",
     "cover": "codf14",
     "artwork": [
@@ -551338,7 +551501,12 @@
     "name": "Planet No More",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4456110"
+      }
+    ],
     "id_igdb": "422218",
     "cover": "cod2za",
     "artwork": [
@@ -551352,7 +551520,12 @@
     "name": "Barnburners",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4842990"
+      }
+    ],
     "id_igdb": "422638",
     "cover": "cod3p8",
     "artwork": [
@@ -551365,7 +551538,12 @@
     "name": "MMOS: MMO Simulator",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4873130"
+      }
+    ],
     "id_igdb": "423904",
     "cover": "cod5gx",
     "artwork": [
@@ -551378,7 +551556,12 @@
     "name": "Very Safe Dino Park",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4311530"
+      }
+    ],
     "id_igdb": "408586",
     "cover": "cocc5v",
     "artwork": [
@@ -551391,7 +551574,12 @@
     "name": "Flightline",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4745300"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -551402,7 +551590,12 @@
     "name": "One More Depth",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3636600"
+      }
+    ],
     "id_igdb": "163255",
     "cover": null,
     "artwork": null,
@@ -551413,7 +551606,12 @@
     "name": "Thveit",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3924780"
+      }
+    ],
     "id_igdb": "412083",
     "cover": "cocob8",
     "artwork": [
@@ -551426,7 +551624,12 @@
     "name": "The Divided",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4735330"
+      }
+    ],
     "id_igdb": "423316",
     "cover": "cod4le",
     "artwork": [
@@ -551439,7 +551642,12 @@
     "name": "PawPaint",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4776250"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -551450,7 +551658,12 @@
     "name": "Arcane Abyss",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4966990"
+      }
+    ],
     "id_igdb": "432068",
     "cover": "codsop",
     "artwork": [
@@ -551463,7 +551676,12 @@
     "name": "Dungeons & Dragons: Long Rest Tavern",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2837690"
+      }
+    ],
     "id_igdb": "415176",
     "cover": "cocrrd",
     "artwork": [
@@ -551476,7 +551694,12 @@
     "name": "Lambslide",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4226570"
+      }
+    ],
     "id_igdb": "415540",
     "cover": "codtd8",
     "artwork": [
@@ -551489,7 +551712,12 @@
     "name": "Wish Impossible",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5183520"
+      }
+    ],
     "id_igdb": "428597",
     "cover": "codbmv",
     "artwork": [
@@ -551503,7 +551731,12 @@
     "name": "Experiment 15",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5164820"
+      }
+    ],
     "id_igdb": "420390",
     "cover": "cod6u9",
     "artwork": [
@@ -551516,7 +551749,12 @@
     "name": "The Arcane Open",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5277960"
+      }
+    ],
     "id_igdb": "424203",
     "cover": "cod60w",
     "artwork": [
@@ -551526,10 +551764,23 @@
   },
   {
     "id": "1580072622291558576",
-    "name": "A Game About Digging a Hole Together",
+    "name": "A Game About Digging A Hole Together",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "epic",
+        "id": "1B5ECF557890474792763E6A80AF336B"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NB9DVK9HXVF"
+      },
+      {
+        "distributor": "steam",
+        "id": "4018610"
+      }
+    ],
     "id_igdb": "420890",
     "cover": "cod0sp",
     "artwork": [
@@ -551542,7 +551793,12 @@
     "name": "Love Locks",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5288650"
+      }
+    ],
     "id_igdb": "430283",
     "cover": "codefr",
     "artwork": [
@@ -551555,7 +551811,12 @@
     "name": "Toast Flipper",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5404590"
+      }
+    ],
     "id_igdb": "432173",
     "cover": "coduer",
     "artwork": [
@@ -551568,7 +551829,12 @@
     "name": "Farmed & Dangerous",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4533230"
+      }
+    ],
     "id_igdb": "121180",
     "cover": "co2vmc",
     "artwork": [
@@ -551581,7 +551847,12 @@
     "name": "Lost Luggage",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5369070"
+      }
+    ],
     "id_igdb": "432169",
     "cover": "codsx0",
     "artwork": [
@@ -551595,7 +551866,12 @@
     "name": "Mailed It!",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5262990"
+      }
+    ],
     "id_igdb": "282662",
     "cover": "co7mjb",
     "artwork": null,
@@ -551606,7 +551882,12 @@
     "name": "Corner Cutters",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5406740"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -551617,7 +551898,12 @@
     "name": "Rent Out Together",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4640760"
+      }
+    ],
     "id_igdb": "428863",
     "cover": "codc50",
     "artwork": [
@@ -551630,7 +551916,12 @@
     "name": "Dreadmiles",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5454720"
+      }
+    ],
     "id_igdb": "425500",
     "cover": "cod7vl",
     "artwork": [
@@ -551643,7 +551934,12 @@
     "name": "EXOSECTOR",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5478710"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -551654,7 +551950,12 @@
     "name": "Just Another Gambler",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5491830"
+      }
+    ],
     "id_igdb": "427464",
     "cover": "codafv",
     "artwork": [
@@ -551667,7 +551968,12 @@
     "name": "Haishin",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5513980"
+      }
+    ],
     "id_igdb": "431386",
     "cover": "codgae",
     "artwork": [
@@ -551680,7 +551986,12 @@
     "name": "Lycans 2",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5312560"
+      }
+    ],
     "id_igdb": "427096",
     "cover": "cod9ur",
     "artwork": [
@@ -551690,10 +552001,15 @@
   },
   {
     "id": "1580072703186964511",
-    "name": "RIP ME!",
+    "name": "Rip Me!",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5458160"
+      }
+    ],
     "id_igdb": "431246",
     "cover": "codfve",
     "artwork": [
@@ -551707,7 +552023,12 @@
     "name": "GridController",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3463440"
+      }
+    ],
     "id_igdb": "433523",
     "cover": "codvr8",
     "artwork": null,
@@ -551718,7 +552039,12 @@
     "name": "Depthline",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5565650"
+      }
+    ],
     "id_igdb": "432258",
     "cover": null,
     "artwork": null,
@@ -551729,7 +552055,12 @@
     "name": "Conan: The Black Pyramid",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5367670"
+      }
+    ],
     "id_igdb": "429372",
     "cover": "coddwg",
     "artwork": [
@@ -551742,7 +552073,12 @@
     "name": "Stuck On Me",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5589670"
+      }
+    ],
     "id_igdb": "433475",
     "cover": "codvor",
     "artwork": [
@@ -551756,7 +552092,12 @@
     "name": "Last Call Market",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5515960"
+      }
+    ],
     "id_igdb": "429579",
     "cover": "codstn",
     "artwork": [
@@ -551769,7 +552110,12 @@
     "name": "SUPERIOT",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3196640"
+      }
+    ],
     "id_igdb": "433359",
     "cover": "codw5k",
     "artwork": [
@@ -551779,10 +552125,15 @@
   },
   {
     "id": "1580072787240951954",
-    "name": "Inari: The Seven Daughters",
+    "name": "INARI: The Seven Daughters",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3910680"
+      }
+    ],
     "id_igdb": "384014",
     "cover": "coduk1",
     "artwork": [
@@ -551796,7 +552147,12 @@
     "name": "Block Jam",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "xbox",
+        "id": "9NQZFJH9LB8X"
+      }
+    ],
     "id_igdb": "323702",
     "cover": "coduj0",
     "artwork": [
@@ -551804,5 +552160,221 @@
       "ar76xi"
     ],
     "url": "block-jam"
+  },
+  {
+    "id": "1580434167731196113",
+    "name": "Lynium: Play the Rhythm",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "1415010"
+      }
+    ],
+    "id_igdb": "158628",
+    "cover": "co45j5",
+    "artwork": [
+      "arxkd"
+    ],
+    "url": "lynium-play-the-rhythm"
+  },
+  {
+    "id": "1580434322790293555",
+    "name": "Koishi’s Fishing Journal",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5193770"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1580434368340692992",
+    "name": "CHASA : Twilight Reaper",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5546750"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1580434395079254046",
+    "name": "Night Lab",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5541730"
+      }
+    ],
+    "id_igdb": "432011",
+    "cover": "coduhb",
+    "artwork": [
+      "ar75hw"
+    ],
+    "url": "night-lab"
+  },
+  {
+    "id": "1580434119504953354",
+    "name": "The Poker Saint",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1580434131689406515",
+    "name": "Fakutori",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "309309",
+    "cover": "cocb9l",
+    "artwork": [
+      "ar3149"
+    ],
+    "url": "fakutori"
+  },
+  {
+    "id": "1580434159703429140",
+    "name": "Lucky Me",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "123996",
+    "cover": "co6drv",
+    "artwork": null,
+    "url": "lucky-me-lucky-you"
+  },
+  {
+    "id": "1580434184369999872",
+    "name": "The Last Squad",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "349107",
+    "cover": "co9yzk",
+    "artwork": [
+      "ar444w"
+    ],
+    "url": "the-last-squad"
+  },
+  {
+    "id": "1580434196034232422",
+    "name": "Slice of Fortune",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "432354",
+    "cover": "codumu",
+    "artwork": [
+      "ar76yu"
+    ],
+    "url": "slice-of-fortune"
+  },
+  {
+    "id": "1580434206763393167",
+    "name": "The Grinch 2: Saving Christmas",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "409510",
+    "cover": "cocddb",
+    "artwork": [
+      "ar6adi"
+    ],
+    "url": "the-grinch-2-saving-christmas"
+  },
+  {
+    "id": "1580434233078587442",
+    "name": "Tidy Wizard: A Place For Every Plate",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "411998",
+    "cover": "coclyo",
+    "artwork": [
+      "ar6cw4"
+    ],
+    "url": "tidy-wizard-a-place-for-every-plate"
+  },
+  {
+    "id": "1580434307237945395",
+    "name": "MOTHERSHIP: The Last Stand",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1580434315844653087",
+    "name": "Just Shovel It!",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "44741",
+    "cover": "co7swb",
+    "artwork": [
+      "ar4q4r"
+    ],
+    "url": "power-shovel"
+  },
+  {
+    "id": "1580434349571047485",
+    "name": "Somnium Space",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "107400",
+    "cover": "co2y9w",
+    "artwork": null,
+    "url": "somnium-space"
+  },
+  {
+    "id": "1580434359641571368",
+    "name": "Knit Knit: Tidy Up Together",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "429790",
+    "cover": "coddnr",
+    "artwork": [
+      "ar71bz"
+    ],
+    "url": "knit-knit-tidy-up-together"
+  },
+  {
+    "id": "1580434419108552817",
+    "name": "HeadKeeper",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "432902",
+    "cover": "coduka",
+    "artwork": [
+      "ar75n2"
+    ],
+    "url": "headkeeper"
   }
 ]
