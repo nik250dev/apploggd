@@ -7702,12 +7702,16 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "steam",
-        "id": "261640"
+        "distributor": "xbox",
+        "id": "BT056K0FLWHT"
       },
       {
         "distributor": "epic",
         "id": "6110C92696A54F108C8E9002713EA5F9"
+      },
+      {
+        "distributor": "steam",
+        "id": "261640"
       }
     ],
     "id_igdb": "6032",
@@ -76149,7 +76153,7 @@
   },
   {
     "id": "1124353778112548887",
-    "name": "Kyle is Famous",
+    "name": "Kyle Is Famous",
     "aliases": [],
     "executables": [
       {
@@ -296612,6 +296616,10 @@
     "executables": [],
     "third_party_skus": [
       {
+        "distributor": "xbox",
+        "id": "9NRP5C8ZRG6P"
+      },
+      {
         "distributor": "steam",
         "id": "2331280"
       }
@@ -315459,6 +315467,10 @@
     "aliases": [],
     "executables": [],
     "third_party_skus": [
+      {
+        "distributor": "xbox",
+        "id": "9P3K1NZWSGFS"
+      },
       {
         "distributor": "xbox",
         "id": "9MVGCQT48HX5"
@@ -499899,6 +499911,10 @@
       {
         "distributor": "steam",
         "id": "3412270"
+      },
+      {
+        "distributor": "google_play",
+        "id": "gg.encounter.thelostcards"
       }
     ],
     "id_igdb": "354540",
@@ -537902,7 +537918,7 @@
   },
   {
     "id": "1563402375044272260",
-    "name": "Sort The Bunnies",
+    "name": "Sort the Bunnies",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -552070,7 +552086,7 @@
   },
   {
     "id": "1580072739606233159",
-    "name": "Stuck On Me",
+    "name": "Stuck on Me",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -552234,7 +552250,12 @@
     "name": "The Poker Saint",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4413290"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -552245,7 +552266,12 @@
     "name": "Fakutori",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "1459800"
+      }
+    ],
     "id_igdb": "309309",
     "cover": "cocb9l",
     "artwork": [
@@ -552258,7 +552284,12 @@
     "name": "Lucky Me",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "1712270"
+      }
+    ],
     "id_igdb": "123996",
     "cover": "co6drv",
     "artwork": null,
@@ -552269,7 +552300,12 @@
     "name": "The Last Squad",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3600590"
+      }
+    ],
     "id_igdb": "349107",
     "cover": "co9yzk",
     "artwork": [
@@ -552282,7 +552318,12 @@
     "name": "Slice of Fortune",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4725220"
+      }
+    ],
     "id_igdb": "432354",
     "cover": "codumu",
     "artwork": [
@@ -552295,7 +552336,16 @@
     "name": "The Grinch 2: Saving Christmas",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "xbox",
+        "id": "9NH5JM5SM6Z9"
+      },
+      {
+        "distributor": "steam",
+        "id": "3470930"
+      }
+    ],
     "id_igdb": "409510",
     "cover": "cocddb",
     "artwork": [
@@ -552308,7 +552358,12 @@
     "name": "Tidy Wizard: A Place For Every Plate",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4982840"
+      }
+    ],
     "id_igdb": "411998",
     "cover": "coclyo",
     "artwork": [
@@ -552321,7 +552376,12 @@
     "name": "MOTHERSHIP: The Last Stand",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5375740"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -552329,10 +552389,15 @@
   },
   {
     "id": "1580434315844653087",
-    "name": "Just Shovel It!",
+    "name": "JUST SHOVEL IT!",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5128700"
+      }
+    ],
     "id_igdb": "44741",
     "cover": "co7swb",
     "artwork": [
@@ -552345,7 +552410,12 @@
     "name": "Somnium Space",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4891730"
+      }
+    ],
     "id_igdb": "107400",
     "cover": "co2y9w",
     "artwork": null,
@@ -552356,7 +552426,12 @@
     "name": "Knit Knit: Tidy Up Together",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5523370"
+      }
+    ],
     "id_igdb": "429790",
     "cover": "coddnr",
     "artwork": [
@@ -552369,12 +552444,238 @@
     "name": "HeadKeeper",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5237270"
+      }
+    ],
     "id_igdb": "432902",
     "cover": "coduka",
     "artwork": [
       "ar75n2"
     ],
     "url": "headkeeper"
+  },
+  {
+    "id": "1580796943762718731",
+    "name": "My Cat Cafe Simulator",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5588570"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1580796995092611153",
+    "name": "Ikemen Big Bang: A Dating Game About Potentially Hot Guys",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4593380"
+      }
+    ],
+    "id_igdb": "425897",
+    "cover": "cod8js",
+    "artwork": [
+      "ar6whf"
+    ],
+    "url": "ikemen-big-bang-a-dating-game-about-potentially-hot-guys"
+  },
+  {
+    "id": "1580796539515830424",
+    "name": "A Real Life Party",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "422330",
+    "cover": "cod35t",
+    "artwork": [
+      "ar6qui",
+      "ar6qug",
+      "ar6quj"
+    ],
+    "url": "a-real-life-party"
+  },
+  {
+    "id": "1580796575415017502",
+    "name": "CitaDrill",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "329383",
+    "cover": "ar5huu",
+    "artwork": [
+      "ar6p7r",
+      "ar6p7u",
+      "ar6p7t",
+      "ar6p7s",
+      "ar6p7v"
+    ],
+    "url": "citadrill"
+  },
+  {
+    "id": "1580796623448055900",
+    "name": "Topdeck Automat",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "392686",
+    "cover": "cobmw7",
+    "artwork": [
+      "ar5gfd",
+      "ar5gfc"
+    ],
+    "url": "topdeck-automat"
+  },
+  {
+    "id": "1580796687516041276",
+    "name": "Clay Clinic",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1580796737675857941",
+    "name": "Desktop Forge",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "419913",
+    "cover": "coczhg",
+    "artwork": [
+      "ar74nj"
+    ],
+    "url": "my-desktop-dwarf-taskbar-forge"
+  },
+  {
+    "id": "1580796780575195236",
+    "name": "Bye Bye Bonnie",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "415153",
+    "cover": "cocrqe",
+    "artwork": [
+      "ar6hvy"
+    ],
+    "url": "bye-bye-bonnie"
+  },
+  {
+    "id": "1580796888708423692",
+    "name": "Goblin Must Clean",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "432631",
+    "cover": "codu5n",
+    "artwork": [
+      "ar75ba",
+      "ar75bb"
+    ],
+    "url": "goblin-must-clean"
+  },
+  {
+    "id": "1580796900012064931",
+    "name": "Revline",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "429251",
+    "cover": "codcsw",
+    "artwork": [
+      "ar75dj"
+    ],
+    "url": "revline"
+  },
+  {
+    "id": "1580796936045338735",
+    "name": "Untangle The Internet",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "431506",
+    "cover": "codudq",
+    "artwork": [
+      "ar75hk",
+      "ar75hl"
+    ],
+    "url": "untangle-the-internet"
+  },
+  {
+    "id": "1580796960762241105",
+    "name": "Million Layer Gift Simulator",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1580797014831005918",
+    "name": "Drunken Goddess Reflux",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "399414",
+    "cover": "cobz6d",
+    "artwork": [
+      "ar5s4q"
+    ],
+    "url": "drunken-goddess-reflux"
+  },
+  {
+    "id": "1580797028907089942",
+    "name": "C.L.T.",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "432080",
+    "cover": "codsp6",
+    "artwork": null,
+    "url": "clt--1"
+  },
+  {
+    "id": "1580797038382157905",
+    "name": "Warlords IV: Heroes of Etheria",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "24182",
+    "cover": "co7ks4",
+    "artwork": [
+      "ar762y"
+    ],
+    "url": "warlords-iv-heroes-of-etheria"
+  },
+  {
+    "id": "1580797043977363456",
+    "name": "TrackMania",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "133807",
+    "cover": "ar5jk2",
+    "artwork": [
+      "ar58yt",
+      "ar5jk2",
+      "ar5jk3"
+    ],
+    "url": "trackmania--2"
   }
 ]
