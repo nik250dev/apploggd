@@ -244347,6 +244347,10 @@
     ],
     "third_party_skus": [
       {
+        "distributor": "xbox",
+        "id": "9NJ383M4K6ZL"
+      },
+      {
         "distributor": "steam",
         "id": "3164500"
       }
@@ -257307,6 +257311,10 @@
       {
         "distributor": "steam",
         "id": "2424010"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PBDDBWWC6FJ"
       }
     ],
     "id_igdb": "251927",
@@ -328496,6 +328504,10 @@
       {
         "distributor": "epic",
         "id": "A9130FA752B44F3983909956BA335B61"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P35LTBFBHPJ"
       }
     ],
     "id_igdb": "305017",
@@ -395430,6 +395442,10 @@
     "aliases": [],
     "executables": [],
     "third_party_skus": [
+      {
+        "distributor": "xbox",
+        "id": "9MW4G3GS8GWS"
+      },
       {
         "distributor": "steam",
         "id": "1385290"
@@ -552496,7 +552512,12 @@
     "name": "A Real Life Party",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4773720"
+      }
+    ],
     "id_igdb": "422330",
     "cover": "cod35t",
     "artwork": [
@@ -552511,7 +552532,16 @@
     "name": "CitaDrill",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3465440"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PDZB0NQNJLX"
+      }
+    ],
     "id_igdb": "329383",
     "cover": "ar5huu",
     "artwork": [
@@ -552528,7 +552558,12 @@
     "name": "Topdeck Automat",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4321920"
+      }
+    ],
     "id_igdb": "392686",
     "cover": "cobmw7",
     "artwork": [
@@ -552542,7 +552577,12 @@
     "name": "Clay Clinic",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4882500"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -552553,7 +552593,12 @@
     "name": "Desktop Forge",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5016990"
+      }
+    ],
     "id_igdb": "419913",
     "cover": "coczhg",
     "artwork": [
@@ -552566,7 +552611,12 @@
     "name": "Bye Bye Bonnie",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4556190"
+      }
+    ],
     "id_igdb": "415153",
     "cover": "cocrqe",
     "artwork": [
@@ -552579,7 +552629,12 @@
     "name": "Goblin Must Clean",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5524610"
+      }
+    ],
     "id_igdb": "432631",
     "cover": "codu5n",
     "artwork": [
@@ -552593,7 +552648,12 @@
     "name": "Revline",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5538260"
+      }
+    ],
     "id_igdb": "429251",
     "cover": "codcsw",
     "artwork": [
@@ -552603,10 +552663,15 @@
   },
   {
     "id": "1580796936045338735",
-    "name": "Untangle The Internet",
+    "name": "Untangle the Internet",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5577160"
+      }
+    ],
     "id_igdb": "431506",
     "cover": "codudq",
     "artwork": [
@@ -552620,7 +552685,12 @@
     "name": "Million Layer Gift Simulator",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5598710"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -552631,7 +552701,12 @@
     "name": "Drunken Goddess Reflux",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4150720"
+      }
+    ],
     "id_igdb": "399414",
     "cover": "cobz6d",
     "artwork": [
@@ -552644,7 +552719,12 @@
     "name": "C.L.T.",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5513420"
+      }
+    ],
     "id_igdb": "432080",
     "cover": "codsp6",
     "artwork": null,
@@ -552655,7 +552735,12 @@
     "name": "Warlords IV: Heroes of Etheria",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4834780"
+      }
+    ],
     "id_igdb": "24182",
     "cover": "co7ks4",
     "artwork": [
@@ -552677,5 +552762,272 @@
       "ar5jk3"
     ],
     "url": "trackmania--2"
+  },
+  {
+    "id": "1581159173016527018",
+    "name": "Train Sim World 3: BR Class 31",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "215996",
+    "cover": "co5t9e",
+    "artwork": [
+      "ar1zzh"
+    ],
+    "url": "train-sim-world-3-br-class-31-loco"
+  },
+  {
+    "id": "1581159189865304205",
+    "name": "Elements Destiny",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "143432",
+    "cover": "co2swy",
+    "artwork": [
+      "ar7230",
+      "ar722z",
+      "ar1v77"
+    ],
+    "url": "elements-destiny"
+  },
+  {
+    "id": "1581159208773099590",
+    "name": "3on3 Freestyle: Ultimate Edition",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "249818",
+    "cover": "co6hui",
+    "artwork": [
+      "ar2bbj"
+    ],
+    "url": "3on3-freestyle-ultimate-edition"
+  },
+  {
+    "id": "1581159219430686782",
+    "name": "Duck Run",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "309375",
+    "cover": "co8qcw",
+    "artwork": [
+      "ar3159"
+    ],
+    "url": "duck-run--1"
+  },
+  {
+    "id": "1581159271318691931",
+    "name": "Edenwound",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "357076",
+    "cover": "codd5x",
+    "artwork": [
+      "ar3w15",
+      "ar3w16"
+    ],
+    "url": "edenwound"
+  },
+  {
+    "id": "1581159310874906645",
+    "name": "HYPERyuki: Snowboard Syndicate",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "366586",
+    "cover": "coafs7",
+    "artwork": [
+      "ar474d"
+    ],
+    "url": "hyperyuki-snowboard-syndicate"
+  },
+  {
+    "id": "1581159329564721204",
+    "name": "Resilient",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "400390",
+    "cover": "codvnh",
+    "artwork": [
+      "ar5tbj"
+    ],
+    "url": "resilient"
+  },
+  {
+    "id": "1581159351882612816",
+    "name": "STAGE TOUR",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "393269",
+    "cover": "coboft",
+    "artwork": [
+      "ar6lhk",
+      "ar5n08"
+    ],
+    "url": "stage-tour"
+  },
+  {
+    "id": "1581159358694297681",
+    "name": "Waterful",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "216333",
+    "cover": "co8xyf",
+    "artwork": null,
+    "url": "water"
+  },
+  {
+    "id": "1581159378336219300",
+    "name": "Assembly Run",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "432393",
+    "cover": "codte4",
+    "artwork": null,
+    "url": "assembly-run"
+  },
+  {
+    "id": "1581159446480945262",
+    "name": "Fish Them All!",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "395952",
+    "cover": null,
+    "artwork": null,
+    "url": "fish-island-fishing-paradise"
+  },
+  {
+    "id": "1581159522771279894",
+    "name": "Okey Online",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1581159562143334420",
+    "name": "Townlet",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1581159590685573223",
+    "name": "Chisel Me This",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "428842",
+    "cover": "codc3o",
+    "artwork": [
+      "ar70c0"
+    ],
+    "url": "chisel-me-this"
+  },
+  {
+    "id": "1581159622017032315",
+    "name": "Lonely Mountains: Downhill - Rivera's Revenge",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "274479",
+    "cover": "co7bul",
+    "artwork": [
+      "ar2lub"
+    ],
+    "url": "lonely-mountains-downhill-riveras-revenge"
+  },
+  {
+    "id": "1581159647300296767",
+    "name": "Gears of War 4: Imulsion Weapon Skin Set",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1581159661103611954",
+    "name": "Mole Cart Mining",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "391830",
+    "cover": "cobqhd",
+    "artwork": [
+      "ar5ezw"
+    ],
+    "url": "mole-cart-mining"
+  },
+  {
+    "id": "1581159675922087997",
+    "name": "Wind Away",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "433726",
+    "cover": "codw5s",
+    "artwork": [
+      "ar76qa",
+      "ar76q9"
+    ],
+    "url": "wind-away"
+  },
+  {
+    "id": "1581159685090844735",
+    "name": "Quickdrive",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "434248",
+    "cover": "codx2n",
+    "artwork": [
+      "ar774x",
+      "ar774y"
+    ],
+    "url": "quickdrive"
+  },
+  {
+    "id": "1581159709925314731",
+    "name": "LEGO Star Wars: The Skywalker Saga - The Classic Characters",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "199517",
+    "cover": "co4qw9",
+    "artwork": [
+      "ar1mto"
+    ],
+    "url": "lego-star-wars-the-skywalker-saga-classic-character-pack"
+  },
+  {
+    "id": "1581159716846043206",
+    "name": "DinoSystem",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "35131",
+    "cover": "co2pxb",
+    "artwork": [
+      "are6s"
+    ],
+    "url": "dinosystem"
   }
 ]
