@@ -10802,12 +10802,7 @@
         "is_launcher": false
       }
     ],
-    "third_party_skus": [
-      {
-        "distributor": "steam",
-        "id": "8870"
-      }
-    ],
+    "third_party_skus": [],
     "id_igdb": "538",
     "cover": "co2n12",
     "artwork": [
@@ -344274,12 +344269,16 @@
     "executables": [],
     "third_party_skus": [
       {
-        "distributor": "xbox",
-        "id": "BTC8BR7V276X"
+        "distributor": "steam",
+        "id": "8870"
       },
       {
         "distributor": "epic",
         "id": "DF2DA503F2074F078F8090DA3C27EC47"
+      },
+      {
+        "distributor": "xbox",
+        "id": "BTC8BR7V276X"
       }
     ],
     "id_igdb": "41595",
@@ -354051,6 +354050,10 @@
       {
         "distributor": "xbox",
         "id": "9MV6L1DJRW9S"
+      },
+      {
+        "distributor": "google_play",
+        "id": "com.PuppetCombo.NunMassacrePaid"
       }
     ],
     "id_igdb": "112215",
@@ -442502,7 +442505,12 @@
     "name": "Front Line",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "xbox",
+        "id": "9NCC44286RBV"
+      }
+    ],
     "id_igdb": "22771",
     "cover": "fyohi3oase4ylorzx4ws",
     "artwork": null,
@@ -498224,7 +498232,7 @@
   },
   {
     "id": "1503598173296263341",
-    "name": "Punk",
+    "name": "Drón: Rogue Planet",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -551132,17 +551140,25 @@
     "aliases": [],
     "executables": [
       {
-        "name": "exodus-win64-shipping.exe",
+        "name": "exodus.exe",
         "os": "win32",
         "is_launcher": false
       },
       {
-        "name": "exodus.exe",
+        "name": "exodus-win64-shipping.exe",
         "os": "win32",
         "is_launcher": false
       }
     ],
     "third_party_skus": [
+      {
+        "distributor": "epic",
+        "id": "FF2E320F45E2481E9B99BF88268FBAF2"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NZRHCH0PL9B"
+      },
       {
         "distributor": "steam",
         "id": "5008520"
@@ -552781,7 +552797,16 @@
     "name": "Elements Destiny",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "xbox",
+        "id": "9NCMZ07630K6"
+      },
+      {
+        "distributor": "steam",
+        "id": "1635500"
+      }
+    ],
     "id_igdb": "143432",
     "cover": "co2swy",
     "artwork": [
@@ -552822,7 +552847,12 @@
     "name": "Edenwound",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3890260"
+      }
+    ],
     "id_igdb": "357076",
     "cover": "codd5x",
     "artwork": [
@@ -552833,10 +552863,19 @@
   },
   {
     "id": "1581159310874906645",
-    "name": "HYPERyuki: Snowboard Syndicate",
+    "name": "HyperYuki: Snowboard Syndicate",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "xbox",
+        "id": "9N5HR8X17TZT"
+      },
+      {
+        "distributor": "steam",
+        "id": "3082730"
+      }
+    ],
     "id_igdb": "366586",
     "cover": "coafs7",
     "artwork": [
@@ -552849,7 +552888,12 @@
     "name": "Resilient",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4112270"
+      }
+    ],
     "id_igdb": "400390",
     "cover": "codvnh",
     "artwork": [
@@ -552862,7 +552906,12 @@
     "name": "STAGE TOUR",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4452700"
+      }
+    ],
     "id_igdb": "393269",
     "cover": "coboft",
     "artwork": [
@@ -552876,7 +552925,12 @@
     "name": "Waterful",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4414110"
+      }
+    ],
     "id_igdb": "216333",
     "cover": "co8xyf",
     "artwork": null,
@@ -552887,7 +552941,12 @@
     "name": "Assembly Run",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4964490"
+      }
+    ],
     "id_igdb": "432393",
     "cover": "codte4",
     "artwork": null,
@@ -552898,7 +552957,12 @@
     "name": "Fish Them All!",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5004930"
+      }
+    ],
     "id_igdb": "395952",
     "cover": null,
     "artwork": null,
@@ -552909,7 +552973,12 @@
     "name": "Okey Online",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2415210"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -552920,7 +552989,12 @@
     "name": "Townlet",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5465230"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -552931,7 +553005,12 @@
     "name": "Chisel Me This",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5443350"
+      }
+    ],
     "id_igdb": "428842",
     "cover": "codc3o",
     "artwork": [
@@ -552981,7 +553060,12 @@
     "name": "Wind Away",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5651830"
+      }
+    ],
     "id_igdb": "433726",
     "cover": "codw5s",
     "artwork": [
@@ -552995,7 +553079,12 @@
     "name": "Quickdrive",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5643690"
+      }
+    ],
     "id_igdb": "434248",
     "cover": "codx2n",
     "artwork": [
@@ -553022,12 +553111,69 @@
     "name": "DinoSystem",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "373750"
+      }
+    ],
     "id_igdb": "35131",
     "cover": "co2pxb",
     "artwork": [
       "are6s"
     ],
     "url": "dinosystem"
+  },
+  {
+    "id": "1581521392363376650",
+    "name": "Sea Drillers",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3591010"
+      }
+    ],
+    "id_igdb": "346432",
+    "cover": "co9wae",
+    "artwork": [
+      "ar4m93"
+    ],
+    "url": "sea-drillers"
+  },
+  {
+    "id": "1581521678335344821",
+    "name": "Blacksmith of Sword Master ~IDLE~",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5367810"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1581521701563404308",
+    "name": "Elsewhere",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "1271150"
+      }
+    ],
+    "id_igdb": "380315",
+    "cover": "codhbo",
+    "artwork": [
+      "ar4vf3"
+    ],
+    "url": "elsewhere--1"
   }
 ]
