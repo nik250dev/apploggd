@@ -10761,16 +10761,7 @@
         "is_launcher": false
       }
     ],
-    "third_party_skus": [
-      {
-        "distributor": "steam",
-        "id": "409720"
-      },
-      {
-        "distributor": "epic",
-        "id": "304724B675974566B1D7E23AF80A1F52"
-      }
-    ],
+    "third_party_skus": [],
     "id_igdb": "34294",
     "cover": "co54yw",
     "artwork": [
@@ -11133,15 +11124,19 @@
     "third_party_skus": [
       {
         "distributor": "xbox",
+        "id": "BRW7FLNQ19PK"
+      },
+      {
+        "distributor": "xbox",
+        "id": "C39NKKFC4VM9"
+      },
+      {
+        "distributor": "xbox",
         "id": "BVJ6MPFR35NS"
       },
       {
         "distributor": "steam",
         "id": "405310"
-      },
-      {
-        "distributor": "xbox",
-        "id": "BRW7FLNQ19PK"
       }
     ],
     "id_igdb": "11069",
@@ -29019,16 +29014,20 @@
     ],
     "third_party_skus": [
       {
+        "distributor": "xbox",
+        "id": "C1QWM60KDFHS"
+      },
+      {
+        "distributor": "xbox",
+        "id": "BXTWP98PNJZ3"
+      },
+      {
         "distributor": "steam",
         "id": "265550"
       },
       {
         "distributor": "xbox",
         "id": "BVJ6FHN3SMJJ"
-      },
-      {
-        "distributor": "xbox",
-        "id": "C1QWM60KDFHS"
       }
     ],
     "id_igdb": "3199",
@@ -29213,6 +29212,10 @@
       {
         "distributor": "steam",
         "id": "342180"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9N4H0QWG23H0"
       }
     ],
     "id_igdb": "18303",
@@ -35813,6 +35816,10 @@
     "third_party_skus": [
       {
         "distributor": "xbox",
+        "id": "C3R621TKSB2B"
+      },
+      {
+        "distributor": "xbox",
         "id": "9NBLGGH4PBBM"
       }
     ],
@@ -36082,6 +36089,14 @@
     ],
     "third_party_skus": [
       {
+        "distributor": "xbox",
+        "id": "9NBLGGH5KBRN"
+      },
+      {
+        "distributor": "xbox",
+        "id": "BVF0R0WZZW1Q"
+      },
+      {
         "distributor": "steam",
         "id": "266510"
       },
@@ -36091,7 +36106,7 @@
       },
       {
         "distributor": "xbox",
-        "id": "BVF0R0WZZW1Q"
+        "id": "BV0LH18Q1VHW"
       }
     ],
     "id_igdb": "9101",
@@ -73337,12 +73352,16 @@
     ],
     "third_party_skus": [
       {
+        "distributor": "steam",
+        "id": "315460"
+      },
+      {
         "distributor": "xbox",
         "id": "9N49C3ZM6QCR"
       },
       {
-        "distributor": "steam",
-        "id": "315460"
+        "distributor": "xbox",
+        "id": "9NBLGGH5Q35C"
       }
     ],
     "id_igdb": "17686",
@@ -112251,6 +112270,10 @@
     ],
     "third_party_skus": [
       {
+        "distributor": "xbox",
+        "id": "9WZDNCRFJCTX"
+      },
+      {
         "distributor": "steam",
         "id": "220820"
       }
@@ -130086,6 +130109,10 @@
       {
         "distributor": "steam",
         "id": "938380"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NBLGGH3STWR"
       }
     ],
     "id_igdb": "115912",
@@ -131100,6 +131127,10 @@
       {
         "distributor": "xbox",
         "id": "9NZH6Q6VFVQN"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PHDC2SGGPKH"
       },
       {
         "distributor": "steam",
@@ -151473,20 +151504,24 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "steam",
-        "id": "956030"
+        "distributor": "epic",
+        "id": "4DF1977381BA479A978A857D12FE2F62"
       },
       {
         "distributor": "steam",
-        "id": "15418"
+        "id": "956030"
       },
       {
         "distributor": "xbox",
         "id": "9NX3HX9Z4QXZ"
       },
       {
-        "distributor": "epic",
-        "id": "4DF1977381BA479A978A857D12FE2F62"
+        "distributor": "xbox",
+        "id": "9P8X7KBCLRS3"
+      },
+      {
+        "distributor": "steam",
+        "id": "15418"
       }
     ],
     "id_igdb": "110834",
@@ -165622,8 +165657,16 @@
     ],
     "third_party_skus": [
       {
+        "distributor": "xbox",
+        "id": "9NGH1WL158D5"
+      },
+      {
         "distributor": "epic",
         "id": "37BAF50C268D47779020D73143BB02B0"
+      },
+      {
+        "distributor": "steam",
+        "id": "1530300"
       },
       {
         "distributor": "xbox",
@@ -165632,10 +165675,6 @@
       {
         "distributor": "google_play",
         "id": "com.dragonest.autochess.google"
-      },
-      {
-        "distributor": "steam",
-        "id": "1530300"
       }
     ],
     "id_igdb": "119188",
@@ -188734,17 +188773,17 @@
     "id": "1163961885264191538",
     "name": "Call of Duty: Ghosts",
     "aliases": [
-      "Call of Duty: Ghosts - Multiplayer",
-      "Call of Duty: Ghosts"
+      "Call of Duty: Ghosts",
+      "Call of Duty: Ghosts - Multiplayer"
     ],
     "executables": [
       {
-        "name": "call of duty ghosts/iw6mp64_ship.exe",
+        "name": "call of duty ghosts/iw6sp64_ship.exe",
         "os": "win32",
         "is_launcher": false
       },
       {
-        "name": "call of duty ghosts/iw6sp64_ship.exe",
+        "name": "call of duty ghosts/iw6mp64_ship.exe",
         "os": "win32",
         "is_launcher": false
       }
@@ -188756,23 +188795,27 @@
       },
       {
         "distributor": "xbox",
-        "id": "BVTFP7L3CVL8"
+        "id": "C0FCRDZS2H9S"
+      },
+      {
+        "distributor": "xbox",
+        "id": "C1SBP411X4NW"
       },
       {
         "distributor": "xbox",
         "id": "9PJH49B6K7DD"
       },
       {
-        "distributor": "steam",
-        "id": "209160"
-      },
-      {
         "distributor": "xbox",
-        "id": "C0FCRDZS2H9S"
+        "id": "BVTFP7L3CVL8"
       },
       {
         "distributor": "steam",
         "id": "255163"
+      },
+      {
+        "distributor": "steam",
+        "id": "209160"
       }
     ],
     "id_igdb": "2033",
@@ -211021,10 +211064,6 @@
       {
         "distributor": "steam",
         "id": "837880"
-      },
-      {
-        "distributor": "xbox",
-        "id": "9NCF3MRQ8480"
       }
     ],
     "id_igdb": "138884",
@@ -211501,10 +211540,6 @@
       {
         "distributor": "epic",
         "id": "0712176B5E3E49BFA8866C0EE1359F2D"
-      },
-      {
-        "distributor": "xbox",
-        "id": "9MW28SRLC7XR"
       }
     ],
     "id_igdb": "306474",
@@ -222345,12 +222380,16 @@
         "id": "9MWWJQLQ590G/0010"
       },
       {
-        "distributor": "steam",
-        "id": "2429640"
+        "distributor": "xbox",
+        "id": "9MWWJQLQ590G"
       },
       {
         "distributor": "xbox",
-        "id": "9MWWJQLQ590G"
+        "id": "9PC55H0K71RF"
+      },
+      {
+        "distributor": "steam",
+        "id": "2429640"
       }
     ],
     "id_igdb": "117294",
@@ -226272,15 +226311,19 @@
     "third_party_skus": [
       {
         "distributor": "xbox",
+        "id": "9MVLZDH2FH05"
+      },
+      {
+        "distributor": "xbox",
         "id": "9N6ZZVT7CBZS"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PMHSJMLLXHM"
       },
       {
         "distributor": "epic",
         "id": "A195E51C853D46038D13C49B882A9215"
-      },
-      {
-        "distributor": "xbox",
-        "id": "9MVLZDH2FH05"
       },
       {
         "distributor": "xbox",
@@ -229408,11 +229451,15 @@
       },
       {
         "distributor": "xbox",
-        "id": "9MVS462L4G0W"
+        "id": "9NF1S4MF3FDL"
       },
       {
         "distributor": "steam",
         "id": "3027930"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9MVS462L4G0W"
       }
     ],
     "id_igdb": "307796",
@@ -231635,6 +231682,10 @@
       {
         "distributor": "xbox",
         "id": "BSQM38ZF2SW9"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PDCB736HHD2"
       },
       {
         "distributor": "steam",
@@ -235950,11 +236001,15 @@
     "third_party_skus": [
       {
         "distributor": "xbox",
-        "id": "9MVGVHZ15PFX"
+        "id": "9P5HJQNX53XJ"
       },
       {
         "distributor": "steam",
         "id": "2384580"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9MVGVHZ15PFX"
       },
       {
         "distributor": "xbox",
@@ -239916,7 +239971,7 @@
     "third_party_skus": [
       {
         "distributor": "xbox",
-        "id": "9P6QFT8N15CD"
+        "id": "9N5R00S6HWW1"
       },
       {
         "distributor": "steam",
@@ -239924,7 +239979,11 @@
       },
       {
         "distributor": "xbox",
-        "id": "9N5R00S6HWW1"
+        "id": "9N25N3M2RXGL"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P6QFT8N15CD"
       }
     ],
     "id_igdb": "278606",
@@ -266159,16 +266218,20 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "epic",
-        "id": "2F215955790D456B80C291BC2FEAF7F7"
-      },
-      {
         "distributor": "xbox",
         "id": "9N0F6HNGJV6T"
       },
       {
+        "distributor": "epic",
+        "id": "2F215955790D456B80C291BC2FEAF7F7"
+      },
+      {
         "distributor": "steam",
         "id": "418240"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P2VK4B9TTHP"
       },
       {
         "distributor": "xbox",
@@ -266330,28 +266393,32 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "steam",
-        "id": "108200"
-      },
-      {
-        "distributor": "google_play",
-        "id": "com.marmalade.tickettoride"
-      },
-      {
-        "distributor": "steam",
-        "id": "2477010"
-      },
-      {
-        "distributor": "xbox",
-        "id": "9PLD08F553L4"
-      },
-      {
         "distributor": "xbox",
         "id": "9PJZXCCK7VLW"
       },
       {
         "distributor": "xbox",
         "id": "9P6V94833864"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PHHQVL3892D"
+      },
+      {
+        "distributor": "steam",
+        "id": "108200"
+      },
+      {
+        "distributor": "steam",
+        "id": "2477010"
+      },
+      {
+        "distributor": "google_play",
+        "id": "com.marmalade.tickettoride"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PLD08F553L4"
       }
     ],
     "id_igdb": "10745",
@@ -273359,6 +273426,10 @@
       }
     ],
     "third_party_skus": [
+      {
+        "distributor": "xbox",
+        "id": "9N65WLP4CSCL"
+      },
       {
         "distributor": "epic",
         "id": "EF02A33236D949C7BC923A67F05CC900"
@@ -343510,11 +343581,15 @@
       },
       {
         "distributor": "xbox",
-        "id": "C2S06DT65XX4"
+        "id": "BQF513DGZ7H8"
       },
       {
         "distributor": "xbox",
-        "id": "BQF513DGZ7H8"
+        "id": "9MW28SRLC7XR"
+      },
+      {
+        "distributor": "xbox",
+        "id": "C2S06DT65XX4"
       }
     ],
     "id_igdb": "2933",
@@ -344252,7 +344327,7 @@
   },
   {
     "id": "1440139969812234350",
-    "name": "BioShock Infinite: The Complete Edition",
+    "name": "BioShock Infinite: Legacy Edition",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -344851,20 +344926,24 @@
     "executables": [],
     "third_party_skus": [
       {
-        "distributor": "xbox",
-        "id": "9NB80T1XC43B"
+        "distributor": "steam",
+        "id": "2552440"
       },
       {
-        "distributor": "epic",
-        "id": "C8FF067C1C984CD7AB1998E8A9AFC8B6"
+        "distributor": "xbox",
+        "id": "9NDZ8HLGBF7G"
       },
       {
         "distributor": "xbox",
         "id": "9P9669SPD8SF"
       },
       {
-        "distributor": "steam",
-        "id": "2552440"
+        "distributor": "xbox",
+        "id": "9NB80T1XC43B"
+      },
+      {
+        "distributor": "epic",
+        "id": "C8FF067C1C984CD7AB1998E8A9AFC8B6"
       }
     ],
     "id_igdb": "14159",
@@ -352788,7 +352867,12 @@
     "name": "You Suck at Parking",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "xbox",
+        "id": "9NCF3MRQ8480"
+      }
+    ],
     "id_igdb": "138884",
     "cover": "co59yn",
     "artwork": [
@@ -357515,12 +357599,16 @@
     "executables": [],
     "third_party_skus": [
       {
-        "distributor": "steam",
-        "id": "2107580"
+        "distributor": "xbox",
+        "id": "9WZDNCRDQ6XD"
       },
       {
         "distributor": "xbox",
         "id": "9P1M9DR3XQ97"
+      },
+      {
+        "distributor": "steam",
+        "id": "2107580"
       }
     ],
     "id_igdb": "217486",
@@ -381572,16 +381660,20 @@
     "executables": [],
     "third_party_skus": [
       {
+        "distributor": "xbox",
+        "id": "9P0N4N5GHXCN"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P3XX54Z560J"
+      },
+      {
         "distributor": "steam",
         "id": "1504340"
       },
       {
         "distributor": "xbox",
         "id": "9PJR645JQ74V"
-      },
-      {
-        "distributor": "xbox",
-        "id": "9P0N4N5GHXCN"
       }
     ],
     "id_igdb": "199626",
@@ -383883,6 +383975,10 @@
       {
         "distributor": "xbox",
         "id": "9P82TSK4TWCV"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PC1BXJ6DPMF"
       }
     ],
     "id_igdb": "221975",
@@ -386796,7 +386892,12 @@
     "name": "Escape: Backrooms Horror",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "xbox",
+        "id": "9P449RJF8FQV"
+      }
+    ],
     "id_igdb": "313226",
     "cover": "coc4py",
     "artwork": [
@@ -392024,6 +392125,10 @@
     "executables": [],
     "third_party_skus": [
       {
+        "distributor": "xbox",
+        "id": "9NFNQ5CLTQDP"
+      },
+      {
         "distributor": "steam",
         "id": "2960280"
       }
@@ -393551,6 +393656,10 @@
       {
         "distributor": "xbox",
         "id": "9PB10QR8G3KM"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PD71JKM2S91"
       },
       {
         "distributor": "epic",
@@ -398343,6 +398452,10 @@
     "executables": [],
     "third_party_skus": [
       {
+        "distributor": "xbox",
+        "id": "9WZDNCRFJ451"
+      },
+      {
         "distributor": "steam",
         "id": "282760"
       },
@@ -399631,12 +399744,12 @@
     "executables": [],
     "third_party_skus": [
       {
-        "distributor": "steam",
-        "id": "330990"
-      },
-      {
         "distributor": "xbox",
         "id": "9NBLGGH3TN97"
+      },
+      {
+        "distributor": "steam",
+        "id": "330990"
       },
       {
         "distributor": "xbox",
@@ -399645,6 +399758,10 @@
       {
         "distributor": "xbox",
         "id": "9NWDHD37NHBQ"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NBLGGGZLXL1"
       }
     ],
     "id_igdb": "17987",
@@ -402972,15 +403089,11 @@
     "third_party_skus": [
       {
         "distributor": "xbox",
-        "id": "9WZDNCRDV3XZ"
-      },
-      {
-        "distributor": "xbox",
-        "id": "BPGTSKHCKFN9"
-      },
-      {
-        "distributor": "xbox",
         "id": "9NSJRBTN022B"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PLK66BKGL5S"
       },
       {
         "distributor": "steam",
@@ -402988,7 +403101,15 @@
       },
       {
         "distributor": "xbox",
+        "id": "BPGTSKHCKFN9"
+      },
+      {
+        "distributor": "xbox",
         "id": "9WZDNCRDSXQG"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9WZDNCRDV3XZ"
       }
     ],
     "id_igdb": "82448",
@@ -412282,12 +412403,16 @@
     "executables": [],
     "third_party_skus": [
       {
+        "distributor": "steam",
+        "id": "716680"
+      },
+      {
         "distributor": "xbox",
         "id": "9NQ83QFW1KVJ"
       },
       {
-        "distributor": "steam",
-        "id": "716680"
+        "distributor": "xbox",
+        "id": "9PHJVL2746X5"
       }
     ],
     "id_igdb": "75518",
@@ -423289,12 +423414,16 @@
     "executables": [],
     "third_party_skus": [
       {
-        "distributor": "xbox",
-        "id": "9NPVW7GMQFMZ"
-      },
-      {
         "distributor": "steam",
         "id": "1126130"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PM0C6ZNNL9S"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NPVW7GMQFMZ"
       }
     ],
     "id_igdb": "122364",
@@ -428786,6 +428915,10 @@
       {
         "distributor": "xbox",
         "id": "9N9HPQ7RMPGH"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PL7841P1G34"
       }
     ],
     "id_igdb": "145668",
@@ -439649,16 +439782,20 @@
     "executables": [],
     "third_party_skus": [
       {
-        "distributor": "xbox",
-        "id": "9N5XTLKSWBBG"
-      },
-      {
         "distributor": "steam",
         "id": "299970"
       },
       {
+        "distributor": "xbox",
+        "id": "9N5XTLKSWBBG"
+      },
+      {
         "distributor": "epic",
         "id": "3D36AD7FBC724E97808D0AEDD98213EF"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9N2XKPMJXGR5"
       },
       {
         "distributor": "xbox",
@@ -445341,11 +445478,15 @@
     "third_party_skus": [
       {
         "distributor": "xbox",
-        "id": "9NBLGGH5WKZ9"
+        "id": "9NB2TJZ8NF9C"
       },
       {
         "distributor": "xbox",
-        "id": "9NB2TJZ8NF9C"
+        "id": "9NBLGGH5XG07"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NBLGGH5WKZ9"
       }
     ],
     "id_igdb": "88563",
@@ -445366,16 +445507,20 @@
         "id": "9NBLGGH1132Z"
       },
       {
-        "distributor": "google_play",
-        "id": "com.sprakelsoftug.crocsworld2"
+        "distributor": "xbox",
+        "id": "9N78XM018Q85"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NBLGGH186BZ"
       },
       {
         "distributor": "google_play",
         "id": "com.sprakelsoftug.crocsworld"
       },
       {
-        "distributor": "xbox",
-        "id": "9N78XM018Q85"
+        "distributor": "google_play",
+        "id": "com.sprakelsoftug.crocsworld2"
       }
     ],
     "id_igdb": "89170",
@@ -446504,16 +446649,20 @@
         "id": "9P0JJTJW52KZ"
       },
       {
-        "distributor": "epic",
-        "id": "A8F1B444A68B4D82803DD7F5374BCD42"
+        "distributor": "steam",
+        "id": "3470140"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9WZDNCRDNB5M"
       },
       {
         "distributor": "steam",
         "id": "1025410"
       },
       {
-        "distributor": "steam",
-        "id": "3470140"
+        "distributor": "epic",
+        "id": "A8F1B444A68B4D82803DD7F5374BCD42"
       }
     ],
     "id_igdb": "115657",
@@ -499153,6 +499302,10 @@
       {
         "distributor": "steam",
         "id": "4007490"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NBFJ9TJT1S8"
       }
     ],
     "id_igdb": "381167",
@@ -505836,16 +505989,20 @@
     "executables": [],
     "third_party_skus": [
       {
+        "distributor": "xbox",
+        "id": "9P1PS99H3GRJ"
+      },
+      {
         "distributor": "steam",
         "id": "4260840"
       },
       {
         "distributor": "xbox",
-        "id": "9MX72N8WCV88"
+        "id": "9P8XK6X57GBF"
       },
       {
         "distributor": "xbox",
-        "id": "9P1PS99H3GRJ"
+        "id": "9MX72N8WCV88"
       }
     ],
     "id_igdb": "325599",
@@ -506193,12 +506350,16 @@
     "executables": [],
     "third_party_skus": [
       {
+        "distributor": "xbox",
+        "id": "9NNCJ4NZ8M56"
+      },
+      {
         "distributor": "steam",
         "id": "2067820"
       },
       {
         "distributor": "xbox",
-        "id": "9NNCJ4NZ8M56"
+        "id": "9NP1RWQZ0H6L"
       }
     ],
     "id_igdb": "295608",
@@ -517766,6 +517927,10 @@
       },
       {
         "distributor": "xbox",
+        "id": "9MT5973SPHCB"
+      },
+      {
+        "distributor": "xbox",
         "id": "9PDZC7SB4CC1"
       },
       {
@@ -525174,20 +525339,24 @@
     "executables": [],
     "third_party_skus": [
       {
-        "distributor": "steam",
-        "id": "2075800"
+        "distributor": "xbox",
+        "id": "9PPT228DZK4N"
       },
       {
         "distributor": "epic",
         "id": "DE33353D9BED419A8B985A46A34D0956"
       },
       {
-        "distributor": "xbox",
-        "id": "9P6668BK7C67"
+        "distributor": "steam",
+        "id": "2075800"
       },
       {
         "distributor": "xbox",
         "id": "9N7SNXM6W6G4"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P6668BK7C67"
       }
     ],
     "id_igdb": "340113",
@@ -526883,15 +527052,7 @@
     "third_party_skus": [
       {
         "distributor": "xbox",
-        "id": "9NNCPRH9VWG4"
-      },
-      {
-        "distributor": "xbox",
-        "id": "9NXJZGKPFMKK"
-      },
-      {
-        "distributor": "steam",
-        "id": "3259780"
+        "id": "9NBZXKNX8XKZ"
       },
       {
         "distributor": "xbox",
@@ -526899,7 +527060,19 @@
       },
       {
         "distributor": "xbox",
-        "id": "9NBZXKNX8XKZ"
+        "id": "9N8JS091F5G0"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NXJZGKPFMKK"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NNCPRH9VWG4"
+      },
+      {
+        "distributor": "steam",
+        "id": "3259780"
       }
     ],
     "id_igdb": "405454",
@@ -527490,7 +527663,11 @@
       },
       {
         "distributor": "xbox",
-        "id": "9NRCV7JX9L7Q"
+        "id": "9P35LHV1MLPC"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9MWWH8WK2G98"
       },
       {
         "distributor": "xbox",
@@ -527498,7 +527675,7 @@
       },
       {
         "distributor": "xbox",
-        "id": "9MWWH8WK2G98"
+        "id": "9NRCV7JX9L7Q"
       }
     ],
     "id_igdb": "408771",
@@ -527905,6 +528082,10 @@
       {
         "distributor": "steam",
         "id": "3681610"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9N7XW0F4BP02"
       }
     ],
     "id_igdb": "403174",
@@ -550447,8 +550628,8 @@
     "executables": [],
     "third_party_skus": [
       {
-        "distributor": "epic",
-        "id": "CE26A4CFB7A446EC9802B0CBBA18B47C"
+        "distributor": "xbox",
+        "id": "9N8GKV7S03KJ"
       },
       {
         "distributor": "xbox",
@@ -550457,6 +550638,10 @@
       {
         "distributor": "steam",
         "id": "4084710"
+      },
+      {
+        "distributor": "epic",
+        "id": "CE26A4CFB7A446EC9802B0CBBA18B47C"
       },
       {
         "distributor": "xbox",
@@ -551140,20 +551325,28 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "epic",
-        "id": "FF2E320F45E2481E9B99BF88268FBAF2"
+        "distributor": "xbox",
+        "id": "9N4R3TJZ7L9Q"
+      },
+      {
+        "distributor": "steam",
+        "id": "3230960"
       },
       {
         "distributor": "xbox",
         "id": "9NZRHCH0PL9B"
       },
       {
+        "distributor": "xbox",
+        "id": "9PL32ZPDH96P"
+      },
+      {
         "distributor": "steam",
         "id": "5008520"
       },
       {
-        "distributor": "steam",
-        "id": "3230960"
+        "distributor": "epic",
+        "id": "FF2E320F45E2481E9B99BF88268FBAF2"
       }
     ],
     "id_igdb": "279621",
@@ -551201,16 +551394,20 @@
         "id": "9P858BX7N341"
       },
       {
+        "distributor": "xbox",
+        "id": "9NTX60XKGBP1"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PDR7RTTQHKF"
+      },
+      {
         "distributor": "steam",
         "id": "4200960"
       },
       {
         "distributor": "epic",
         "id": "D1105AF541D64F00B925D6CDBA7192FB"
-      },
-      {
-        "distributor": "xbox",
-        "id": "9NTX60XKGBP1"
       }
     ],
     "id_igdb": "405156",
@@ -552822,7 +553019,20 @@
     "name": "Duck Run",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2684560"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P0SKTK8DT0J"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NNS92ZVS1V5"
+      }
+    ],
     "id_igdb": "309375",
     "cover": "co8qcw",
     "artwork": [
@@ -552895,6 +553105,14 @@
     "aliases": [],
     "executables": [],
     "third_party_skus": [
+      {
+        "distributor": "xbox",
+        "id": "9P0PW4LVX6V2"
+      },
+      {
+        "distributor": "epic",
+        "id": "4312A6C998A34B6698ECD9730B80F5A9"
+      },
       {
         "distributor": "steam",
         "id": "4452700"
@@ -553035,7 +553253,20 @@
     "name": "Mole Cart Mining",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "xbox",
+        "id": "9PLRDSVXFXD2"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9N8NPQJ612PQ"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PC3Q0KPBSSW"
+      }
+    ],
     "id_igdb": "391830",
     "cover": "cobqhd",
     "artwork": [
@@ -553166,10 +553397,15 @@
   },
   {
     "id": "1582246075241332855",
-    "name": "Tank Rat",
+    "name": "TankRat",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "1637460"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -553180,7 +553416,12 @@
     "name": "Wyrmspan",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3339080"
+      }
+    ],
     "id_igdb": "402644",
     "cover": "ar5xkk",
     "artwork": [
@@ -553195,7 +553436,12 @@
     "name": "Winter Whiskers",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4484810"
+      }
+    ],
     "id_igdb": "402599",
     "cover": "coc4uq",
     "artwork": [
@@ -553219,7 +553465,12 @@
     "name": "Dumpster Diving Simulator",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3875750"
+      }
+    ],
     "id_igdb": "424639",
     "cover": "cod6o1",
     "artwork": [
@@ -553232,7 +553483,12 @@
     "name": "FPV Military Kamikaze Drone Simulator",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2987920"
+      }
+    ],
     "id_igdb": "312438",
     "cover": "co8mte",
     "artwork": [
@@ -553245,7 +553501,12 @@
     "name": "Citystate Metropolis",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2828020"
+      }
+    ],
     "id_igdb": "371080",
     "cover": "coalij",
     "artwork": [
@@ -553258,7 +553519,12 @@
     "name": "Basalt: The Cursed Vein",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3930130"
+      }
+    ],
     "id_igdb": "364246",
     "cover": "coadaf",
     "artwork": [
@@ -553271,7 +553537,12 @@
     "name": "Koshmar: The Last Reverie",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2882720"
+      }
+    ],
     "id_igdb": "397836",
     "cover": "cobwit",
     "artwork": [
@@ -553284,7 +553555,12 @@
     "name": "Shovel Game",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3869670"
+      }
+    ],
     "id_igdb": "361337",
     "cover": "coaac9",
     "artwork": [
@@ -553297,7 +553573,12 @@
     "name": "Grandpa Loves Trains",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4930070"
+      }
+    ],
     "id_igdb": "422181",
     "cover": "cod2xa",
     "artwork": [
@@ -553310,7 +553591,12 @@
     "name": "Antopolis: The Ant Colony Simulator",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4910350"
+      }
+    ],
     "id_igdb": "425815",
     "cover": "cod8bw",
     "artwork": [
@@ -553320,10 +553606,15 @@
   },
   {
     "id": "1582246325540360203",
-    "name": "Just in Case",
+    "name": "Once Upon a Crime",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4944000"
+      }
+    ],
     "id_igdb": "21560",
     "cover": "co60ak",
     "artwork": [
@@ -553336,7 +553627,12 @@
     "name": "Plinko Mining",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5110140"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -553347,7 +553643,12 @@
     "name": "Story Bored",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5063700"
+      }
+    ],
     "id_igdb": "428934",
     "cover": "codcaa",
     "artwork": [
@@ -553358,10 +553659,23 @@
   },
   {
     "id": "1582246390522970122",
-    "name": "Tom Clancy’s Rainbow Six Tactics",
+    "name": "Tom Clancy's Rainbow 6 Tactics",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3621390"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PMMG8DTZ857"
+      },
+      {
+        "distributor": "epic",
+        "id": "095A63FF4D8A45EC88D7BAC7C8E5A0FC"
+      }
+    ],
     "id_igdb": "414967",
     "cover": "cocrhl",
     "artwork": [
@@ -553375,7 +553689,12 @@
     "name": "Pawshot",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5272700"
+      }
+    ],
     "id_igdb": "434645",
     "cover": null,
     "artwork": null,
@@ -553383,10 +553702,15 @@
   },
   {
     "id": "1582246449364738159",
-    "name": "Something is Wrong with the Library",
+    "name": "Something Is Wrong With the Library",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3971340"
+      }
+    ],
     "id_igdb": "422276",
     "cover": "cod335",
     "artwork": [
@@ -553399,7 +553723,12 @@
     "name": "Handymen Together",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3860370"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -553407,10 +553736,15 @@
   },
   {
     "id": "1582246463214456892",
-    "name": "Enamelist",
+    "name": "Enamelist: Tidy Up the Pin Collection",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5303460"
+      }
+    ],
     "id_igdb": "430115",
     "cover": "code74",
     "artwork": [
@@ -553423,7 +553757,12 @@
     "name": "Homeguard",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4502660"
+      }
+    ],
     "id_igdb": "423249",
     "cover": "cod4j3",
     "artwork": [
@@ -553436,7 +553775,12 @@
     "name": "Solitary Singleplayer Offline MMORPG",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4961370"
+      }
+    ],
     "id_igdb": "424020",
     "cover": "cod5px",
     "artwork": [
@@ -553449,7 +553793,12 @@
     "name": "Pickle Factory",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5307680"
+      }
+    ],
     "id_igdb": "430903",
     "cover": "codfb1",
     "artwork": [
@@ -553462,7 +553811,12 @@
     "name": "Alt Video",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5376840"
+      }
+    ],
     "id_igdb": "434601",
     "cover": "codxjb",
     "artwork": [
@@ -553475,7 +553829,12 @@
     "name": "Below the Ashes",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5337750"
+      }
+    ],
     "id_igdb": "69776",
     "cover": "co3i9t",
     "artwork": null,
@@ -553486,7 +553845,12 @@
     "name": "Days After",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5252540"
+      }
+    ],
     "id_igdb": "190310",
     "cover": "co5d0k",
     "artwork": [
@@ -553499,7 +553863,12 @@
     "name": "Abandoned Below",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5415090"
+      }
+    ],
     "id_igdb": "268033",
     "cover": "co74eg",
     "artwork": null,
@@ -553510,7 +553879,12 @@
     "name": "Heal Me Faster",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5454600"
+      }
+    ],
     "id_igdb": "428677",
     "cover": "codc2f",
     "artwork": [
@@ -553523,7 +553897,12 @@
     "name": "King Dies Rich",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5377410"
+      }
+    ],
     "id_igdb": "425551",
     "cover": "codsvv",
     "artwork": [
@@ -553536,7 +553915,12 @@
     "name": "Territory Battle",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5346440"
+      }
+    ],
     "id_igdb": "433628",
     "cover": "codvzt",
     "artwork": [
@@ -553549,7 +553933,12 @@
     "name": "World League Football",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5484940"
+      }
+    ],
     "id_igdb": "434633",
     "cover": "codxku",
     "artwork": null,
@@ -553560,7 +553949,12 @@
     "name": "GEARSMITH",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5467120"
+      }
+    ],
     "id_igdb": "435167",
     "cover": "cody8a",
     "artwork": [
@@ -553573,7 +553967,12 @@
     "name": "ASCII Realms",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5469630"
+      }
+    ],
     "id_igdb": "432083",
     "cover": "codspd",
     "artwork": [
@@ -553586,7 +553985,12 @@
     "name": "Dear Passengers: Airline Chaos",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5303060"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -553597,7 +554001,12 @@
     "name": "Task Bar Deads",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5524760"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -553608,7 +554017,12 @@
     "name": "TOKUGI ARENA",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5261210"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -553619,7 +554033,12 @@
     "name": "Pocket Ocean",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5558990"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -553630,7 +554049,12 @@
     "name": "The Longest Sword",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5583410"
+      }
+    ],
     "id_igdb": "431292",
     "cover": "codfz9",
     "artwork": [
@@ -553643,7 +554067,12 @@
     "name": "Lumanto",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5578650"
+      }
+    ],
     "id_igdb": "432538",
     "cover": "codu0c",
     "artwork": [
@@ -553656,7 +554085,12 @@
     "name": "Hitler Backrooms",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5415420"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -553667,7 +554101,12 @@
     "name": "Line Up and Wait",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5598620"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -553678,7 +554117,12 @@
     "name": "Send More Men",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5571410"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -553689,7 +554133,12 @@
     "name": "ALL PASSENGERS BUCKLE UP",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5604610"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -553700,7 +554149,12 @@
     "name": "Road to Zero",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5539850"
+      }
+    ],
     "id_igdb": "89560",
     "cover": "co1z3b",
     "artwork": [
@@ -553713,7 +554167,12 @@
     "name": "What the Boom am I?",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5283140"
+      }
+    ],
     "id_igdb": "115691",
     "cover": "co3mh8",
     "artwork": null,
@@ -553721,10 +554180,15 @@
   },
   {
     "id": "1582246671436480695",
-    "name": "SNOWBALLZ",
+    "name": "Snowballz",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5618230"
+      }
+    ],
     "id_igdb": "432341",
     "cover": "codt94",
     "artwork": [
@@ -553737,7 +554201,12 @@
     "name": "Dungekon Online",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5639130"
+      }
+    ],
     "id_igdb": "426636",
     "cover": "cod99z",
     "artwork": [
@@ -553750,7 +554219,12 @@
     "name": "Scrap the Giant",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5231510"
+      }
+    ],
     "id_igdb": "433171",
     "cover": "codv72",
     "artwork": [
@@ -553760,10 +554234,15 @@
   },
   {
     "id": "1582246695930962060",
-    "name": "Vodka",
+    "name": "VODKA",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "655010"
+      }
+    ],
     "id_igdb": "76052",
     "cover": "knslqvikfjjk0wzyunda",
     "artwork": [
@@ -553787,7 +554266,12 @@
     "name": "Studio Sim",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4516210"
+      }
+    ],
     "id_igdb": "434150",
     "cover": "codwux",
     "artwork": [
@@ -553800,7 +554284,12 @@
     "name": "Shanhai Phantasm",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4790710"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -553811,7 +554300,12 @@
     "name": "One Last Grain",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5762840"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -553819,10 +554313,23 @@
   },
   {
     "id": "1582246729041055784",
-    "name": "BioShock 2: Legacy Edition",
+    "name": "BioShock 2 Remastered",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "409720"
+      },
+      {
+        "distributor": "epic",
+        "id": "304724B675974566B1D7E23AF80A1F52"
+      },
+      {
+        "distributor": "xbox",
+        "id": "BP8T903FZL2X"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
