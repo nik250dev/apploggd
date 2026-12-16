@@ -371954,7 +371954,9 @@
   {
     "id": "1442714041318379550",
     "name": "Inspector Gadget: Mad Time Party",
-    "aliases": [],
+    "aliases": [
+      "Inspector Gadget - MAD Time Party"
+    ],
     "executables": [],
     "third_party_skus": [],
     "id_igdb": "247190",
@@ -554334,5 +554336,176 @@
     "cover": null,
     "artwork": null,
     "url": null
+  },
+  {
+    "id": "1582608871640277002",
+    "name": "NowLoading Forever",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4731230"
+      }
+    ],
+    "id_igdb": "406649",
+    "cover": "codlni",
+    "artwork": [
+      "ar748p"
+    ],
+    "url": "nowloading-forever"
+  },
+  {
+    "id": "1582609113735761970",
+    "name": "A Wasteland Full of Cats",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5401810"
+      }
+    ],
+    "id_igdb": "434091",
+    "cover": "codws0",
+    "artwork": [
+      "ar76xt"
+    ],
+    "url": "a-wasteland-full-of-cats"
+  },
+  {
+    "id": "1582608893475823686",
+    "name": "Shark Dentist",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "354222",
+    "cover": "coa45n",
+    "artwork": [
+      "ar3ug1"
+    ],
+    "url": "shark-dentist"
+  },
+  {
+    "id": "1582608919900065863",
+    "name": "Deeper Still",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "398088",
+    "cover": "cobww5",
+    "artwork": [
+      "ar5p17"
+    ],
+    "url": "deeper-still"
+  },
+  {
+    "id": "1582608936773746751",
+    "name": "EQUIRE",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "303519",
+    "cover": "co89w5",
+    "artwork": [
+      "ar2ync"
+    ],
+    "url": "equire"
+  },
+  {
+    "id": "1582609046572114062",
+    "name": "SUSPECIES",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "435612",
+    "cover": "codynv",
+    "artwork": null,
+    "url": "suspecies"
+  },
+  {
+    "id": "1582609062833561620",
+    "name": "Mini Crime City",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "429392",
+    "cover": "codde0",
+    "artwork": [
+      "ar711j"
+    ],
+    "url": "mini-crime-city"
+  },
+  {
+    "id": "1582609072111485008",
+    "name": "Party Home: Tidy Up Together",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1582609076238680105",
+    "name": "Borderfall",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "435888",
+    "cover": null,
+    "artwork": null,
+    "url": "borderfall"
+  },
+  {
+    "id": "1582609085243854948",
+    "name": "Greenbound",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "428899",
+    "cover": "codcaw",
+    "artwork": [
+      "ar701r"
+    ],
+    "url": "greenbound"
+  },
+  {
+    "id": "1582609090448724099",
+    "name": "UNDERGROUND CASINO",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1582609101282742382",
+    "name": "Off-Road With Your Friends",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "426904",
+    "cover": "cod9mu",
+    "artwork": [
+      "ar6xco"
+    ],
+    "url": "off-road-with-your-friends"
+  },
+  {
+    "id": "1582609123034529815",
+    "name": "Tugboat's Boneventure",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "435896",
+    "cover": "codyy9",
+    "artwork": [
+      "ar79k3"
+    ],
+    "url": "tugboats-boneventure"
   }
 ]
