@@ -145042,12 +145042,7 @@
         "is_launcher": false
       }
     ],
-    "third_party_skus": [
-      {
-        "distributor": "steam",
-        "id": "987400"
-      }
-    ],
+    "third_party_skus": [],
     "id_igdb": "9814",
     "cover": "co5l0x",
     "artwork": null,
@@ -216915,12 +216910,7 @@
         "is_launcher": false
       }
     ],
-    "third_party_skus": [
-      {
-        "distributor": "steam",
-        "id": "1862840"
-      }
-    ],
+    "third_party_skus": [],
     "id_igdb": "186927",
     "cover": "co59n3",
     "artwork": [
@@ -229546,13 +229536,7 @@
     "id": "1308129706670817330",
     "name": "Gran Saga",
     "aliases": [],
-    "executables": [
-      {
-        "name": "win64/gameguard.des",
-        "os": "win32",
-        "is_launcher": false
-      }
-    ],
+    "executables": [],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -257102,6 +257086,10 @@
       {
         "distributor": "steam",
         "id": "2276980"
+      },
+      {
+        "distributor": "google_play",
+        "id": "com.wristwork.faceminer"
       }
     ],
     "id_igdb": "257986",
@@ -268341,20 +268329,8 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "microsoft",
-        "id": "9N6VPDLQDVT5"
-      },
-      {
-        "distributor": "xbox",
-        "id": "9NTM9HXNLSZX"
-      },
-      {
         "distributor": "xbox",
         "id": "BPK4ZKFCFL5G"
-      },
-      {
-        "distributor": "steam",
-        "id": "376282"
       },
       {
         "distributor": "steam",
@@ -268362,11 +268338,27 @@
       },
       {
         "distributor": "xbox",
-        "id": "812065290"
+        "id": "9N6VPDLQDVT5"
+      },
+      {
+        "distributor": "microsoft",
+        "id": "9N6VPDLQDVT5"
       },
       {
         "distributor": "xbox",
-        "id": "9N6VPDLQDVT5"
+        "id": "812065290"
+      },
+      {
+        "distributor": "steam",
+        "id": "376282"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9MT8PTGVHX2P"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NTM9HXNLSZX"
       }
     ],
     "id_igdb": "7348",
@@ -284971,6 +284963,10 @@
       {
         "distributor": "epic",
         "id": "EFF9150ABBD240558978D1285945AC45"
+      },
+      {
+        "distributor": "steam",
+        "id": "2147380"
       }
     ],
     "id_igdb": "219606",
@@ -324917,7 +324913,12 @@
     "name": "Rogue Voltage",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "1494560"
+      }
+    ],
     "id_igdb": "211857",
     "cover": "co81k3",
     "artwork": [
@@ -341741,12 +341742,7 @@
     "name": "Floorball League 2010",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [
-      {
-        "distributor": "steam",
-        "id": "4054680"
-      }
-    ],
+    "third_party_skus": [],
     "cover": null,
     "artwork": null,
     "url": null
@@ -392359,7 +392355,12 @@
     "name": "The Chronicles of Myrtana: Archolos",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "1467450"
+      }
+    ],
     "id_igdb": "218633",
     "cover": "co5bwp",
     "artwork": [
@@ -395777,15 +395778,26 @@
     "id": "1442721922025783438",
     "name": "Legend of YMIR",
     "aliases": [],
-    "executables": [],
-    "third_party_skus": [
+    "executables": [
       {
-        "distributor": "google_play",
-        "id": "com.wemade.ymirglobal"
+        "name": "ymirgl-win64-shipping.exe",
+        "os": "win32",
+        "is_launcher": false
       },
+      {
+        "name": "ymirsteam-win64-shipping.exe",
+        "os": "win32",
+        "is_launcher": false
+      }
+    ],
+    "third_party_skus": [
       {
         "distributor": "steam",
         "id": "4172530"
+      },
+      {
+        "distributor": "google_play",
+        "id": "com.wemade.ymirglobal"
       }
     ],
     "id_igdb": "368744",
@@ -440563,7 +440575,12 @@
     "name": "Disney's Hercules Action Game",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "987400"
+      }
+    ],
     "id_igdb": "9814",
     "cover": "co5l0x",
     "artwork": null,
@@ -448452,6 +448469,10 @@
       {
         "distributor": "google_play",
         "id": "com.chopperkhan.BashTeacher"
+      },
+      {
+        "distributor": "steam",
+        "id": "1862840"
       }
     ],
     "cover": null,
@@ -448572,7 +448593,7 @@
   },
   {
     "id": "1445976100156215397",
-    "name": "Thank You For Your Application",
+    "name": "Thank You for Your Application",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -491888,7 +491909,12 @@
     "name": "Floorball League 2010",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4054680"
+      }
+    ],
     "id_igdb": "78863",
     "cover": null,
     "artwork": null,
@@ -554378,7 +554404,12 @@
     "name": "Shark Dentist",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3423280"
+      }
+    ],
     "id_igdb": "354222",
     "cover": "coa45n",
     "artwork": [
@@ -554401,10 +554432,15 @@
   },
   {
     "id": "1582608936773746751",
-    "name": "EQUIRE",
+    "name": "Equire",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2965400"
+      }
+    ],
     "id_igdb": "303519",
     "cover": "co89w5",
     "artwork": [
@@ -554417,7 +554453,12 @@
     "name": "SUSPECIES",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4932310"
+      }
+    ],
     "id_igdb": "435612",
     "cover": "codynv",
     "artwork": null,
@@ -554428,7 +554469,12 @@
     "name": "Mini Crime City",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5102260"
+      }
+    ],
     "id_igdb": "429392",
     "cover": "codde0",
     "artwork": [
@@ -554452,7 +554498,12 @@
     "name": "Borderfall",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5545430"
+      }
+    ],
     "id_igdb": "435888",
     "cover": null,
     "artwork": null,
@@ -554476,7 +554527,12 @@
     "name": "UNDERGROUND CASINO",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5504120"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -554500,12 +554556,259 @@
     "name": "Tugboat's Boneventure",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "1959420"
+      }
+    ],
     "id_igdb": "435896",
     "cover": "codyy9",
     "artwork": [
       "ar79k3"
     ],
     "url": "tugboats-boneventure"
+  },
+  {
+    "id": "1582971698100174938",
+    "name": "Golf Orbit",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5094770"
+      }
+    ],
+    "id_igdb": "104277",
+    "cover": "codx14",
+    "artwork": [
+      "ar76br",
+      "ar76bs",
+      "ar1weq"
+    ],
+    "url": "golf-orbit"
+  },
+  {
+    "id": "1582971727309447402",
+    "name": "Pigeon Agents",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5538620"
+      }
+    ],
+    "id_igdb": "433549",
+    "cover": "codvtj",
+    "artwork": [
+      "ar76c2"
+    ],
+    "url": "pigeon-agents"
+  },
+  {
+    "id": "1582971746477146122",
+    "name": "Haymaker",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2855020"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1549082450502623313",
+    "name": "Teamfight Tactics",
+    "aliases": [],
+    "executables": [
+      {
+        "name": "tftclient-win64-shipping.exe",
+        "os": "win32",
+        "is_launcher": false
+      },
+      {
+        "name": "tftclient.exe",
+        "os": "win32",
+        "is_launcher": false
+      }
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "google_play",
+        "id": "com.riotgames.league.teamfighttactics"
+      },
+      {
+        "distributor": "epic",
+        "id": "ADA73CC2D68A46A18F529EBB87328DEE"
+      }
+    ],
+    "id_igdb": "120176",
+    "cover": "cocsmb",
+    "artwork": [
+      "ar6rr",
+      "ar6rt",
+      "ar6po4",
+      "ar6po5",
+      "ar6rs"
+    ],
+    "url": "teamfight-tactics"
+  },
+  {
+    "id": "1582971432919629824",
+    "name": "Project Prison",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "157190",
+    "cover": "co476o",
+    "artwork": [
+      "ar24ct"
+    ],
+    "url": "project-prison"
+  },
+  {
+    "id": "1582971451563057245",
+    "name": "Jaden Industries",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "414005",
+    "cover": "cocpjh",
+    "artwork": [
+      "ar6yze",
+      "ar6yzd"
+    ],
+    "url": "jaden-industries"
+  },
+  {
+    "id": "1582971471532261426",
+    "name": "The War of the Worlds: Siberia",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "323955",
+    "cover": "co93qa",
+    "artwork": [
+      "ar4qho"
+    ],
+    "url": "the-war-of-the-worlds-siberia"
+  },
+  {
+    "id": "1582971492017250335",
+    "name": "Minato",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "415080",
+    "cover": "cocrn7",
+    "artwork": [
+      "ar74rz"
+    ],
+    "url": "minato"
+  },
+  {
+    "id": "1582971499566862357",
+    "name": "Standard Procedures",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "424329",
+    "cover": "cod682",
+    "artwork": [
+      "ar6ttu",
+      "ar6ttv"
+    ],
+    "url": "standard-procedures"
+  },
+  {
+    "id": "1582971595813552240",
+    "name": "Path of Damned",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1582971609008963585",
+    "name": "A-Train 9 Prime Line",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "434549",
+    "cover": null,
+    "artwork": null,
+    "url": "a-train-9-prime-line"
+  },
+  {
+    "id": "1582971630601117707",
+    "name": "Idle Raiders: Second Run",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "423291",
+    "cover": "cod4ko",
+    "artwork": [
+      "ar72gr",
+      "ar6s3c"
+    ],
+    "url": "idle-raiders-second-run"
+  },
+  {
+    "id": "1582971662930804808",
+    "name": "CRUSHMINO",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1582971678084829335",
+    "name": "Grape Stomper",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1582971693691830432",
+    "name": "Dropnauts",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "433290",
+    "cover": "codvcw",
+    "artwork": [
+      "ar7617"
+    ],
+    "url": "dropnauts"
+  },
+  {
+    "id": "1582971719688130601",
+    "name": "Earth-ish",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "432916",
+    "cover": "coduko",
+    "artwork": [
+      "ar75nb"
+    ],
+    "url": "earth-ish"
   }
 ]
