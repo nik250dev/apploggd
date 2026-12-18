@@ -356426,7 +356426,20 @@
     "name": "Highrise",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "google_play",
+        "id": "com.pz.life.android"
+      },
+      {
+        "distributor": "steam",
+        "id": "3474800"
+      },
+      {
+        "distributor": "google_play",
+        "id": "com.pz.life2.android"
+      }
+    ],
     "id_igdb": "229051",
     "cover": "co8318",
     "artwork": null,
@@ -506014,15 +506027,30 @@
     "id": "1515195453799665706",
     "name": "Stranger Than Heaven",
     "aliases": [],
-    "executables": [],
-    "third_party_skus": [
+    "executables": [
       {
-        "distributor": "xbox",
-        "id": "9P1PS99H3GRJ"
+        "name": "strangerthanheaven.exe",
+        "os": "win32",
+        "is_launcher": false
       },
+      {
+        "name": "stranger than heaven.exe",
+        "os": "win32",
+        "is_launcher": false
+      }
+    ],
+    "third_party_skus": [
       {
         "distributor": "steam",
         "id": "4260840"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9MX72N8WCV88"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9MT8C1GJKSP0"
       },
       {
         "distributor": "xbox",
@@ -506030,7 +506058,7 @@
       },
       {
         "distributor": "xbox",
-        "id": "9MX72N8WCV88"
+        "id": "9P1PS99H3GRJ"
       }
     ],
     "id_igdb": "325599",
@@ -526193,7 +526221,7 @@
   },
   {
     "id": "1544195620519280781",
-    "name": "Metal Gear Solid: Master Collection Vol. 2 Bonus Content",
+    "name": "Metal Gear Solid Master Collection: Volume 2 - Bonus Content",
     "aliases": [],
     "executables": [],
     "third_party_skus": [],
@@ -550534,7 +550562,7 @@
   },
   {
     "id": "1577535697970004080",
-    "name": "Too Angry to Clean",
+    "name": "Too Angry to Fall",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -554810,5 +554838,106 @@
       "ar75nb"
     ],
     "url": "earth-ish"
+  },
+  {
+    "id": "1583333191341580339",
+    "name": "Cozy Archivist Simulator",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1583333200896467015",
+    "name": "Haul Yeah!",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "428997",
+    "cover": "codce4",
+    "artwork": [
+      "ar705q",
+      "ar705r"
+    ],
+    "url": "haul-yeah"
+  },
+  {
+    "id": "1583333225131147264",
+    "name": "Meat Engine",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "311834",
+    "cover": "coafzm",
+    "artwork": [
+      "ar32ip"
+    ],
+    "url": "meat-engine"
+  },
+  {
+    "id": "1583333268521095188",
+    "name": "Alone at School: Christmas",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "431380",
+    "cover": "codu5s",
+    "artwork": [
+      "ar73u1"
+    ],
+    "url": "alone-at-school-christmas"
+  },
+  {
+    "id": "1583333373093355571",
+    "name": "Late Night Chats",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "434186",
+    "cover": "codwyx",
+    "artwork": null,
+    "url": "late-night-chats"
+  },
+  {
+    "id": "1583333399580647566",
+    "name": "Be@rbrick Heroes",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "432284",
+    "cover": "codt6p",
+    "artwork": [
+      "ar76mh"
+    ],
+    "url": "be-at-rbrick-heroes"
+  },
+  {
+    "id": "1583333412565950495",
+    "name": "A Place for Hue",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "430889",
+    "cover": "codfab",
+    "artwork": [
+      "ar72jp"
+    ],
+    "url": "a-place-for-hue"
+  },
+  {
+    "id": "1583333427204329653",
+    "name": "One Billion Burgers Please",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "434586",
+    "cover": "codxi6",
+    "artwork": [
+      "ar77fj"
+    ],
+    "url": "one-billion-burgers-please"
   }
 ]
