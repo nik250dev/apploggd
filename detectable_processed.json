@@ -2847,7 +2847,7 @@
   },
   {
     "id": "363411278527594516",
-    "name": "Business Tour - Online Multiplayer Board Game",
+    "name": "Business Tour",
     "aliases": [
       "Business Tour - Online Multiplayer Board Game"
     ],
@@ -8662,16 +8662,11 @@
   },
   {
     "id": "425437484735004682",
-    "name": "F.E.A.R.",
+    "name": "F.E.A.R.: First Encounter Assault Recon",
     "aliases": [
       "F.E.A.R."
     ],
     "executables": [
-      {
-        "name": "fearxp2/fearxp2.exe",
-        "os": "win32",
-        "is_launcher": false
-      },
       {
         "name": "fear.exe",
         "os": "win32",
@@ -8679,6 +8674,11 @@
       },
       {
         "name": "fearxp.exe",
+        "os": "win32",
+        "is_launcher": false
+      },
+      {
+        "name": "fearxp2/fearxp2.exe",
         "os": "win32",
         "is_launcher": false
       }
@@ -11956,7 +11956,7 @@
   },
   {
     "id": "425454679854678036",
-    "name": "Descent: Underground",
+    "name": "Descent",
     "aliases": [
       "Descent Underground"
     ],
@@ -14554,7 +14554,7 @@
   },
   {
     "id": "425709808705077272",
-    "name": "Neighbours From Hell Compilation",
+    "name": "Neighbours from Hell: Compilation",
     "aliases": [
       "Neighbours from Hell"
     ],
@@ -37936,7 +37936,7 @@
   },
   {
     "id": "498986175512576058",
-    "name": "PokerStars",
+    "name": "PokerStars: Online Poker Games",
     "aliases": [],
     "executables": [
       {
@@ -40273,7 +40273,7 @@
   },
   {
     "id": "504071879993196544",
-    "name": "Tetris",
+    "name": "Tetris Online Poland",
     "aliases": [],
     "executables": [
       {
@@ -44437,7 +44437,7 @@
   },
   {
     "id": "505520072870199335",
-    "name": "VA-11 HALL-A",
+    "name": "VA-11 HALL-A: Cyberpunk Bartender Action",
     "aliases": [
       "VA-11 Hall-A"
     ],
@@ -46727,7 +46727,7 @@
   },
   {
     "id": "1124351697007951964",
-    "name": "PICO PARK:Classic Edition",
+    "name": "Pico Park: Classic Edition",
     "aliases": [
       "PICO PARK"
     ],
@@ -60276,7 +60276,7 @@
   },
   {
     "id": "1124352658241769552",
-    "name": "PIPE",
+    "name": "Pipe Dream",
     "aliases": [],
     "executables": [
       {
@@ -75239,7 +75239,7 @@
   },
   {
     "id": "1124353663922618368",
-    "name": "DNF DUEL",
+    "name": "DNF Duel",
     "aliases": [],
     "executables": [
       {
@@ -91397,7 +91397,7 @@
   },
   {
     "id": "1124354895479324682",
-    "name": "Fears to Fathom - Episode 2",
+    "name": "Fears to Fathom: Home Alone",
     "aliases": [],
     "executables": [
       {
@@ -107564,7 +107564,7 @@
   },
   {
     "id": "1124356083692089515",
-    "name": "Among the Sleep Demo",
+    "name": "among the SLEEP",
     "aliases": [],
     "executables": [
       {
@@ -107575,12 +107575,12 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "xbox",
-        "id": "C3K10N1VQTNB"
-      },
-      {
         "distributor": "steam",
         "id": "285540"
+      },
+      {
+        "distributor": "xbox",
+        "id": "C3K10N1VQTNB"
       }
     ],
     "cover": null,
@@ -122913,7 +122913,7 @@
   },
   {
     "id": "1124357218289074187",
-    "name": "King's Quest",
+    "name": "King's Quest: Chapter I - A Knight to Remember",
     "aliases": [],
     "executables": [
       {
@@ -122924,12 +122924,12 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "xbox",
-        "id": "BRMFLRV79C3H"
-      },
-      {
         "distributor": "steam",
         "id": "345390"
+      },
+      {
+        "distributor": "xbox",
+        "id": "BRMFLRV79C3H"
       }
     ],
     "id_igdb": "8260",
@@ -132913,7 +132913,7 @@
   },
   {
     "id": "1124357910445703281",
-    "name": "Poker Legends: Tournaments",
+    "name": "Poker Legends: Texas Hold'em",
     "aliases": [],
     "executables": [
       {
@@ -144963,7 +144963,7 @@
   },
   {
     "id": "1124358758114537492",
-    "name": "Ys I",
+    "name": "Ys: Ancient Ys Vanished Omen",
     "aliases": [],
     "executables": [
       {
@@ -152406,7 +152406,7 @@
   },
   {
     "id": "1124359314467991582",
-    "name": "ANNO: Mutationem",
+    "name": "Anno: Mutationem",
     "aliases": [],
     "executables": [
       {
@@ -152417,16 +152417,16 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "xbox",
-        "id": "9PMHGHXLGLJM"
+        "distributor": "epic",
+        "id": "52A92E2C71B54D58A249946982A0A379"
       },
       {
         "distributor": "steam",
         "id": "1368030"
       },
       {
-        "distributor": "epic",
-        "id": "52A92E2C71B54D58A249946982A0A379"
+        "distributor": "xbox",
+        "id": "9PMHGHXLGLJM"
       }
     ],
     "id_igdb": "106980",
@@ -158959,7 +158959,7 @@
   },
   {
     "id": "1124359775442981057",
-    "name": "Zuma Deluxe",
+    "name": "Zuma: Deluxe",
     "aliases": [],
     "executables": [
       {
@@ -167276,7 +167276,7 @@
   },
   {
     "id": "1124360362360320090",
-    "name": "信長の野望･新生",
+    "name": "Nobunaga's Ambition: Rebirth",
     "aliases": [],
     "executables": [
       {
@@ -172931,7 +172931,7 @@
   },
   {
     "id": "1129504219423068241",
-    "name": "Resident Evil 4 Chainsaw Demo",
+    "name": "Resident Evil 4: VR Mode",
     "aliases": [
       "BIOHAZARD RE:4 Chainsaw Demo"
     ],
@@ -184598,7 +184598,7 @@
   },
   {
     "id": "1141552093241540608",
-    "name": "ZULA Latino America",
+    "name": "Zula Global",
     "aliases": [],
     "executables": [
       {
@@ -194079,7 +194079,7 @@
   },
   {
     "id": "1183906183837384816",
-    "name": "Taora : Beginning",
+    "name": "Taora: Beginning",
     "aliases": [],
     "executables": [
       {
@@ -195000,7 +195000,7 @@
   },
   {
     "id": "1188194332226879559",
-    "name": "DAVIGO",
+    "name": "Davigo",
     "aliases": [],
     "executables": [
       {
@@ -211046,7 +211046,7 @@
   },
   {
     "id": "1250207987134365819",
-    "name": "You Suck at Parking® - Complete Edition",
+    "name": "You Suck at Parking: Complete Edition",
     "aliases": [],
     "executables": [
       {
@@ -234009,7 +234009,7 @@
   },
   {
     "id": "1323017833587933194",
-    "name": "Tribe XR | DJ Academy",
+    "name": "Tribe XR: DJ Academy",
     "aliases": [],
     "executables": [
       {
@@ -245193,7 +245193,7 @@
   },
   {
     "id": "1356221604069245080",
-    "name": "Leisure Suit Larry 1 - In the Land of the Lounge Lizards",
+    "name": "Leisure Suit Larry 1: In the Land of the Lounge Lizards",
     "aliases": [],
     "executables": [
       {
@@ -250103,7 +250103,7 @@
   },
   {
     "id": "1369505624286826617",
-    "name": "FEAR OF FAITH",
+    "name": "Fear Of Faith",
     "aliases": [
       "FOF Demo"
     ],
@@ -250117,11 +250117,11 @@
     "third_party_skus": [
       {
         "distributor": "steam",
-        "id": "3442790"
+        "id": "3312250"
       },
       {
         "distributor": "steam",
-        "id": "3312250"
+        "id": "3442790"
       }
     ],
     "id_igdb": "290145",
@@ -251771,7 +251771,7 @@
   },
   {
     "id": "1373057465834541166",
-    "name": "Gacha Girls United",
+    "name": "Anime Girls",
     "aliases": [],
     "executables": [
       {
@@ -252782,7 +252782,7 @@
   },
   {
     "id": "1375745177825841253",
-    "name": "The Dark Pictures Anthology: The Devil in Me - Friend's Pass",
+    "name": "The Dark Pictures Anthology: The Devil In Me - Friend's Pass",
     "aliases": [],
     "executables": [
       {
@@ -257773,7 +257773,7 @@
   },
   {
     "id": "1388202283531108562",
-    "name": "First Strike",
+    "name": "First Strike: Classic",
     "aliases": [],
     "executables": [
       {
@@ -264544,7 +264544,7 @@
   },
   {
     "id": "1402416795352305716",
-    "name": "던전앤파이터",
+    "name": "Dungeon and Fighter: Innovation Century",
     "aliases": [
       "Dungeon & Fighter"
     ],
@@ -269496,18 +269496,23 @@
   },
   {
     "id": "1402418385052237944",
-    "name": "PUBG LITE",
+    "name": "PUBG Lite",
     "aliases": [
       "PUBG Lite"
     ],
     "executables": [
+      {
+        "name": "pubglite-win64-shipping.exe",
+        "os": "win32",
+        "is_launcher": false
+      },
       {
         "name": "pubglite.exe",
         "os": "win32",
         "is_launcher": false
       },
       {
-        "name": "pubglite-win64-shipping.exe",
+        "name": "pubglite/launcher.exe",
         "os": "win32",
         "is_launcher": false
       },
@@ -269517,17 +269522,12 @@
         "is_launcher": false
       },
       {
-        "name": "win64/pubglite-win64-shipping.exe",
-        "os": "win32",
-        "is_launcher": false
-      },
-      {
         "name": "pubglite/pubg lite.exe",
         "os": "win32",
         "is_launcher": false
       },
       {
-        "name": "pubglite/launcher.exe",
+        "name": "win64/pubglite-win64-shipping.exe",
         "os": "win32",
         "is_launcher": false
       }
@@ -272523,7 +272523,7 @@
   },
   {
     "id": "1406850140748386426",
-    "name": "OFF",
+    "name": "Off",
     "aliases": [],
     "executables": [
       {
@@ -291583,7 +291583,7 @@
   },
   {
     "id": "1428184045686095983",
-    "name": "Sea of Mutation: Rebirth",
+    "name": "Sea of ​Mutation: Rebirth",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -306670,6 +306670,10 @@
       {
         "distributor": "steam",
         "id": "3306990"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NVN2T9D87FF"
       }
     ],
     "id_igdb": "356955",
@@ -346814,7 +346818,7 @@
   },
   {
     "id": "1440141807286485033",
-    "name": "Marathon Infinity",
+    "name": "Classic Marathon Infinity",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -347227,7 +347231,7 @@
   },
   {
     "id": "1440142073234849793",
-    "name": "Crossword Puzzle",
+    "name": "كلمات متقاطعة",
     "aliases": [],
     "executables": [],
     "third_party_skus": [],
@@ -398135,7 +398139,7 @@
   },
   {
     "id": "1442726841805836309",
-    "name": "Pinball",
+    "name": "Arcade Archives: Vs. Pinball",
     "aliases": [],
     "executables": [],
     "third_party_skus": [],
@@ -402347,7 +402351,7 @@
   },
   {
     "id": "1442728248088858644",
-    "name": "Invisible, Inc.: Console Edition",
+    "name": "Invisible, Inc.: Nintendo Switch Edition",
     "aliases": [],
     "executables": [],
     "third_party_skus": [],
@@ -408119,7 +408123,7 @@
   },
   {
     "id": "1442730033490690078",
-    "name": "Penguin Wars",
+    "name": "Arcade Archives Penguin-Kun Wars",
     "aliases": [],
     "executables": [],
     "third_party_skus": [],
@@ -423597,7 +423601,7 @@
   },
   {
     "id": "1442734908048146493",
-    "name": "3D Chess Game",
+    "name": "3D Chess Game Plus",
     "aliases": [],
     "executables": [],
     "third_party_skus": [],
@@ -430537,7 +430541,7 @@
   },
   {
     "id": "1442738021177888819",
-    "name": "Bocce",
+    "name": "Petanque Bocce On Line",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -446107,7 +446111,7 @@
   },
   {
     "id": "1445181112531026041",
-    "name": "Ninja Gaiden",
+    "name": "Arcade Archives: NINJA GAIDEN",
     "aliases": [],
     "executables": [],
     "third_party_skus": [],
@@ -452400,6 +452404,10 @@
       {
         "distributor": "steam",
         "id": "3398110"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NXC038SK8VP"
       }
     ],
     "id_igdb": "345095",
@@ -453619,6 +453627,10 @@
     "aliases": [],
     "executables": [],
     "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2291700"
+      },
       {
         "distributor": "steam",
         "id": "2783300"
@@ -456481,7 +456493,7 @@
   },
   {
     "id": "1445980975812186263",
-    "name": "Rainbow Dash: Color This World",
+    "name": "Rainbow Dash",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -459920,7 +459932,7 @@
   },
   {
     "id": "1445981972169101413",
-    "name": "Two Player PARA SHOOT",
+    "name": "Two Player PARA Shoot",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -461198,7 +461210,7 @@
   },
   {
     "id": "1445982421551153285",
-    "name": "Hexa Puzzle",
+    "name": "Hexa Puzzle Game",
     "aliases": [],
     "executables": [],
     "third_party_skus": [],
@@ -479568,7 +479580,7 @@
   },
   {
     "id": "1475432102454628426",
-    "name": "Technicity: Prologue",
+    "name": "Technicity",
     "aliases": [],
     "executables": [
       {
@@ -479776,6 +479788,10 @@
       {
         "distributor": "steam",
         "id": "2616540"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9N5SPSZ5BCLX"
       }
     ],
     "id_igdb": "314420",
@@ -482492,7 +482508,7 @@
   },
   {
     "id": "1477144473115951174",
-    "name": "REANIMAL: Friend's Pass",
+    "name": "Reanimal: Friend's Pass",
     "aliases": [],
     "executables": [],
     "third_party_skus": [],
@@ -488660,7 +488676,7 @@
   },
   {
     "id": "1482578348692602900",
-    "name": "1 Gēn xiāngcháng zǒujiānghú",
+    "name": "A Single Sausage Roams the World",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -490825,7 +490841,7 @@
   },
   {
     "id": "1486933884619849899",
-    "name": "在杰难逃 Ass Escape",
+    "name": "Ass Escape",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -500809,7 +500825,7 @@
   },
   {
     "id": "1507219940157952110",
-    "name": "Geometry Jump: Impossible Game",
+    "name": "Geometry Jump",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -520573,7 +520589,7 @@
   },
   {
     "id": "1535136038979244152",
-    "name": "BOKUKAN5 TOKYO (HND) I am an Air Traffic Controller",
+    "name": "Bokukan5: Tokyo HND",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -527391,7 +527407,7 @@
   },
   {
     "id": "1547094444321542274",
-    "name": "The Economy Bros",
+    "name": "Economy Bros",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -527972,7 +527988,7 @@
   },
   {
     "id": "1547456879364415589",
-    "name": "NEVER HAPPENED",
+    "name": "Never Happened",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -530985,7 +531001,7 @@
   },
   {
     "id": "1552530535836819507",
-    "name": "SPLIT FPV: Drone Racing",
+    "name": "Split FPV: Drone Racing",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -534040,6 +534056,10 @@
       {
         "distributor": "steam",
         "id": "3053470"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P7P1F4Z3N43"
       }
     ],
     "id_igdb": "404712",
@@ -535615,15 +535635,19 @@
     "third_party_skus": [
       {
         "distributor": "epic",
-        "id": "9MV2JJSL35ZV"
+        "id": "2B3D12283D2744339095718C5D431F39"
       },
       {
         "distributor": "epic",
-        "id": "2B3D12283D2744339095718C5D431F39"
+        "id": "9MV2JJSL35ZV"
       },
       {
         "distributor": "steam",
         "id": "4200110"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9MV2JJSL35ZV"
       }
     ],
     "id_igdb": "388249",
@@ -539733,7 +539757,7 @@
   },
   {
     "id": "1565213926109614230",
-    "name": "GUNBOAT-8",
+    "name": "Gunboat-8",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -539765,7 +539789,7 @@
   },
   {
     "id": "1565213943029305385",
-    "name": "HollowCity:EscapeFromSeoul",
+    "name": "Hollow City",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -544971,7 +544995,7 @@
   },
   {
     "id": "1569563075680538624",
-    "name": "AUTOMATE DEATH",
+    "name": "Automate Death",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -552314,6 +552338,10 @@
     "executables": [],
     "third_party_skus": [
       {
+        "distributor": "google_play",
+        "id": "gg.hep.grid"
+      },
+      {
         "distributor": "steam",
         "id": "3463440"
       }
@@ -553059,7 +553087,7 @@
   },
   {
     "id": "1581159208773099590",
-    "name": "3on3 Freestyle: Ultimate Edition",
+    "name": "3on3 Freestyle: Rebound - Ultimate Edition",
     "aliases": [],
     "executables": [],
     "third_party_skus": [],
@@ -554186,7 +554214,7 @@
   },
   {
     "id": "1582246645066760274",
-    "name": "ALL PASSENGERS BUCKLE UP",
+    "name": "APBU",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -554450,7 +554478,12 @@
     "name": "Deeper Still",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2484890"
+      }
+    ],
     "id_igdb": "398088",
     "cover": "cobww5",
     "artwork": [
@@ -554606,6 +554639,10 @@
       {
         "distributor": "steam",
         "id": "5094770"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NQW05P73KTJ"
       }
     ],
     "id_igdb": "104277",
@@ -554693,7 +554730,12 @@
     "name": "Project Prison",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "1333620"
+      }
+    ],
     "id_igdb": "157190",
     "cover": "co476o",
     "artwork": [
@@ -554706,7 +554748,16 @@
     "name": "Jaden Industries",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3656500"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NW011WKS38K"
+      }
+    ],
     "id_igdb": "414005",
     "cover": "cocpjh",
     "artwork": [
@@ -554720,7 +554771,12 @@
     "name": "The War of the Worlds: Siberia",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3276190"
+      }
+    ],
     "id_igdb": "323955",
     "cover": "co93qa",
     "artwork": [
@@ -554733,7 +554789,12 @@
     "name": "Minato",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3165740"
+      }
+    ],
     "id_igdb": "415080",
     "cover": "cocrn7",
     "artwork": [
@@ -554746,7 +554807,12 @@
     "name": "Standard Procedures",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3585490"
+      }
+    ],
     "id_igdb": "424329",
     "cover": "cod682",
     "artwork": [
@@ -554760,7 +554826,12 @@
     "name": "Path of Damned",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4916420"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -554771,7 +554842,12 @@
     "name": "A-Train 9 Prime Line",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5006320"
+      }
+    ],
     "id_igdb": "434549",
     "cover": null,
     "artwork": null,
@@ -554782,7 +554858,12 @@
     "name": "Idle Raiders: Second Run",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5267090"
+      }
+    ],
     "id_igdb": "423291",
     "cover": "cod4ko",
     "artwork": [
@@ -554796,7 +554877,12 @@
     "name": "CRUSHMINO",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5514750"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -554807,7 +554893,12 @@
     "name": "Grape Stomper",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4634150"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -554818,7 +554909,12 @@
     "name": "Dropnauts",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5533400"
+      }
+    ],
     "id_igdb": "433290",
     "cover": "codvcw",
     "artwork": [
@@ -554831,7 +554927,12 @@
     "name": "Earth-ish",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5609150"
+      }
+    ],
     "id_igdb": "432916",
     "cover": "coduko",
     "artwork": [
@@ -554939,5 +555040,248 @@
       "ar77fj"
     ],
     "url": "one-billion-burgers-please"
+  },
+  {
+    "id": "1583554024865661009",
+    "name": "Rocket League Kickoff Beta",
+    "aliases": [],
+    "executables": [
+      {
+        "name": "rlbeta.exe",
+        "os": "win32",
+        "is_launcher": false
+      },
+      {
+        "name": "rlbeta_eac_eos.exe",
+        "os": "win32",
+        "is_launcher": true
+      },
+      {
+        "name": "rlbetabootstrapper.exe",
+        "os": "win32",
+        "is_launcher": true
+      },
+      {
+        "name": "rlbetalauncher.exe",
+        "os": "win32",
+        "is_launcher": true
+      }
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "epic",
+        "id": "rainbow"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1583695776167501884",
+    "name": "Monastery",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "342174",
+    "cover": "co9r3u",
+    "artwork": null,
+    "url": "monastery--1"
+  },
+  {
+    "id": "1583695888885489787",
+    "name": "Red Life",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "434238",
+    "cover": "codx23",
+    "artwork": [
+      "ar774j",
+      "ar774k"
+    ],
+    "url": "red-life"
+  },
+  {
+    "id": "1583695902407659650",
+    "name": "Tiny Tree Talk",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "383977",
+    "cover": "codwjw",
+    "artwork": [
+      "ar5qgk",
+      "ar5pep"
+    ],
+    "url": "tiny-tree-talk"
+  },
+  {
+    "id": "1583695913136689203",
+    "name": "Scrappy Craft",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "392723",
+    "cover": "cobndn",
+    "artwork": [
+      "ar5jbq"
+    ],
+    "url": "scrappy-craft"
+  },
+  {
+    "id": "1583695919704969307",
+    "name": "Carthage: Bellum Punicum",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1583695943335944314",
+    "name": "WPCA: World Phasebound Control Authority",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "394524",
+    "cover": "cocu8o",
+    "artwork": [
+      "ar5uw3"
+    ],
+    "url": "wpca-world-phasebound-control-authority"
+  },
+  {
+    "id": "1583695992006516766",
+    "name": "Breakaway Hockey League",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "415167",
+    "cover": "cocrr6",
+    "artwork": [
+      "ar6hwv"
+    ],
+    "url": "breakaway-hockey-league"
+  },
+  {
+    "id": "1583696008322224188",
+    "name": "A Million Orcs",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "432946",
+    "cover": "codxvs",
+    "artwork": [
+      "ar77qc"
+    ],
+    "url": "a-million-orcs"
+  },
+  {
+    "id": "1583696034045894786",
+    "name": "Goblin Smasher",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "423553",
+    "cover": "codvoa",
+    "artwork": [
+      "ar6sm1"
+    ],
+    "url": "goblin-smasher"
+  },
+  {
+    "id": "1583696052266213489",
+    "name": "Deforest a Planet",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "435990",
+    "cover": "codz0s",
+    "artwork": [
+      "ar79nq"
+    ],
+    "url": "deforest-a-planet"
+  },
+  {
+    "id": "1583696060751286353",
+    "name": "Terra Machina",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "425566",
+    "cover": "codf0s",
+    "artwork": [
+      "ar6we6",
+      "ar72ca"
+    ],
+    "url": "terra-machina"
+  },
+  {
+    "id": "1583696068317810838",
+    "name": "Surf N Destroy",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "436734",
+    "cover": "codzyw",
+    "artwork": [
+      "ar7ais"
+    ],
+    "url": "surf-n-destroy"
+  },
+  {
+    "id": "1583696122247913492",
+    "name": "50 Trillion Grains Of Sand",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "434052",
+    "cover": "codwqb",
+    "artwork": [
+      "ar76wp",
+      "ar76wr"
+    ],
+    "url": "50-trillion-grains-of-sand"
+  },
+  {
+    "id": "1583696130234122240",
+    "name": "Dokimon Frontier",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "436382",
+    "cover": "codzke",
+    "artwork": [
+      "ar7a52"
+    ],
+    "url": "dokimon-frontier"
+  },
+  {
+    "id": "1583696152954675420",
+    "name": "Hose to Mars",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "431385",
+    "cover": "codgac",
+    "artwork": [
+      "ar73fe"
+    ],
+    "url": "hose-to-mars"
+  },
+  {
+    "id": "1583696164245602455",
+    "name": "Tontics: Gallery Heist",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "435944",
+    "cover": "codzfx",
+    "artwork": null,
+    "url": "tontics-gallery-heist"
   }
 ]
