@@ -479931,6 +479931,10 @@
     "executables": [],
     "third_party_skus": [
       {
+        "distributor": "google_play",
+        "id": "com.square_enix.android_googleplay.paranoma38"
+      },
+      {
         "distributor": "steam",
         "id": "2701440"
       }
@@ -480665,6 +480669,10 @@
     "aliases": [],
     "executables": [],
     "third_party_skus": [
+      {
+        "distributor": "google_play",
+        "id": "com.APThomson.TitaniumCourt"
+      },
       {
         "distributor": "steam",
         "id": "2364580"
@@ -554942,10 +554950,15 @@
   },
   {
     "id": "1583333191341580339",
-    "name": "Cozy Archivist Simulator",
+    "name": "ARCHIVIST: Tidy Up & Sort",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4454280"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -554956,7 +554969,12 @@
     "name": "Haul Yeah!",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4486300"
+      }
+    ],
     "id_igdb": "428997",
     "cover": "codce4",
     "artwork": [
@@ -554970,7 +554988,12 @@
     "name": "Meat Engine",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3137010"
+      }
+    ],
     "id_igdb": "311834",
     "cover": "coafzm",
     "artwork": [
@@ -554983,7 +555006,12 @@
     "name": "Alone at School: Christmas",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5049560"
+      }
+    ],
     "id_igdb": "431380",
     "cover": "codu5s",
     "artwork": [
@@ -554996,7 +555024,12 @@
     "name": "Late Night Chats",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4129970"
+      }
+    ],
     "id_igdb": "434186",
     "cover": "codwyx",
     "artwork": null,
@@ -555004,10 +555037,15 @@
   },
   {
     "id": "1583333399580647566",
-    "name": "Be@rbrick Heroes",
+    "name": "BE@RBRICK Heroes",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5220670"
+      }
+    ],
     "id_igdb": "432284",
     "cover": "codt6p",
     "artwork": [
@@ -555020,7 +555058,12 @@
     "name": "A Place for Hue",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5307120"
+      }
+    ],
     "id_igdb": "430889",
     "cover": "codfab",
     "artwork": [
@@ -555033,7 +555076,12 @@
     "name": "One Billion Burgers Please",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5585270"
+      }
+    ],
     "id_igdb": "434586",
     "cover": "codxi6",
     "artwork": [
@@ -555083,7 +555131,12 @@
     "name": "Monastery",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "1731410"
+      }
+    ],
     "id_igdb": "342174",
     "cover": "co9r3u",
     "artwork": null,
@@ -555094,7 +555147,12 @@
     "name": "Red Life",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4632780"
+      }
+    ],
     "id_igdb": "434238",
     "cover": "codx23",
     "artwork": [
@@ -555108,7 +555166,12 @@
     "name": "Tiny Tree Talk",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3403560"
+      }
+    ],
     "id_igdb": "383977",
     "cover": "codwjw",
     "artwork": [
@@ -555122,7 +555185,12 @@
     "name": "Scrappy Craft",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4359360"
+      }
+    ],
     "id_igdb": "392723",
     "cover": "cobndn",
     "artwork": [
@@ -555135,7 +555203,12 @@
     "name": "Carthage: Bellum Punicum",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3519480"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -555146,7 +555219,12 @@
     "name": "WPCA: World Phasebound Control Authority",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4455810"
+      }
+    ],
     "id_igdb": "394524",
     "cover": "cocu8o",
     "artwork": [
@@ -555159,7 +555237,16 @@
     "name": "Breakaway Hockey League",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "epic",
+        "id": "47BC2F50EA914E67867BB5E3BF638648"
+      },
+      {
+        "distributor": "steam",
+        "id": "4356360"
+      }
+    ],
     "id_igdb": "415167",
     "cover": "cocrr6",
     "artwork": [
@@ -555172,7 +555259,12 @@
     "name": "A Million Orcs",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5144820"
+      }
+    ],
     "id_igdb": "432946",
     "cover": "codxvs",
     "artwork": [
@@ -555185,7 +555277,12 @@
     "name": "Goblin Smasher",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5136710"
+      }
+    ],
     "id_igdb": "423553",
     "cover": "codvoa",
     "artwork": [
@@ -555198,7 +555295,12 @@
     "name": "Deforest a Planet",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5326060"
+      }
+    ],
     "id_igdb": "435990",
     "cover": "codz0s",
     "artwork": [
@@ -555211,7 +555313,12 @@
     "name": "Terra Machina",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5339480"
+      }
+    ],
     "id_igdb": "425566",
     "cover": "codf0s",
     "artwork": [
@@ -555225,7 +555332,12 @@
     "name": "Surf N Destroy",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5334590"
+      }
+    ],
     "id_igdb": "436734",
     "cover": "codzyw",
     "artwork": [
@@ -555235,10 +555347,15 @@
   },
   {
     "id": "1583696122247913492",
-    "name": "50 Trillion Grains Of Sand",
+    "name": "50 Trillion Grains of Sand",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5589520"
+      }
+    ],
     "id_igdb": "434052",
     "cover": "codwqb",
     "artwork": [
@@ -555252,7 +555369,12 @@
     "name": "Dokimon Frontier",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5589330"
+      }
+    ],
     "id_igdb": "436382",
     "cover": "codzke",
     "artwork": [
@@ -555265,7 +555387,12 @@
     "name": "Hose to Mars",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5590860"
+      }
+    ],
     "id_igdb": "431385",
     "cover": "codgac",
     "artwork": [
@@ -555278,7 +555405,12 @@
     "name": "Tontics: Gallery Heist",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5644030"
+      }
+    ],
     "id_igdb": "435944",
     "cover": "codzfx",
     "artwork": null,
