@@ -11210,7 +11210,10 @@
     "themes": [
       "Comedy",
       "Drama",
-      "Fantasy"
+      "Fantasy",
+      "Open world",
+      "Party",
+      "Sandbox"
     ],
     "third_party_skus": [
       {
@@ -35235,7 +35238,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Historical"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -42120,7 +42125,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Business"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -43627,6 +43634,10 @@
       {
         "distributor": "xbox",
         "id": "9N6Q97VF35KW"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NP6CV98V8M7"
       },
       {
         "distributor": "xbox",
@@ -74577,9 +74588,12 @@
       "agency_ratings": {
         "apple": {
           "descriptors": [
-            9,
+            32,
             2,
-            3
+            3,
+            29,
+            30,
+            31
           ],
           "rating": 4
         },
@@ -77248,7 +77262,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Non-fiction"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -79452,7 +79468,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Sandbox"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -88740,7 +88758,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Mystery"
+    ],
     "third_party_skus": [
       {
         "distributor": "google_play",
@@ -89989,7 +90009,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Science fiction"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -91491,8 +91513,8 @@
         "esrb": {
           "descriptors": [
             29,
-            20,
             4,
+            20,
             6
           ],
           "rating": 3
@@ -96644,7 +96666,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Business"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -96907,7 +96931,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Action"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -107005,7 +107031,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Comedy"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -114773,7 +114801,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Comedy"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -134063,7 +134093,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Horror"
+    ],
     "third_party_skus": [
       {
         "distributor": "epic",
@@ -154086,7 +154118,8 @@
           "descriptors": [
             1,
             11,
-            29
+            29,
+            7
           ],
           "rating": 2
         },
@@ -178129,7 +178162,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Action"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -220284,7 +220319,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Mystery"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -221071,7 +221108,10 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Comedy",
+      "Drama"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -287130,7 +287170,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Non-fiction"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -290552,7 +290594,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Non-fiction"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -294369,6 +294413,10 @@
       {
         "distributor": "steam",
         "id": "2239550"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9MXG725MBV3N"
       },
       {
         "distributor": "xbox",
@@ -301252,7 +301300,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Non-fiction"
+    ],
     "third_party_skus": [
       {
         "distributor": "epic",
@@ -319722,7 +319772,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Educational"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -319965,7 +320017,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Non-fiction"
+    ],
     "third_party_skus": [
       {
         "distributor": "epic",
@@ -336390,7 +336444,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Non-fiction"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -343413,7 +343469,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Sandbox"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -358575,7 +358633,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Non-fiction"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -360428,6 +360488,7 @@
         "apple": {
           "descriptors": [
             1,
+            28,
             31,
             7
           ],
@@ -380655,7 +380716,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Horror"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -384040,7 +384103,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Non-fiction"
+    ],
     "third_party_skus": [
       {
         "distributor": "epic",
@@ -385543,7 +385608,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Comedy"
+    ],
     "third_party_skus": [
       {
         "distributor": "epic",
@@ -389479,7 +389546,10 @@
     "content_classification": {
       "agency_ratings": {
         "apple": {
-          "descriptors": [],
+          "descriptors": [
+            13,
+            7
+          ],
           "rating": 4
         },
         "esrb": {
@@ -396621,7 +396691,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Non-fiction"
+    ],
     "third_party_skus": [
       {
         "distributor": "epic",
@@ -405964,7 +406036,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Fantasy"
+    ],
     "third_party_skus": [
       {
         "distributor": "google_play",
@@ -415263,6 +415337,18 @@
   },
   {
     "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [],
+          "rating": 1
+        },
+        "pegi": {
+          "descriptors": [],
+          "rating": 1
+        }
+      }
+    },
     "cover_image_hash": "75a30791453c017c16dc82c80ba74af1",
     "executables": [
       {
@@ -432734,8 +432820,8 @@
           "descriptors": [
             38,
             25,
-            1,
-            9
+            9,
+            1
           ],
           "rating": 2
         },
@@ -460985,7 +461071,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Fantasy"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -465378,6 +465466,18 @@
   },
   {
     "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [],
+          "rating": 3
+        },
+        "pegi": {
+          "descriptors": [],
+          "rating": 4
+        }
+      }
+    },
     "cover_image_hash": "bf9d82ec17ec37695fa2c6f9d7a591f3",
     "executables": [],
     "hook": true,
@@ -469427,7 +469527,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Business"
+    ],
     "third_party_skus": [
       {
         "distributor": "epic",
@@ -541307,7 +541409,10 @@
     "overlay_methods": null,
     "overlay_warn": false,
     "themes": [
-      "Action"
+      "Action",
+      "Fantasy",
+      "Historical",
+      "Warfare"
     ],
     "third_party_skus": [
       {
@@ -551471,7 +551576,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Fantasy"
+    ],
     "third_party_skus": [
       {
         "distributor": "google_play",
@@ -559372,9 +559479,7 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [
-      "4X (explore, expand, exploit, and exterminate)"
-    ],
+    "themes": [],
     "third_party_skus": []
   },
   {
@@ -569892,9 +569997,9 @@
       "agency_ratings": {
         "esrb": {
           "descriptors": [
-            4,
-            3,
             28,
+            3,
+            4,
             29
           ],
           "rating": 3
@@ -673745,7 +673850,7 @@
     "hook": true,
     "icon_hash": "da0c70dc0ba400caf7712c635d4a00b2",
     "id": "1442736055659925635",
-    "name": "SpellForce 3: Versus",
+    "name": "SpellForce 3: Versus Edition",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
@@ -765759,6 +765864,18 @@
   },
   {
     "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [],
+          "rating": 3
+        },
+        "pegi": {
+          "descriptors": [],
+          "rating": 3
+        }
+      }
+    },
     "cover_image_hash": "866fb5fd284d4ea4f6896595e620cbaa",
     "executables": [],
     "hook": true,
@@ -779719,7 +779836,7 @@
     "hook": true,
     "icon_hash": "30939b83296d93a5d2f468af0e5aad3a",
     "id": "1493448847895036065",
-    "name": "Torebia: Island Odyssey",
+    "name": "Torebia Online",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
@@ -815974,6 +816091,10 @@
       {
         "distributor": "steam",
         "id": "4096830"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9N6NMFB18DNW"
       }
     ]
   },
@@ -842823,7 +842944,7 @@
   },
   {
     "aliases": [],
-    "cover_image_hash": "1649c76b248761534f14f44422a0c071",
+    "cover_image_hash": "2f4d45c72ada03e6a46794e143c30a28",
     "executables": [],
     "hook": true,
     "icon_hash": "2de3246dffe1b7e427d0aa51b6f0eb8c",
@@ -848411,7 +848532,7 @@
       "agency_ratings": {
         "apple": {
           "descriptors": [],
-          "rating": 1
+          "rating": 4
         }
       }
     },
@@ -853524,7 +853645,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Sandbox"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",

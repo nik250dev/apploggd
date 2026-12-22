@@ -27121,24 +27121,28 @@
     ],
     "executables": [
       {
-        "name": "thecrew2.exe",
+        "name": "the crew 2/thecrew2.exe",
         "os": "win32",
         "is_launcher": false
       },
       {
-        "name": "the crew 2/thecrew2.exe",
+        "name": "thecrew2.exe",
         "os": "win32",
         "is_launcher": false
       }
     ],
     "third_party_skus": [
       {
-        "distributor": "steam",
-        "id": "760760"
+        "distributor": "epic",
+        "id": "599D248CA46B45A8B40A3B4E484712CB"
       },
       {
-        "distributor": "xbox",
-        "id": "9P5V3QQPKLXN"
+        "distributor": "steam",
+        "id": "646910"
+      },
+      {
+        "distributor": "steam",
+        "id": "760760"
       },
       {
         "distributor": "xbox",
@@ -27146,15 +27150,15 @@
       },
       {
         "distributor": "xbox",
+        "id": "9NP6CV98V8M7"
+      },
+      {
+        "distributor": "xbox",
         "id": "9NXTFRQJGZ43"
       },
       {
-        "distributor": "steam",
-        "id": "646910"
-      },
-      {
-        "distributor": "epic",
-        "id": "599D248CA46B45A8B40A3B4E484712CB"
+        "distributor": "xbox",
+        "id": "9P5V3QQPKLXN"
       }
     ],
     "id_igdb": "28856",
@@ -191771,24 +191775,20 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "xbox",
-        "id": "C3WKRXK2N2ZP"
-      },
-      {
         "distributor": "epic",
         "id": "0A84818055E740A7BE21A2E5B6162703"
       },
       {
+        "distributor": "steam",
+        "id": "2239550"
+      },
+      {
         "distributor": "xbox",
-        "id": "C1WRX8ZD77M9"
+        "id": "9MXG725MBV3N"
       },
       {
         "distributor": "xbox",
         "id": "9NW7G97J9S6X"
-      },
-      {
-        "distributor": "steam",
-        "id": "2239550"
       },
       {
         "distributor": "xbox",
@@ -191797,6 +191797,14 @@
       {
         "distributor": "xbox",
         "id": "BS4DG5PLXMPJ"
+      },
+      {
+        "distributor": "xbox",
+        "id": "C1WRX8ZD77M9"
+      },
+      {
+        "distributor": "xbox",
+        "id": "C3WKRXK2N2ZP"
       }
     ],
     "id_igdb": "100413",
@@ -425991,17 +425999,17 @@
   },
   {
     "id": "1442736055659925635",
-    "name": "SpellForce 3: Versus",
+    "name": "SpellForce 3: Versus Edition",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
       {
-        "distributor": "steam",
-        "id": "1416260"
-      },
-      {
         "distributor": "epic",
         "id": "72324F542DC4488681E617B0D39AD115"
+      },
+      {
+        "distributor": "steam",
+        "id": "1416260"
       }
     ],
     "id_igdb": "144290",
@@ -493495,7 +493503,7 @@
   },
   {
     "id": "1493448847895036065",
-    "name": "Torebia: Island Odyssey",
+    "name": "Torebia Online",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -519166,6 +519174,10 @@
       {
         "distributor": "steam",
         "id": "4096830"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9N6NMFB18DNW"
       }
     ],
     "id_igdb": "410320",
