@@ -174141,6 +174141,10 @@
     ],
     "third_party_skus": [
       {
+        "distributor": "google_play",
+        "id": "com.DMAP.Ting"
+      },
+      {
         "distributor": "steam",
         "id": "1241700"
       }
@@ -179846,7 +179850,7 @@
   },
   {
     "id": "1129505580684419184",
-    "name": "Winter Resort Simulator Season 2",
+    "name": "Winter Resort Simulator 2",
     "aliases": [
       "Winter Resort Simulator Season 2"
     ],
@@ -543612,7 +543616,7 @@
   },
   {
     "id": "1567751049216000121",
-    "name": "What's in the box?",
+    "name": "What’s in the Box?",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -554568,7 +554572,12 @@
     "name": "Party Home: Tidy Up Together",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5548320"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -554595,7 +554604,12 @@
     "name": "Greenbound",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5538020"
+      }
+    ],
     "id_igdb": "428899",
     "cover": "codcaw",
     "artwork": [
@@ -554624,7 +554638,12 @@
     "name": "Off-Road With Your Friends",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5524900"
+      }
+    ],
     "id_igdb": "426904",
     "cover": "cod9mu",
     "artwork": [
@@ -555427,5 +555446,1123 @@
     "cover": "codzfx",
     "artwork": null,
     "url": "tontics-gallery-heist"
+  },
+  {
+    "id": "1585146031602012311",
+    "name": "DEFECT",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "epic",
+        "id": "F45AE36247A34496BB56B5E4A57C3217"
+      },
+      {
+        "distributor": "steam",
+        "id": "2470010"
+      }
+    ],
+    "id_igdb": "313764",
+    "cover": "co8opx",
+    "artwork": [
+      "ar5mjd",
+      "ar5mje",
+      "ar5mjg",
+      "ar3l6t",
+      "ar5mjc",
+      "ar5mjf",
+      "ar5mjh"
+    ],
+    "url": "defect--1"
+  },
+  {
+    "id": "1585146167443066900",
+    "name": "Hoodies Squad: Alcoholypse",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2845310"
+      }
+    ],
+    "id_igdb": "298115",
+    "cover": "co97ei",
+    "artwork": [
+      "ar2wqx"
+    ],
+    "url": "hoodies-squad-alcoholypse"
+  },
+  {
+    "id": "1585146198048645251",
+    "name": "Vibe Train",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4729050"
+      }
+    ],
+    "id_igdb": "425133",
+    "cover": "cod7b9",
+    "artwork": [
+      "ar6v1a"
+    ],
+    "url": "vibe-train"
+  },
+  {
+    "id": "1585146223613181972",
+    "name": "One More Mix",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3267760"
+      }
+    ],
+    "id_igdb": "360854",
+    "cover": "coa9tx",
+    "artwork": [
+      "ar40al"
+    ],
+    "url": "one-more-mix"
+  },
+  {
+    "id": "1585146237617709097",
+    "name": "Hell Is Other People",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4665880"
+      }
+    ],
+    "id_igdb": "401462",
+    "cover": "coc221",
+    "artwork": [
+      "ar5v79"
+    ],
+    "url": "hell-is-other-people"
+  },
+  {
+    "id": "1585146257792434318",
+    "name": "PSYKOS",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4431610"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585146269372911616",
+    "name": "Nightholme",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4108680"
+      }
+    ],
+    "id_igdb": "375049",
+    "cover": "ar5rog",
+    "artwork": [
+      "ar78zu",
+      "ar76nj",
+      "ar78zv",
+      "ar76nk",
+      "ar78zw"
+    ],
+    "url": "nightholme"
+  },
+  {
+    "id": "1585146281679003678",
+    "name": "Gambiarra Garage",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4619240"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585146297386795181",
+    "name": "Drift.Wav II",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3753100"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585146309915181137",
+    "name": "Unboxed: Idle Case Tycoon",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4780560"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585146339069796533",
+    "name": "The Last Delivery Man on Earth",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3736240"
+      }
+    ],
+    "id_igdb": "374593",
+    "cover": "ar5eyr",
+    "artwork": [
+      "ar4ics"
+    ],
+    "url": "the-last-delivery-man-on-earth"
+  },
+  {
+    "id": "1585146367272034435",
+    "name": "Slay the GoblinZ",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4631260"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585146415057731676",
+    "name": "Night Shift Hospital",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4788240"
+      }
+    ],
+    "id_igdb": "408687",
+    "cover": "coccaz",
+    "artwork": [
+      "ar66tt"
+    ],
+    "url": "night-shift-hospital"
+  },
+  {
+    "id": "1585146440718745680",
+    "name": "Knights & Nonsense",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4879920"
+      }
+    ],
+    "id_igdb": "431476",
+    "cover": "codwwp",
+    "artwork": [
+      "ar74xd"
+    ],
+    "url": "knights-and-nonsense"
+  },
+  {
+    "id": "1585146477573832745",
+    "name": "Sakura no Uta: To Dance Over the Cherry Blossoms",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4818880"
+      }
+    ],
+    "id_igdb": "409704",
+    "cover": "coduv5",
+    "artwork": [
+      "ar6r8z"
+    ],
+    "url": "sakura-no-uta-to-dance-over-the-cherry-blossoms"
+  },
+  {
+    "id": "1585146545978740738",
+    "name": "Last Store on Earth",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5005440"
+      }
+    ],
+    "id_igdb": "430722",
+    "cover": "codf2i",
+    "artwork": [
+      "ar72pd"
+    ],
+    "url": "last-store-on-earth"
+  },
+  {
+    "id": "1585146594993512530",
+    "name": "Warehouse Catastrophe",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5030670"
+      }
+    ],
+    "id_igdb": "421716",
+    "cover": "codxmg",
+    "artwork": [
+      "ar77iq"
+    ],
+    "url": "warehouse-catastrophe"
+  },
+  {
+    "id": "1585146628338098226",
+    "name": "Steel Wolverines: Modern Armored Combat",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5112150"
+      }
+    ],
+    "id_igdb": "418233",
+    "cover": "cocxyq",
+    "artwork": [
+      "ar6mgg"
+    ],
+    "url": "steel-wolverines-modern-armored-combat"
+  },
+  {
+    "id": "1585146674152734895",
+    "name": "Hendichen",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5084740"
+      }
+    ],
+    "id_igdb": "414705",
+    "cover": "codfdo",
+    "artwork": [
+      "ar6h3o"
+    ],
+    "url": "hendichen"
+  },
+  {
+    "id": "1585146700626927658",
+    "name": "Serious Bigness",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4950640"
+      }
+    ],
+    "id_igdb": "416979",
+    "cover": "cocuxw",
+    "artwork": [
+      "ar6k74"
+    ],
+    "url": "serious-bigness"
+  },
+  {
+    "id": "1585146734693056664",
+    "name": "Kitchen Tidy",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5020760"
+      }
+    ],
+    "id_igdb": "425369",
+    "cover": "codwn8",
+    "artwork": [
+      "ar6x8j",
+      "ar6veq",
+      "ar6vet"
+    ],
+    "url": "kitchen-tidy"
+  },
+  {
+    "id": "1585146786496909432",
+    "name": "DMTG",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4406410"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585146861608763537",
+    "name": "Houston, We Have a Spungus",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5229840"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585146951262011505",
+    "name": "Let It Snow",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5455430"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585146981913985136",
+    "name": "Galaxy Unwritten",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5489350"
+      }
+    ],
+    "id_igdb": "427653",
+    "cover": "codsnk",
+    "artwork": [
+      "ar74ng"
+    ],
+    "url": "galaxy-unwritten"
+  },
+  {
+    "id": "1585147034153779342",
+    "name": "Lia’s Rolling Club",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5475450"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585147070438834186",
+    "name": "Trouble Party",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5412410"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585147093121503293",
+    "name": "Duck Duck GOAL!",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5533370"
+      }
+    ],
+    "id_igdb": "436490",
+    "cover": "codzpf",
+    "artwork": null,
+    "url": "duck-duck-goal"
+  },
+  {
+    "id": "1585147130748739584",
+    "name": "Santa's Shop Tidy Up",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5506380"
+      }
+    ],
+    "id_igdb": "433291",
+    "cover": "codvcz",
+    "artwork": [
+      "ar76co",
+      "ar76cp"
+    ],
+    "url": "santas-shop-tidy-up"
+  },
+  {
+    "id": "1585147162868846745",
+    "name": "Neverwake",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5448440"
+      }
+    ],
+    "id_igdb": "432496",
+    "cover": "codtn6",
+    "artwork": [
+      "ar755v",
+      "ar755u"
+    ],
+    "url": "neverwake"
+  },
+  {
+    "id": "1585147183328665641",
+    "name": "Tidy Up the Christmas Market",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5224820"
+      }
+    ],
+    "id_igdb": "435650",
+    "cover": "codyp2",
+    "artwork": null,
+    "url": "tidy-up-the-christmas-market"
+  },
+  {
+    "id": "1585147265452871720",
+    "name": "Sorted by Christmas",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "1225770"
+      }
+    ],
+    "id_igdb": "430724",
+    "cover": "codf2l",
+    "artwork": [
+      "ar74qz"
+    ],
+    "url": "sorted-by-christmas"
+  },
+  {
+    "id": "1585147302098509875",
+    "name": "Dan Dan the Tier List Together!",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5593450"
+      }
+    ],
+    "id_igdb": "435576",
+    "cover": "codymz",
+    "artwork": [
+      "ar798b"
+    ],
+    "url": "dan-dan-the-tier-list-together"
+  },
+  {
+    "id": "1585147328405307392",
+    "name": "Pave the Universe",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5551820"
+      }
+    ],
+    "id_igdb": "432419",
+    "cover": "codti7",
+    "artwork": [
+      "ar79p8",
+      "ar79p7",
+      "ar79pf"
+    ],
+    "url": "pave-the-universe"
+  },
+  {
+    "id": "1585147364589436969",
+    "name": "AFK Throne",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5588000"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585147391462609026",
+    "name": "Backwoods Logger",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5467530"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585147418033266729",
+    "name": "Sweetie's Motel",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5553140"
+      }
+    ],
+    "id_igdb": "430755",
+    "cover": "coe00w",
+    "artwork": [
+      "ar74rr"
+    ],
+    "url": "sweeties-motel"
+  },
+  {
+    "id": "1585147467085905930",
+    "name": "Nobunaga Arena",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5641330"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585147498459172864",
+    "name": "Mind My Mines",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5650730"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585147541958295642",
+    "name": "Suzy Says!",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5668510"
+      }
+    ],
+    "id_igdb": "429643",
+    "cover": "codu7r",
+    "artwork": [
+      "ar75cg",
+      "ar75cf"
+    ],
+    "url": "suzy-says"
+  },
+  {
+    "id": "1585147582454300722",
+    "name": "The Misprint: One in a Million Words",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5628850"
+      }
+    ],
+    "id_igdb": "432584",
+    "cover": "codu33",
+    "artwork": [
+      "ar759y"
+    ],
+    "url": "the-misprint-one-in-a-million-words"
+  },
+  {
+    "id": "1585147607607541940",
+    "name": "Scary Trucker",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5614750"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585147636103647252",
+    "name": "Big Giant Skateboard",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5364740"
+      }
+    ],
+    "id_igdb": "432696",
+    "cover": "coduyp",
+    "artwork": [
+      "ar75tx"
+    ],
+    "url": "big-giant-skateboard"
+  },
+  {
+    "id": "1585147672912986236",
+    "name": "DomiDomiDomino",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5661980"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585147681523769375",
+    "name": "Eat First",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5707780"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585147692638666842",
+    "name": "Fear Not: Christmas Night",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5711870"
+      }
+    ],
+    "id_igdb": "434965",
+    "cover": "coe0li",
+    "artwork": [
+      "ar7af2"
+    ],
+    "url": "fear-not-christmas-night"
+  },
+  {
+    "id": "1585147712930717736",
+    "name": "Vampire Party",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5711280"
+      }
+    ],
+    "id_igdb": "436558",
+    "cover": "codzsd",
+    "artwork": [
+      "ar7adr"
+    ],
+    "url": "vampire-party"
+  },
+  {
+    "id": "1585147740105605170",
+    "name": "Afterlight Survival",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4546540"
+      }
+    ],
+    "id_igdb": "396206",
+    "cover": "codsnm",
+    "artwork": [
+      "ar74qw"
+    ],
+    "url": "afterlight-survival"
+  },
+  {
+    "id": "1585147761911664730",
+    "name": "Astro",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2064970"
+      }
+    ],
+    "id_igdb": "217425",
+    "cover": "co5fjo",
+    "artwork": [
+      "ar1vac"
+    ],
+    "url": "astro--1"
+  },
+  {
+    "id": "1585147803993120892",
+    "name": "VALHALL",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "908740"
+      }
+    ],
+    "id_igdb": "107681",
+    "cover": "co20qe",
+    "artwork": [
+      "arigv"
+    ],
+    "url": "valhall"
+  },
+  {
+    "id": "1585147863392976956",
+    "name": "Back Then",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "epic",
+        "id": "D963B8630AAC4E98B8B2F83DD394F350"
+      },
+      {
+        "distributor": "steam",
+        "id": "1573860"
+      }
+    ],
+    "id_igdb": "120872",
+    "cover": "co7k1z",
+    "artwork": [
+      "arzaz"
+    ],
+    "url": "back-then"
+  },
+  {
+    "id": "1585147883873763460",
+    "name": "Abriss: Build to Destroy",
+    "aliases": [
+      "ABRISS - build to destroy"
+    ],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "epic",
+        "id": "EA0BDDD31E544E3383885ACFED97CB7C"
+      },
+      {
+        "distributor": "steam",
+        "id": "1671480"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PFT1X1XGKCN"
+      }
+    ],
+    "id_igdb": "163860",
+    "cover": "co3kyc",
+    "artwork": [
+      "arzmu"
+    ],
+    "url": "abriss-build-to-destroy"
+  },
+  {
+    "id": "1585146130495316009",
+    "name": "Man and Dog",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "417896",
+    "cover": "codb3l",
+    "artwork": [
+      "ar6mxx"
+    ],
+    "url": "dog-man-bark-in-action"
+  },
+  {
+    "id": "1585146160585121954",
+    "name": "Naishitai: The parts I'm missing.",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "373483",
+    "cover": "coaol0",
+    "artwork": [
+      "ar5iro",
+      "ar5irp"
+    ],
+    "url": "naishitai-the-parts-im-missing"
+  },
+  {
+    "id": "1585146177878495262",
+    "name": "Oh Apollo!",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "396123",
+    "cover": "codwjp",
+    "artwork": [
+      "ar5lse"
+    ],
+    "url": "oh-apollo"
+  },
+  {
+    "id": "1585146190566129814",
+    "name": "Hayaku! Island of Darkness",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "249626",
+    "cover": "coazpz",
+    "artwork": [
+      "ar2bmu"
+    ],
+    "url": "hayaku-island-of-darkness"
+  },
+  {
+    "id": "1585146206357557268",
+    "name": "Isekai Guardians",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "436669",
+    "cover": "codzwz",
+    "artwork": [
+      "ar7agl"
+    ],
+    "url": "isekai-guardians"
+  },
+  {
+    "id": "1585146511010959460",
+    "name": "A Sector Darkly",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "420330",
+    "cover": "cod7qo",
+    "artwork": [
+      "ar6vge"
+    ],
+    "url": "a-sector-darkly"
+  },
+  {
+    "id": "1585146831023771709",
+    "name": "Manhunt 2",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "1972",
+    "cover": "co2lcs",
+    "artwork": null,
+    "url": "manhunt-2"
+  },
+  {
+    "id": "1585146915496927264",
+    "name": "Just Place It: Tidy Up the Cozy House",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "430680",
+    "cover": "codfv3",
+    "artwork": [
+      "ar72s9"
+    ],
+    "url": "just-place-it-tidy-up-the-cozy-house"
+  },
+  {
+    "id": "1585146942575611955",
+    "name": "University Architect",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "436600",
+    "cover": "codztv",
+    "artwork": null,
+    "url": "university-architect"
+  },
+  {
+    "id": "1585147204966940785",
+    "name": "Bowlo",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "431761",
+    "cover": "codk17",
+    "artwork": [
+      "ar744o",
+      "ar74pi"
+    ],
+    "url": "bowlo"
+  },
+  {
+    "id": "1585147242166091836",
+    "name": "Sergeant Simulator",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585147450937581679",
+    "name": "The Resilience Protocol",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585147707603812422",
+    "name": "Crusaders vs One Billion Demons",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585147784082882693",
+    "name": "Road Rash",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "45592",
+    "cover": "co5p42",
+    "artwork": null,
+    "url": "road-rash-3--1"
+  },
+  {
+    "id": "1585147829159206974",
+    "name": "Fate/EXTRA Record",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "142911",
+    "cover": "co8mq1",
+    "artwork": [
+      "ar6jft"
+    ],
+    "url": "fate-slash-extra-record"
   }
 ]
