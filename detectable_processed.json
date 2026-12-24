@@ -4273,8 +4273,9 @@
   },
   {
     "id": "363425276300099584",
-    "name": "NieR:Automata",
+    "name": "NieR: Automata",
     "aliases": [
+      "NieR:Automata",
       "NieR:Automata™"
     ],
     "executables": [
@@ -151801,16 +151802,20 @@
     ],
     "third_party_skus": [
       {
-        "distributor": "steam",
-        "id": "1509650"
-      },
-      {
         "distributor": "epic",
         "id": "4A86328764804F7BA33DDC7423E708FB"
       },
       {
         "distributor": "steam",
         "id": "1198970"
+      },
+      {
+        "distributor": "steam",
+        "id": "1509650"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9PKJ0WF7PTHH"
       }
     ],
     "id_igdb": "127152",
@@ -216472,16 +216477,20 @@
         "id": "ACEEDF2C021D4347A413E6735C9DE5C1"
       },
       {
-        "distributor": "xbox",
-        "id": "9NGG3143XJ73"
-      },
-      {
         "distributor": "steam",
         "id": "1699480"
       },
       {
         "distributor": "steam",
         "id": "3065470"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NGG3143XJ73"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P56R5DVFWG8"
       }
     ],
     "id_igdb": "312279",
@@ -337669,7 +337678,7 @@
   },
   {
     "id": "1440136583431848076",
-    "name": "LAN Party",
+    "name": "Hangout",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -556382,10 +556391,15 @@
   },
   {
     "id": "1585146130495316009",
-    "name": "Man and Dog",
+    "name": "Man and Dog: Small Game Hunt",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2794480"
+      }
+    ],
     "id_igdb": "417896",
     "cover": "codb3l",
     "artwork": [
@@ -556398,7 +556412,12 @@
     "name": "Naishitai: The parts I'm missing.",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4416070"
+      }
+    ],
     "id_igdb": "373483",
     "cover": "coaol0",
     "artwork": [
@@ -556412,7 +556431,12 @@
     "name": "Oh Apollo!",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4406930"
+      }
+    ],
     "id_igdb": "396123",
     "cover": "codwjp",
     "artwork": [
@@ -556425,7 +556449,12 @@
     "name": "Hayaku! Island of Darkness",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2402500"
+      }
+    ],
     "id_igdb": "249626",
     "cover": "coazpz",
     "artwork": [
@@ -556438,7 +556467,12 @@
     "name": "Isekai Guardians",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4171130"
+      }
+    ],
     "id_igdb": "436669",
     "cover": "codzwz",
     "artwork": [
@@ -556451,7 +556485,12 @@
     "name": "A Sector Darkly",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4941160"
+      }
+    ],
     "id_igdb": "420330",
     "cover": "cod7qo",
     "artwork": [
@@ -556475,7 +556514,12 @@
     "name": "Just Place It: Tidy Up the Cozy House",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4984150"
+      }
+    ],
     "id_igdb": "430680",
     "cover": "codfv3",
     "artwork": [
@@ -556488,7 +556532,12 @@
     "name": "University Architect",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5467360"
+      }
+    ],
     "id_igdb": "436600",
     "cover": "codztv",
     "artwork": null,
@@ -556499,7 +556548,12 @@
     "name": "Bowlo",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5577110"
+      }
+    ],
     "id_igdb": "431761",
     "cover": "codk17",
     "artwork": [
@@ -556513,7 +556567,12 @@
     "name": "Sergeant Simulator",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5569970"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -556524,7 +556583,12 @@
     "name": "The Resilience Protocol",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5606370"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -556535,7 +556599,12 @@
     "name": "Crusaders vs One Billion Demons",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5704070"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -556543,7 +556612,7 @@
   },
   {
     "id": "1585147784082882693",
-    "name": "Road Rash",
+    "name": "Road Rash: 30th Anniversary Edition",
     "aliases": [],
     "executables": [],
     "third_party_skus": [],
@@ -556564,5 +556633,148 @@
       "ar6jft"
     ],
     "url": "fate-slash-extra-record"
+  },
+  {
+    "id": "1585507859817566208",
+    "name": "OVERSPRAY",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "epic",
+        "id": "5B8F84C02A5645C7BF4882A25B5074B8"
+      },
+      {
+        "distributor": "steam",
+        "id": "5601240"
+      }
+    ],
+    "id_igdb": "425323",
+    "cover": "cod7me",
+    "artwork": [
+      "ar6vcp"
+    ],
+    "url": "overspray"
+  },
+  {
+    "id": "1585507894072188969",
+    "name": "Todo Crew",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5641690"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585507665885270197",
+    "name": "Titan Hunters",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "110621",
+    "cover": "cob6ry",
+    "artwork": null,
+    "url": "titan-hunter"
+  },
+  {
+    "id": "1585507716145741997",
+    "name": "The Long Mine",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "434942",
+    "cover": "cody0j",
+    "artwork": null,
+    "url": "the-long-mine"
+  },
+  {
+    "id": "1585507728380395563",
+    "name": "Mansion of Oblivion",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585507788635775086",
+    "name": "Steel Aces",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "270895",
+    "cover": "co9rmq",
+    "artwork": [
+      "ar2kfy"
+    ],
+    "url": "steel-aces--1"
+  },
+  {
+    "id": "1585507839659745411",
+    "name": "Unknown Passenger 47",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "420420",
+    "cover": "cod87h",
+    "artwork": [
+      "ar6vu4"
+    ],
+    "url": "unknown-passenger-47"
+  },
+  {
+    "id": "1585507856830959747",
+    "name": "Friendgeist",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585507874736578664",
+    "name": "Leaf Sorter Revolution",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "437428",
+    "cover": "coe0p2",
+    "artwork": [
+      "ar7byn"
+    ],
+    "url": "leaf-sorter-revolution"
+  },
+  {
+    "id": "1585507882235986022",
+    "name": "Hallmoot: Manage Your Fief",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585507905191420025",
+    "name": "DynoRacer: Racing & Car Tuning",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
   }
 ]
