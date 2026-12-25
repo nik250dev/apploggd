@@ -133483,6 +133483,10 @@
       {
         "distributor": "steam",
         "id": "803980"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NL36P9HCJ97"
       }
     ],
     "id_igdb": "104569",
@@ -262236,6 +262240,10 @@
       {
         "distributor": "steam",
         "id": "1154030"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NB1JJ0ZRQWG"
       },
       {
         "distributor": "xbox",
@@ -556677,7 +556685,12 @@
     "name": "Titan Hunters",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4564150"
+      }
+    ],
     "id_igdb": "110621",
     "cover": "cob6ry",
     "artwork": null,
@@ -556688,7 +556701,12 @@
     "name": "The Long Mine",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4434640"
+      }
+    ],
     "id_igdb": "434942",
     "cover": "cody0j",
     "artwork": null,
@@ -556699,7 +556717,12 @@
     "name": "Mansion of Oblivion",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4925290"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -556710,7 +556733,12 @@
     "name": "Steel Aces",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2560840"
+      }
+    ],
     "id_igdb": "270895",
     "cover": "co9rmq",
     "artwork": [
@@ -556720,10 +556748,15 @@
   },
   {
     "id": "1585507839659745411",
-    "name": "Unknown Passenger 47",
+    "name": "UNKNOWN PASSENGER 47",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5478910"
+      }
+    ],
     "id_igdb": "420420",
     "cover": "cod87h",
     "artwork": [
@@ -556736,7 +556769,12 @@
     "name": "Friendgeist",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4174850"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -556747,7 +556785,12 @@
     "name": "Leaf Sorter Revolution",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5497210"
+      }
+    ],
     "id_igdb": "437428",
     "cover": "coe0p2",
     "artwork": [
@@ -556760,7 +556803,12 @@
     "name": "Hallmoot: Manage Your Fief",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5673310"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -556769,6 +556817,158 @@
   {
     "id": "1585507905191420025",
     "name": "DynoRacer: Racing & Car Tuning",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585870139276927007",
+    "name": "FortressCraft: Phoenix",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "425222",
+    "cover": "cod7h1",
+    "artwork": [
+      "ar7400"
+    ],
+    "url": "fortresscraft-phoenix"
+  },
+  {
+    "id": "1585870180578234478",
+    "name": "Tales of the Trade",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "280504",
+    "cover": "co7j2b",
+    "artwork": [
+      "ar2omb"
+    ],
+    "url": "trade-tales"
+  },
+  {
+    "id": "1585870206226665542",
+    "name": "Lazy River",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "404732",
+    "cover": "coc6nn",
+    "artwork": [
+      "ar6ali"
+    ],
+    "url": "lazy-river"
+  },
+  {
+    "id": "1585870226556452955",
+    "name": "Unfriendly Friend",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "331588",
+    "cover": "co9egz",
+    "artwork": [
+      "ar4em1"
+    ],
+    "url": "unfriendly-friend"
+  },
+  {
+    "id": "1585870293006684270",
+    "name": "Incremental Pachinko Heaven",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "437269",
+    "cover": "coe10m",
+    "artwork": [
+      "ar7ayn"
+    ],
+    "url": "incremental-pachinko-heaven"
+  },
+  {
+    "id": "1585870376473333874",
+    "name": "Oink & Coin",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "432985",
+    "cover": "codupo",
+    "artwork": [
+      "ar75pe"
+    ],
+    "url": "oink-and-coin"
+  },
+  {
+    "id": "1585870409918718003",
+    "name": "Saurora",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "436297",
+    "cover": "codzgz",
+    "artwork": [
+      "ar7afl"
+    ],
+    "url": "saurora"
+  },
+  {
+    "id": "1585870426611912724",
+    "name": "Duckload",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "437625",
+    "cover": "coe0ym",
+    "artwork": [
+      "ar7bew"
+    ],
+    "url": "duckload"
+  },
+  {
+    "id": "1585870456383086683",
+    "name": "Task Bar & Dragons",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1585870479061946430",
+    "name": "OneShot: The Pancake Episode",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "307795",
+    "cover": "co8jk2",
+    "artwork": [
+      "ar3ic7"
+    ],
+    "url": "oneshot-the-pancake-episode"
+  },
+  {
+    "id": "1585870495910330561",
+    "name": "Melisa",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "436095",
+    "cover": "codz66",
+    "artwork": [
+      "ar79s9"
+    ],
+    "url": "melisa"
+  },
+  {
+    "id": "1585870522208485446",
+    "name": "How to Chop Down 100000 Trees",
     "aliases": [],
     "executables": [],
     "third_party_skus": [],

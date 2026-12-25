@@ -185044,6 +185044,7 @@
         "esrb": {
           "descriptors": [
             21,
+            3,
             4,
             29
           ],
@@ -207448,6 +207449,10 @@
       {
         "distributor": "steam",
         "id": "803980"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NL36P9HCJ97"
       }
     ]
   },
@@ -247342,8 +247347,8 @@
             3,
             35,
             38,
-            41,
             9,
+            41,
             29
           ],
           "rating": 3
@@ -265736,6 +265741,10 @@
     ],
     "content_classification": {
       "agency_ratings": {
+        "apple": {
+          "descriptors": [],
+          "rating": 2
+        },
         "esrb": {
           "descriptors": [
             30
@@ -315350,6 +315359,18 @@
   },
   {
     "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [],
+          "rating": 2
+        },
+        "pegi": {
+          "descriptors": [],
+          "rating": 1
+        }
+      }
+    },
     "cover_image_hash": "8e54d30cda49c3aa9af0863b25c9856c",
     "executables": [
       {
@@ -397155,6 +397176,8 @@
       "agency_ratings": {
         "esrb": {
           "descriptors": [
+            11,
+            1,
             3,
             29
           ],
@@ -397192,6 +397215,10 @@
       {
         "distributor": "steam",
         "id": "1154030"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NB1JJ0ZRQWG"
       },
       {
         "distributor": "xbox",
@@ -414477,6 +414504,8 @@
             1,
             3,
             8,
+            11,
+            22,
             28,
             30
           ],
@@ -454144,7 +454173,8 @@
       "agency_ratings": {
         "esrb": {
           "descriptors": [
-            37
+            37,
+            39
           ],
           "rating": 1
         }
@@ -570191,9 +570221,9 @@
       "agency_ratings": {
         "esrb": {
           "descriptors": [
-            28,
-            3,
             4,
+            3,
+            28,
             29
           ],
           "rating": 3
@@ -627039,7 +627069,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Fantasy"
+    ],
     "third_party_skus": [
       {
         "distributor": "google_play",
@@ -656769,8 +656801,8 @@
         "esrb": {
           "descriptors": [
             35,
-            26,
-            18
+            18,
+            26
           ],
           "rating": 3
         },
@@ -700194,8 +700226,8 @@
           "descriptors": [
             38,
             25,
-            1,
-            30
+            30,
+            1
           ],
           "rating": 1
         },
@@ -781649,7 +781681,17 @@
   {
     "aliases": [],
     "content_classification": {
-      "agency_ratings": {}
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [
+            24,
+            8,
+            42,
+            21
+          ],
+          "rating": 4
+        }
+      }
     },
     "cover_image_hash": "73ecd3cff880a03869c983d8d3428129",
     "executables": [],
@@ -832401,7 +832443,7 @@
     "cover_image_hash": "c5f01e3784db53714b7238feae4a505d",
     "executables": [],
     "hook": true,
-    "icon_hash": "72fa3b2c85277863837366f7a2ea8dee",
+    "icon_hash": "ea63fd153533f283f37de11468a3aaa9",
     "id": "1552168596095107112",
     "name": "Pitchside Empire",
     "overlay": false,
@@ -843729,7 +843771,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Action"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -862057,7 +862101,11 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Fantasy",
+      "Open world",
+      "Sandbox"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -866444,40 +866492,55 @@
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "4096f4217f020ff7e8c30b548fd77b11",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "f97390884d8b51c410f943dcbbdc9228",
     "id": "1585507665885270197",
     "name": "Titan Hunters",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
-    "third_party_skus": []
+    "themes": [
+      "Action"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4564150"
+      }
+    ]
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "13d4fcf0d95007649f3e0fa19623722d",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "2782d7d57f399fb5276e3bc2df213b4e",
     "id": "1585507716145741997",
     "name": "The Long Mine",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
-    "third_party_skus": []
+    "themes": [
+      "Fantasy",
+      "Sandbox"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4434640"
+      }
+    ]
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "3271bd64360226a9f3f002a895568d9a",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "eee3be048fd69cbd437db1b3ae49cd53",
     "id": "1585507728380395563",
     "name": "Mansion of Oblivion",
     "overlay": false,
@@ -866485,44 +866548,64 @@
     "overlay_methods": null,
     "overlay_warn": false,
     "themes": [],
-    "third_party_skus": []
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4925290"
+      }
+    ]
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "e11240bc9203d00b3c2ee1379dc73477",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "a347f5a9a63eb15b7f7882b3c947d689",
     "id": "1585507788635775086",
     "name": "Steel Aces",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
-    "third_party_skus": []
+    "themes": [
+      "Historical",
+      "Warfare"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2560840"
+      }
+    ]
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "9af4b6bdfeda41e3f03c833477f34556",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "cc13b21ebf9212b07989b7c8905ca001",
     "id": "1585507839659745411",
-    "name": "Unknown Passenger 47",
+    "name": "UNKNOWN PASSENGER 47",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
-    "third_party_skus": []
+    "themes": [
+      "Mystery"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5478910"
+      }
+    ]
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "8ccb8010a0af21e5ac0903656b70f928",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "4bb7e47d4951ca6bb56438d59c94c66e",
     "id": "1585507856830959747",
     "name": "Friendgeist",
     "overlay": false,
@@ -866530,7 +866613,12 @@
     "overlay_methods": null,
     "overlay_warn": false,
     "themes": [],
-    "third_party_skus": []
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4174850"
+      }
+    ]
   },
   {
     "aliases": [],
@@ -866570,10 +866658,10 @@
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "acb0210dd8a6698d9692ce685930719f",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "f9a3574670f37f628b7b690c186e16fc",
     "id": "1585507874736578664",
     "name": "Leaf Sorter Revolution",
     "overlay": false,
@@ -866581,14 +866669,19 @@
     "overlay_methods": null,
     "overlay_warn": false,
     "themes": [],
-    "third_party_skus": []
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5497210"
+      }
+    ]
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "ed6aac9b2dcac21ae406db33ccd3b9b3",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "377f5dba40bbd011e56915f388451152",
     "id": "1585507882235986022",
     "name": "Hallmoot: Manage Your Fief",
     "overlay": false,
@@ -866596,7 +866689,12 @@
     "overlay_methods": null,
     "overlay_warn": false,
     "themes": [],
-    "third_party_skus": []
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5673310"
+      }
+    ]
   },
   {
     "aliases": [],
@@ -866620,12 +866718,200 @@
   },
   {
     "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [],
+          "rating": 1
+        }
+      }
+    },
+    "cover_image_hash": "dcaa0afd5b5787debd984ad7665207b5",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "4c68362bd7d77dbdf98ecd78bb8583ff",
+    "id": "1585507905191420025",
+    "name": "DynoRacer: Racing & Car Tuning",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
     "cover_image_hash": null,
     "executables": [],
     "hook": true,
     "icon_hash": null,
-    "id": "1585507905191420025",
-    "name": "DynoRacer: Racing & Car Tuning",
+    "id": "1585870139276927007",
+    "name": "FortressCraft: Phoenix",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1585870180578234478",
+    "name": "Tales of the Trade",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1585870206226665542",
+    "name": "Lazy River",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1585870226556452955",
+    "name": "Unfriendly Friend",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1585870293006684270",
+    "name": "Incremental Pachinko Heaven",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1585870376473333874",
+    "name": "Oink & Coin",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1585870409918718003",
+    "name": "Saurora",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1585870426611912724",
+    "name": "Duckload",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1585870456383086683",
+    "name": "Task Bar & Dragons",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1585870479061946430",
+    "name": "OneShot: The Pancake Episode",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1585870495910330561",
+    "name": "Melisa",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1585870522208485446",
+    "name": "How to Chop Down 100000 Trees",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
