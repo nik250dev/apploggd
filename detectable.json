@@ -7452,6 +7452,10 @@
             29
           ],
           "rating": 3
+        },
+        "pegi": {
+          "descriptors": [],
+          "rating": 3
         }
       }
     },
@@ -79685,7 +79689,6 @@
     "overlay_methods": null,
     "overlay_warn": false,
     "themes": [
-      "Non-fiction",
       "Sandbox"
     ],
     "third_party_skus": [
@@ -87949,8 +87952,8 @@
         "apple": {
           "descriptors": [
             28,
-            22,
             30,
+            22,
             31
           ],
           "rating": 4
@@ -200279,6 +200282,10 @@
             29
           ],
           "rating": 3
+        },
+        "pegi": {
+          "descriptors": [],
+          "rating": 3
         }
       }
     },
@@ -247347,8 +247354,8 @@
             3,
             35,
             38,
-            9,
             41,
+            9,
             29
           ],
           "rating": 3
@@ -258987,8 +258994,8 @@
       "agency_ratings": {
         "esrb": {
           "descriptors": [
-            10,
             26,
+            10,
             3
           ],
           "rating": 4
@@ -421789,6 +421796,7 @@
     "overlay_warn": false,
     "themes": [
       "Action",
+      "Fantasy",
       "Science fiction"
     ],
     "third_party_skus": [
@@ -443583,7 +443591,8 @@
     "overlay_methods": null,
     "overlay_warn": false,
     "themes": [
-      "Action"
+      "Action",
+      "Fantasy"
     ],
     "third_party_skus": [
       {
@@ -475198,7 +475207,15 @@
   {
     "aliases": [],
     "content_classification": {
-      "agency_ratings": {}
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [
+            3,
+            29
+          ],
+          "rating": 3
+        }
+      }
     },
     "cover_image_hash": "3c7ab52d95aa59e4c1c1d8b911b8e2f0",
     "executables": [],
@@ -528094,6 +528111,8 @@
           "descriptors": [
             4,
             10,
+            13,
+            19,
             28,
             29,
             30,
@@ -610215,8 +610234,8 @@
       "agency_ratings": {
         "esrb": {
           "descriptors": [
-            18,
             26,
+            18,
             3,
             29
           ],
@@ -656801,8 +656820,8 @@
         "esrb": {
           "descriptors": [
             35,
-            18,
-            26
+            26,
+            18
           ],
           "rating": 3
         },
@@ -673638,7 +673657,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Warfare"
+    ],
     "third_party_skus": []
   },
   {
@@ -752033,6 +752054,14 @@
       {
         "distributor": "steam",
         "id": "3602270"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NFRBCXSJ7L6"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NKVNX98N18X"
       }
     ]
   },
@@ -753354,9 +753383,9 @@
       "agency_ratings": {
         "esrb": {
           "descriptors": [
-            9,
             42,
-            35
+            35,
+            38
           ],
           "rating": 2
         }
@@ -820584,6 +820613,7 @@
     "overlay_warn": false,
     "themes": [
       "Business",
+      "Open world",
       "Sandbox"
     ],
     "third_party_skus": [
@@ -847142,6 +847172,14 @@
   },
   {
     "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [],
+          "rating": 1
+        }
+      }
+    },
     "cover_image_hash": "5130f55d05eb0d30561703add5a290be",
     "executables": [],
     "hook": true,
@@ -866741,70 +866779,99 @@
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "f0ace7f06dbf39b016f119b8c832c6b9",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "0e8551426a2d0812e42755ca7cda3149",
     "id": "1585870139276927007",
     "name": "FortressCraft: Phoenix",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
-    "third_party_skus": []
+    "themes": [
+      "Survival"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "1038080"
+      }
+    ]
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "1ebf8c168ff5b1d2a8b69eff13d6ed7c",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "8cb3a5e6734b0c0b04e2fccaa9536ea6",
     "id": "1585870180578234478",
     "name": "Tales of the Trade",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
-    "third_party_skus": []
+    "themes": [
+      "Action"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4416430"
+      }
+    ]
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "66cabe5fd188222860714429d78493b7",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "81a010c013d45fea8ee264c6fb89e6a4",
     "id": "1585870206226665542",
     "name": "Lazy River",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
-    "third_party_skus": []
+    "themes": [
+      "Action"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2743290"
+      }
+    ]
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "26c2b72ab8588dbf3928d9937bf445a9",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "ee626ac3676b149c10a015c70ae6e1ec",
     "id": "1585870226556452955",
     "name": "Unfriendly Friend",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
-    "third_party_skus": []
+    "themes": [
+      "Horror",
+      "Mystery"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2938980"
+      }
+    ]
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "fd93c0afcedb85f804341a6fecb66e12",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "b2183aa96b246a28418c135ba39b0a67",
     "id": "1585870293006684270",
     "name": "Incremental Pachinko Heaven",
     "overlay": false,
@@ -866812,14 +866879,19 @@
     "overlay_methods": null,
     "overlay_warn": false,
     "themes": [],
-    "third_party_skus": []
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5062970"
+      }
+    ]
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "fb35d6b6b7263bf68a5b33c16e0559c1",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "0272d9767d58d9dbc2dcc84c51391a74",
     "id": "1585870376473333874",
     "name": "Oink & Coin",
     "overlay": false,
@@ -866827,29 +866899,42 @@
     "overlay_methods": null,
     "overlay_warn": false,
     "themes": [],
-    "third_party_skus": []
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5491580"
+      }
+    ]
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "40cf1c4cc5c5039728fc3d166866ab2d",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "af67b3ec085e96745edb02b696754fa6",
     "id": "1585870409918718003",
     "name": "Saurora",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
-    "third_party_skus": []
+    "themes": [
+      "Action",
+      "Survival"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5570020"
+      }
+    ]
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "a1aea5c6cf4e940af638933a2b7166a5",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "2abedecc0ddd215dacde4b3c87601e14",
     "id": "1585870426611912724",
     "name": "Duckload",
     "overlay": false,
@@ -866857,14 +866942,19 @@
     "overlay_methods": null,
     "overlay_warn": false,
     "themes": [],
-    "third_party_skus": []
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3928950"
+      }
+    ]
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "edd3eca33fe93f7dc1f241b247f49158",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "a1427d3b49e72ce402c7fa1f34140019",
     "id": "1585870456383086683",
     "name": "Task Bar & Dragons",
     "overlay": false,
@@ -866872,14 +866962,19 @@
     "overlay_methods": null,
     "overlay_warn": false,
     "themes": [],
-    "third_party_skus": []
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5099520"
+      }
+    ]
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "e5036b337ba54bdbd73bb96ded05a80c",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "e60e54c74867b4fb005d045577a34f6f",
     "id": "1585870479061946430",
     "name": "OneShot: The Pancake Episode",
     "overlay": false,
@@ -866887,29 +866982,41 @@
     "overlay_methods": null,
     "overlay_warn": false,
     "themes": [],
-    "third_party_skus": []
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5628110"
+      }
+    ]
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "ae6bb137c8996070ed56dd1d79945dd7",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "3ec176e0d0d5396a624156e111b6b970",
     "id": "1585870495910330561",
-    "name": "Melisa",
+    "name": "MELISA",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
-    "third_party_skus": []
+    "themes": [
+      "Horror"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5792910"
+      }
+    ]
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "3c0960274cb432eda1ab6e2d987682e8",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "2487d4d018e0d709845561faeeb16a0b",
     "id": "1585870522208485446",
     "name": "How to Chop Down 100000 Trees",
     "overlay": false,
@@ -866917,6 +867024,11 @@
     "overlay_methods": null,
     "overlay_warn": false,
     "themes": [],
-    "third_party_skus": []
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5844590"
+      }
+    ]
   }
 ]

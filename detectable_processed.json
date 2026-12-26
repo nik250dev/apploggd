@@ -473742,6 +473742,14 @@
       {
         "distributor": "steam",
         "id": "3602270"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NFRBCXSJ7L6"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NKVNX98N18X"
       }
     ],
     "id_igdb": "385020",
@@ -556830,7 +556838,12 @@
     "name": "FortressCraft: Phoenix",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "1038080"
+      }
+    ],
     "id_igdb": "425222",
     "cover": "cod7h1",
     "artwork": [
@@ -556843,7 +556856,12 @@
     "name": "Tales of the Trade",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4416430"
+      }
+    ],
     "id_igdb": "280504",
     "cover": "co7j2b",
     "artwork": [
@@ -556856,7 +556874,12 @@
     "name": "Lazy River",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2743290"
+      }
+    ],
     "id_igdb": "404732",
     "cover": "coc6nn",
     "artwork": [
@@ -556869,7 +556892,12 @@
     "name": "Unfriendly Friend",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2938980"
+      }
+    ],
     "id_igdb": "331588",
     "cover": "co9egz",
     "artwork": [
@@ -556882,7 +556910,12 @@
     "name": "Incremental Pachinko Heaven",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5062970"
+      }
+    ],
     "id_igdb": "437269",
     "cover": "coe10m",
     "artwork": [
@@ -556895,7 +556928,12 @@
     "name": "Oink & Coin",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5491580"
+      }
+    ],
     "id_igdb": "432985",
     "cover": "codupo",
     "artwork": [
@@ -556908,7 +556946,12 @@
     "name": "Saurora",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5570020"
+      }
+    ],
     "id_igdb": "436297",
     "cover": "codzgz",
     "artwork": [
@@ -556921,7 +556964,12 @@
     "name": "Duckload",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3928950"
+      }
+    ],
     "id_igdb": "437625",
     "cover": "coe0ym",
     "artwork": [
@@ -556934,7 +556982,12 @@
     "name": "Task Bar & Dragons",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5099520"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -556945,7 +556998,12 @@
     "name": "OneShot: The Pancake Episode",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5628110"
+      }
+    ],
     "id_igdb": "307795",
     "cover": "co8jk2",
     "artwork": [
@@ -556955,10 +557013,15 @@
   },
   {
     "id": "1585870495910330561",
-    "name": "Melisa",
+    "name": "MELISA",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5792910"
+      }
+    ],
     "id_igdb": "436095",
     "cover": "codz66",
     "artwork": [
@@ -556971,7 +557034,12 @@
     "name": "How to Chop Down 100000 Trees",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5844590"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
