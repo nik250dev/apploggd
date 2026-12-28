@@ -40752,9 +40752,11 @@
       "agency_ratings": {
         "apple": {
           "descriptors": [
-            9,
             2,
-            3
+            3,
+            9,
+            28,
+            29
           ],
           "rating": 4
         },
@@ -86940,6 +86942,10 @@
     "aliases": [],
     "content_classification": {
       "agency_ratings": {
+        "apple": {
+          "descriptors": [],
+          "rating": 4
+        },
         "esrb": {
           "descriptors": [],
           "rating": 3
@@ -87952,8 +87958,8 @@
         "apple": {
           "descriptors": [
             28,
-            30,
             22,
+            30,
             31
           ],
           "rating": 4
@@ -89060,6 +89066,10 @@
     "aliases": [],
     "content_classification": {
       "agency_ratings": {
+        "apple": {
+          "descriptors": [],
+          "rating": 4
+        },
         "esrb": {
           "descriptors": [
             24,
@@ -90136,6 +90146,10 @@
     "aliases": [],
     "content_classification": {
       "agency_ratings": {
+        "apple": {
+          "descriptors": [],
+          "rating": 4
+        },
         "esrb": {
           "descriptors": [
             8,
@@ -191917,7 +191931,9 @@
       "agency_ratings": {
         "apple": {
           "descriptors": [
+            1,
             28,
+            30,
             31
           ],
           "rating": 2
@@ -194990,6 +195006,10 @@
     "aliases": [],
     "content_classification": {
       "agency_ratings": {
+        "apple": {
+          "descriptors": [],
+          "rating": 4
+        },
         "esrb": {
           "descriptors": [],
           "rating": 3
@@ -239949,7 +239969,10 @@
     "content_classification": {
       "agency_ratings": {
         "apple": {
-          "descriptors": [],
+          "descriptors": [
+            29,
+            31
+          ],
           "rating": 4
         },
         "esrb": {
@@ -244939,7 +244962,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Fantasy"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -270680,7 +270705,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Kids"
+    ],
     "third_party_skus": [
       {
         "distributor": "google_play",
@@ -407614,6 +407641,14 @@
   },
   {
     "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [],
+          "rating": 3
+        }
+      }
+    },
     "cover_image_hash": "c7ef452295b98780dd996fd34622b2cc",
     "executables": [
       {
@@ -410315,6 +410350,7 @@
     "themes": [
       "Action",
       "Drama",
+      "Historical",
       "Open world"
     ],
     "third_party_skus": [
@@ -461610,7 +461646,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Fantasy"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -471786,6 +471824,10 @@
         "esrb": {
           "descriptors": [],
           "rating": 1
+        },
+        "pegi": {
+          "descriptors": [],
+          "rating": 2
         }
       }
     },
@@ -603556,7 +603598,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Historical"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -610234,8 +610278,8 @@
       "agency_ratings": {
         "esrb": {
           "descriptors": [
-            26,
             18,
+            26,
             3,
             29
           ],
@@ -655648,6 +655692,10 @@
     "aliases": [],
     "content_classification": {
       "agency_ratings": {
+        "apple": {
+          "descriptors": [],
+          "rating": 2
+        },
         "esrb": {
           "descriptors": [
             9,
@@ -656820,8 +656868,8 @@
         "esrb": {
           "descriptors": [
             35,
-            26,
-            18
+            18,
+            26
           ],
           "rating": 3
         },
@@ -661419,6 +661467,10 @@
     "aliases": [],
     "content_classification": {
       "agency_ratings": {
+        "apple": {
+          "descriptors": [],
+          "rating": 2
+        },
         "esrb": {
           "descriptors": [
             9
@@ -663986,7 +664038,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Educational"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -673647,6 +673701,14 @@
   },
   {
     "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [],
+          "rating": 4
+        }
+      }
+    },
     "cover_image_hash": null,
     "executables": [],
     "hook": true,
@@ -700247,8 +700309,8 @@
           "descriptors": [
             38,
             25,
-            30,
-            1
+            1,
+            30
           ],
           "rating": 1
         },
@@ -719105,7 +719167,16 @@
   {
     "aliases": [],
     "content_classification": {
-      "agency_ratings": {}
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [],
+          "rating": 3
+        },
+        "pegi": {
+          "descriptors": [],
+          "rating": 4
+        }
+      }
     },
     "cover_image_hash": "3bcbe689820384d6a6dbb2a701cf9126",
     "executables": [],
@@ -737366,7 +737437,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Mystery"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -739735,7 +739808,16 @@
   {
     "aliases": [],
     "content_classification": {
-      "agency_ratings": {}
+      "agency_ratings": {
+        "apple": {
+          "descriptors": [],
+          "rating": 4
+        },
+        "esrb": {
+          "descriptors": [],
+          "rating": 3
+        }
+      }
     },
     "cover_image_hash": "c8433ee59d53da1cefc0f94851083703",
     "executables": [],
@@ -739751,6 +739833,10 @@
       "Business"
     ],
     "third_party_skus": [
+      {
+        "distributor": "google_play",
+        "id": "com.tinybuild.restory"
+      },
       {
         "distributor": "steam",
         "id": "3812600"
@@ -797271,7 +797357,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Horror"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -843932,7 +844020,8 @@
     "overlay_methods": null,
     "overlay_warn": false,
     "themes": [
-      "Business"
+      "Business",
+      "Horror"
     ],
     "third_party_skus": [
       {
@@ -853524,12 +853613,14 @@
     "hook": true,
     "icon_hash": "b6b7c52a101a61bb330b99ea6fbc441a",
     "id": "1572462837245288650",
-    "name": "Physician Simulator",
+    "name": "Poliklinika: Physician Simulator",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Educational"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",

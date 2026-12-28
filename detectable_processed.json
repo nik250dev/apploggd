@@ -465423,6 +465423,10 @@
     "executables": [],
     "third_party_skus": [
       {
+        "distributor": "google_play",
+        "id": "com.tinybuild.restory"
+      },
+      {
         "distributor": "steam",
         "id": "3812600"
       }
@@ -546560,7 +546564,7 @@
   },
   {
     "id": "1572462837245288650",
-    "name": "Physician Simulator",
+    "name": "Poliklinika: Physician Simulator",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
