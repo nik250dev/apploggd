@@ -154444,8 +154444,8 @@
         "esrb": {
           "descriptors": [
             3,
-            10,
             18,
+            10,
             21
           ],
           "rating": 4
@@ -419518,6 +419518,10 @@
         "esrb": {
           "descriptors": [],
           "rating": 1
+        },
+        "pegi": {
+          "descriptors": [],
+          "rating": 1
         }
       }
     },
@@ -430727,9 +430731,7 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [
-      "Kids"
-    ],
+    "themes": [],
     "third_party_skus": [
       {
         "distributor": "xbox",
@@ -462076,7 +462078,7 @@
       "agency_ratings": {
         "esrb": {
           "descriptors": [],
-          "rating": 6
+          "rating": 4
         }
       }
     },
@@ -545054,7 +545056,9 @@
     ]
   },
   {
-    "aliases": [],
+    "aliases": [
+      "Melon: Sandbox"
+    ],
     "content_classification": {
       "agency_ratings": {
         "apple": {
@@ -620800,7 +620804,8 @@
     "overlay_methods": null,
     "overlay_warn": false,
     "themes": [
-      "Action"
+      "Action",
+      "Fantasy"
     ],
     "third_party_skus": [
       {
@@ -720119,6 +720124,14 @@
   },
   {
     "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [],
+          "rating": 1
+        }
+      }
+    },
     "cover_image_hash": "9f983b2088952a3a49db5743addf152f",
     "executables": [],
     "hook": true,
@@ -867129,6 +867142,955 @@
       {
         "distributor": "steam",
         "id": "5844590"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [
+            3,
+            29
+          ],
+          "rating": 3
+        },
+        "pegi": {
+          "descriptors": [],
+          "rating": 3
+        }
+      }
+    },
+    "cover_image_hash": "4a0e8be0f3355924a0f3c931c71dfc0f",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "39e558e9365d5e17e9180612394817eb",
+    "id": "1587682710451912784",
+    "name": "Mourning Tide",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Horror"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2799050"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NGL55F7D1FW"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "4cb1d2813e5790d310a77f586391706b",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "3092ffeef24435f6649b6503a68b1dbc",
+    "id": "1587682761215312044",
+    "name": "Infinite Rails",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Open world"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3399920"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "896bada2228c07c289b4ca6cad461194",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "74628a7f319568e99ae844caf6684a4e",
+    "id": "1587682771763994735",
+    "name": "Dead Zone Revive",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3919900"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "6ead87c9400410e36da724a9e0acf490",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "e53d4ff5c8ab4c17d74716d839822c3d",
+    "id": "1587682803045376030",
+    "name": "Board game party",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "1906040"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [],
+          "rating": 1
+        },
+        "pegi": {
+          "descriptors": [],
+          "rating": 1
+        }
+      }
+    },
+    "cover_image_hash": "4737a0d242d88baeeda53afce0612c44",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "804e39a3864ab80a72feb7c32a7ab17c",
+    "id": "1587682828320252046",
+    "name": "Fishing Star: World Tour",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Action"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4350360"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [],
+          "rating": 1
+        }
+      }
+    },
+    "cover_image_hash": "53434c696d27bc62237f6914df17c118",
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1587682849069338726",
+    "name": "Monster Strike",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "ff87af5f41a35918d70f1b2f79f801d2",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "d5563cf2efb45e3a82e3973acc2a8461",
+    "id": "1587682871651598438",
+    "name": "Cannon Keep",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Action"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3755200"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "6314ecfb3a553ea574e63bef358e3bab",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "e3ab57a519de484cbfa3eee36fab24a5",
+    "id": "1587682883219366010",
+    "name": "Smoke & Lottery Simulator",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Business"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4488930"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "d68a4e55bc28aeab890fa5793b24e763",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "2cf04c520ae8b2a50eccfdd0e0b05095",
+    "id": "1587682905264627754",
+    "name": "CAPITALIUM",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4986590"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "e885517eabc8838e61a79220e1130604",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "e9fe99d8c447a58b6fad65a89d9202e9",
+    "id": "1587682935346044928",
+    "name": "Backrooms Clicker",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4895030"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "08db1f688172de6c7fd1ca3dbd6e7bc8",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "6836032b9f3a305dc819272e292bea9b",
+    "id": "1587682947954376867",
+    "name": "Angelfall",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Action"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5168040"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "b62c3febe8debc622cb65485e3477390",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "ce36e63243d057b59f976ff644771aec",
+    "id": "1587682959207436288",
+    "name": "Find All 10: Greece",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5118820"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "7886f20d5cbe8f11e2e4e820ca8a7d5d",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "0f60c8f4fd0284c040b16cea3fc75ca8",
+    "id": "1587682970792231146",
+    "name": "PROJECT SENA",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Action"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5172630"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "5a7c5e0393fcbb42cf1db8e7a0fa72d9",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "7941c42d6a5821d9177cf874352575a3",
+    "id": "1587683005713883357",
+    "name": "Merry Nightmares",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Horror"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5356210"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "ae3ed109ea5f50e35a4b5dfcccf9068c",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "07e1cdd314aac60bb4191ac5dcc4d05d",
+    "id": "1587683021790904441",
+    "name": "The Usual, Please",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Drama",
+      "Horror",
+      "Mystery"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5394070"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "11bef7ef4d228b3bc4957c9d2d91ec72",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "22407c62524b549f47f4486bc5840975",
+    "id": "1587683035493572608",
+    "name": "Don't Drain the Lake",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Mystery"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5363880"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "804bd35af283f6d4e8c5d4893ab785e2",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "507b395c5a352a63f6ed756c3b17787d",
+    "id": "1587683067168817243",
+    "name": "ONE MORE DIVE",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5415830"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "8f95cb820e60cc99d7f0c30f3cab5887",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "eff7a791b237d651e9237ada78b512df",
+    "id": "1587683105240785027",
+    "name": "Starlit Archive: Idle Collector",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4433840"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "85bfe436776bf043fbcda6008290d6d4",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "661cb0447b98310ed15e779af1992f69",
+    "id": "1587683118855360562",
+    "name": "How to Christmas",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Action",
+      "Comedy"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5450480"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "b59a49bb5a357e4ce656efd64db0693b",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "a6da3aee3899af8883b7b221cf16ff0a",
+    "id": "1587683159800029357",
+    "name": "Hay in a Needlestack",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5511320"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "ec47d402e2cda6ccfb2b58160e6425cf",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "c22f7025ae47259b9b36dcaf766cdbdc",
+    "id": "1587683171707912334",
+    "name": "Deep Shaft",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Sandbox"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5570100"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "3a8887e453a6124bbbc30efc8d4b42d5",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "79a657908e7681251fcc8a74b85eb341",
+    "id": "1587683177772621834",
+    "name": "Ascenfell",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Action"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5539860"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "81ced853b40b3131fefec3a1f7a74311",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "b80a894654451edd38f1c1523560d42e",
+    "id": "1587683216905736336",
+    "name": "Kill Fee",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Action",
+      "Science fiction",
+      "Stealth"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5591630"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "2005e21e409961ae4de1c2c61f836802",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "d4a3929b93805be2435e34ae9fe8d8dc",
+    "id": "1587683228536283300",
+    "name": "Hexfire",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5528980"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "322a46f49cd537a2ec1e97a14f69816d",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "a854b44a53a1589f11b105e33f303dc4",
+    "id": "1587683236488679556",
+    "name": "Pimple Pop",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5502130"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "9da4ce39558b73095d9660bbd314e8ee",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "b5cc7a87b94b0f6d11ebcc903b87b751",
+    "id": "1587683248279126348",
+    "name": "Rigor Movers",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4920690"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "a0c2fb42e9e2c8bffdd4d684bd405bd6",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "9e250e4863dfa012b6fd94496d7745e8",
+    "id": "1587683259737972917",
+    "name": "Bow Before the Horde",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5608670"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "b50a163145c164a846e3c4622145a870",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "e4aaa6a949d0af42c3a12ef622498959",
+    "id": "1587683268709449728",
+    "name": "Gamble Taker",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5709890"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "b34119361c4024d035e74dc73b3e4ded",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "33adaf4b64d79313e152d8b14f49369f",
+    "id": "1587683276452003973",
+    "name": "Crush Club",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5656850"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "da297c9d7fa2029b579517549979e614",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "c4cb949ae9aff8b9dd8d5885b61bc340",
+    "id": "1587683285641986190",
+    "name": "Backrooms: Trapped Inside",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5782950"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "4c337cfbcf3c38b517fabdacd8910389",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "5c17980309691247961e8d2fac9ceea4",
+    "id": "1587683293053059072",
+    "name": "Summit's Wrong",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Action",
+      "Survival"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5672650"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "2c9f16ff6bb00d0ab11f08a6ad3d691a",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "9720cb3dca8efb4547b577f9aebe7ff2",
+    "id": "1587683309100597480",
+    "name": "DOPAGAKI FINAL FLASH",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5685030"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "c3fcbe6f4cbb7188d125a9c04decdf28",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "ff8eddea67670bf9a3b556a4539aa5c2",
+    "id": "1587683317371900095",
+    "name": "Melt Antarctica",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5112160"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "5f448834509cad05b82916509511e17a",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "6e78ebf1efe4a0186ed8963c12094da3",
+    "id": "1587683331355443292",
+    "name": "Nice Try, Officer!",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Historical"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5608990"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "fc38941b8cce792d7f586c0ed22d53a2",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "89ef862f6cfd4a5219fe20dfdb58939d",
+    "id": "1587683349898731673",
+    "name": "Duck Factory",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5786020"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "1b27110278d8824b5089302dbe12ed6a",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "3f7e764b68d8833951cd8780f066e339",
+    "id": "1587683376352067757",
+    "name": "Worm Harvest",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Action",
+      "Business",
+      "Open world",
+      "Sandbox"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5624970"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "0e8299e1ba4993fbff963e70aff07865",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "712e9ad08680d11875454bf0503b60ab",
+    "id": "1587683388049989643",
+    "name": "Peel the Earth",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5818620"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [],
+          "rating": 1
+        }
+      }
+    },
+    "cover_image_hash": "df9680fe4766a1a48558bf7d9cd7e650",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "26533699c219515252a9c6a2f7677e00",
+    "id": "1587683401484206241",
+    "name": "Chess for Xbox & Windows",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "xbox",
+        "id": "9NF3PLMXWTP7"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "7812e04674d68efa3fe4bbca8c4c6597",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "d4689446cbe3331e2179fc28fa7777bc",
+    "id": "1587683410267218062",
+    "name": "The Final Gold",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4946790"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [
+            6
+          ],
+          "rating": 1
+        }
+      }
+    },
+    "cover_image_hash": "efd57c8e25c5631f07cb92e087573cae",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "afeacc1c93bda10bfa2d0041d4184f31",
+    "id": "1587683420291600494",
+    "name": "RObotzi Rocket Sleigh",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "epic",
+        "id": "C5A4465945C442A5B64C7B299C205449"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "52af2aa199fe8b2c6d76e0082c7b7af2",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "0078265ba0ed0be743dc576311d0b32d",
+    "id": "1587683427207872553",
+    "name": "Just Dig",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5206160"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [],
+          "rating": 2
+        }
+      }
+    },
+    "cover_image_hash": "c9655273c4fa40b14c232e3bf04df05d",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "1689787a31fdebae7bdb86230401d459",
+    "id": "1587683443251347516",
+    "name": "Endlight",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Action"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "1299860"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9N50JGHZ7M7K"
       }
     ]
   }
