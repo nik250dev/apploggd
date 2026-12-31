@@ -254533,7 +254533,7 @@
   },
   {
     "id": "1379852275454836837",
-    "name": "deltarune",
+    "name": "DELTARUNE",
     "aliases": [],
     "executables": [
       {
@@ -256337,6 +256337,14 @@
       {
         "distributor": "steam",
         "id": "3483740"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NPN0W9TF9WQ"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P841HT92F59"
       }
     ],
     "id_igdb": "330638",
@@ -557781,5 +557789,647 @@
     "cover": null,
     "artwork": null,
     "url": null
+  },
+  {
+    "id": "1588044717541826560",
+    "name": "You're Nuts!",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3854950"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9N95PQ5C2M1P"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P1Q7540BNKT"
+      }
+    ],
+    "id_igdb": "398212",
+    "cover": "cobx3o",
+    "artwork": [
+      "ar5pbm"
+    ],
+    "url": "youre-nuts"
+  },
+  {
+    "id": "1588044759136477225",
+    "name": "Startup!",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3761840"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1588044893647798382",
+    "name": "Sanitarium Enhanced",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4980620"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9MXK2BDBF8HS"
+      }
+    ],
+    "id_igdb": "414849",
+    "cover": "cocr8u",
+    "artwork": [
+      "ar772l",
+      "ar772k"
+    ],
+    "url": "sanitarium-enhanced"
+  },
+  {
+    "id": "1588044923414777876",
+    "name": "Whispers From Below",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5149130"
+      }
+    ],
+    "id_igdb": "422694",
+    "cover": "cod3t3",
+    "artwork": [
+      "ar6rbz"
+    ],
+    "url": "whispers-from-below"
+  },
+  {
+    "id": "1588044946013823066",
+    "name": "Alice's Desktop Adventure",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4828800"
+      }
+    ],
+    "id_igdb": "416353",
+    "cover": "cocvvl",
+    "artwork": [
+      "ar6kyu",
+      "ar6vvi"
+    ],
+    "url": "alices-desktop-adventure"
+  },
+  {
+    "id": "1588045021410500740",
+    "name": "Ballpark Champions: Japanese Baseball Club Manager",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5274480"
+      }
+    ],
+    "id_igdb": "438926",
+    "cover": null,
+    "artwork": null,
+    "url": "ballpark-champions-japanese-baseball-club-manager"
+  },
+  {
+    "id": "1588045038443561091",
+    "name": "Kiosco Simulator",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5149680"
+      }
+    ],
+    "id_igdb": "431875",
+    "cover": "codp6j",
+    "artwork": [
+      "ar75cz"
+    ],
+    "url": "kiosco-simulator"
+  },
+  {
+    "id": "1588045067044655106",
+    "name": "Wakefolk",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5433990"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1588045080282009731",
+    "name": "Scrap Together",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5423140"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1588045099278012540",
+    "name": "Snoutbreak",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5346000"
+      }
+    ],
+    "id_igdb": "434117",
+    "cover": "codwtp",
+    "artwork": [
+      "ar76ye"
+    ],
+    "url": "snoutbreak"
+  },
+  {
+    "id": "1588045110992703679",
+    "name": "Behopper",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5514440"
+      }
+    ],
+    "id_igdb": "430479",
+    "cover": "codep3",
+    "artwork": [
+      "ar72l8"
+    ],
+    "url": "behopper"
+  },
+  {
+    "id": "1588045122673836135",
+    "name": "Just Another Soldier",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5514020"
+      }
+    ],
+    "id_igdb": "435504",
+    "cover": "codyly",
+    "artwork": [
+      "ar796g"
+    ],
+    "url": "just-another-soldier"
+  },
+  {
+    "id": "1588045169436131398",
+    "name": "Kill A Million Zombies",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5547240"
+      }
+    ],
+    "id_igdb": "439676",
+    "cover": "coe3sm",
+    "artwork": null,
+    "url": "kill-a-million-zombies"
+  },
+  {
+    "id": "1588045212838662155",
+    "name": "Dragon's Keep: Tidy Up the Treasure!",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5409830"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1588045249815511101",
+    "name": "A Thousand Stamps",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5525500"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1588045275375603873",
+    "name": "Tidy Up the Cars Together",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5623600"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1588045284448145569",
+    "name": "Live on TV!",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5650960"
+      }
+    ],
+    "id_igdb": "433082",
+    "cover": "codw3x",
+    "artwork": [
+      "ar76kf"
+    ],
+    "url": "live-on-tv"
+  },
+  {
+    "id": "1588045291007905863",
+    "name": "KYIV 2027",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5660000"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1588045298796859473",
+    "name": "Cinder Vigil",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5659500"
+      }
+    ],
+    "id_igdb": "438455",
+    "cover": "coe1vh",
+    "artwork": [
+      "ar7cit"
+    ],
+    "url": "cinder-vigil"
+  },
+  {
+    "id": "1588045316710596739",
+    "name": "Sendokai Champions: Rising Senkun",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5260790"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1588045349006745650",
+    "name": "Little Shit Farm",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5595110"
+      }
+    ],
+    "id_igdb": "433748",
+    "cover": "codw7p",
+    "artwork": [
+      "ar7bue"
+    ],
+    "url": "little-shit-farm"
+  },
+  {
+    "id": "1588045391629254807",
+    "name": "Don't Let Them Land Inc.",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5697880"
+      }
+    ],
+    "id_igdb": "435901",
+    "cover": "codyyf",
+    "artwork": [
+      "ar79ka"
+    ],
+    "url": "dont-let-them-land-inc"
+  },
+  {
+    "id": "1588045421308158043",
+    "name": "Drain The Pool!",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5770790"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1588045463917961308",
+    "name": "Boom and Bust: A Minister’s Dilemma",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5783200"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1588045482524152040",
+    "name": "Frutiger Sportsplex",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5793160"
+      }
+    ],
+    "id_igdb": "439054",
+    "cover": "coe2m9",
+    "artwork": [
+      "ar7e65"
+    ],
+    "url": "frutiger-sportsplex"
+  },
+  {
+    "id": "1588045494075129876",
+    "name": "Overtime Is Mandatory",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5873970"
+      }
+    ],
+    "id_igdb": "437112",
+    "cover": "coe0fd",
+    "artwork": null,
+    "url": "overtime-is-mandatory"
+  },
+  {
+    "id": "1588045508746809477",
+    "name": "INTAKE",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5582660"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1588045579970416724",
+    "name": "Rolled Out!",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "873270"
+      }
+    ],
+    "id_igdb": "123117",
+    "cover": "co2uc8",
+    "artwork": [
+      "arxq6"
+    ],
+    "url": "rolled-out"
+  },
+  {
+    "id": "1588044686231339128",
+    "name": "Cousin's Playtime",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1588044853965623357",
+    "name": "Dragon Up! Together",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "427374",
+    "cover": "codzg0",
+    "artwork": [
+      "ar78ge",
+      "ar6zsz"
+    ],
+    "url": "dragon-up-together"
+  },
+  {
+    "id": "1588045050699317268",
+    "name": "Slavs: Tribes at War",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "424333",
+    "cover": "cod68m",
+    "artwork": [
+      "ar6tuh"
+    ],
+    "url": "slavs-tribes-at-war"
+  },
+  {
+    "id": "1588045187110801551",
+    "name": "Tiny Standup",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1588045233919099072",
+    "name": "Semaphore",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "437057",
+    "cover": "coe2xw",
+    "artwork": [
+      "ar7arb"
+    ],
+    "url": "semaphore"
+  },
+  {
+    "id": "1588045238587367514",
+    "name": "Kicked Out",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "230417",
+    "cover": "co5yw6",
+    "artwork": null,
+    "url": "kick-the-buddy-second-kick"
+  },
+  {
+    "id": "1588045262884970586",
+    "name": "Too Deep, Too Greedily",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "438800",
+    "cover": "coe2ag",
+    "artwork": null,
+    "url": "too-deep-too-greedily"
+  },
+  {
+    "id": "1588045370133585991",
+    "name": "Plastic Ocean",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1588045516913119472",
+    "name": "Hırt Simulator",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1588045522764038195",
+    "name": "W4IFU Station",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1588045535447617576",
+    "name": "Hero Making Tycoon",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "438989",
+    "cover": null,
+    "artwork": null,
+    "url": "hero-making-tycoon"
+  },
+  {
+    "id": "1588045545845555290",
+    "name": "Survivalcraft 2",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "87028",
+    "cover": "co1vge",
+    "artwork": [
+      "ar19lc"
+    ],
+    "url": "survivalcraft-2"
+  },
+  {
+    "id": "1588045560034754631",
+    "name": "Medarot Classics Plus: Kabuto Version",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": "136832",
+    "cover": "co4uf2",
+    "artwork": null,
+    "url": "medarot-classics-plus-kabuto-version"
   }
 ]

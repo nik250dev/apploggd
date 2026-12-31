@@ -259019,8 +259019,8 @@
       "agency_ratings": {
         "esrb": {
           "descriptors": [
-            26,
             10,
+            26,
             3
           ],
           "rating": 4
@@ -268045,6 +268045,10 @@
     ],
     "content_classification": {
       "agency_ratings": {
+        "apple": {
+          "descriptors": [],
+          "rating": 1
+        },
         "esrb": {
           "descriptors": [],
           "rating": 1
@@ -369428,6 +369432,8 @@
       "agency_ratings": {
         "apple": {
           "descriptors": [
+            32,
+            33,
             2,
             3,
             7,
@@ -385961,7 +385967,7 @@
     "hook": true,
     "icon_hash": null,
     "id": "1379852275454836837",
-    "name": "deltarune",
+    "name": "DELTARUNE",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
@@ -388636,6 +388642,14 @@
       {
         "distributor": "steam",
         "id": "3483740"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9NPN0W9TF9WQ"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P841HT92F59"
       }
     ]
   },
@@ -424979,6 +424993,16 @@
   },
   {
     "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [
+            29
+          ],
+          "rating": 3
+        }
+      }
+    },
     "cover_image_hash": "fbccd434cc292a9057ef0bb2a06790d7",
     "executables": [],
     "hook": true,
@@ -440717,6 +440741,18 @@
   },
   {
     "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [],
+          "rating": 3
+        },
+        "pegi": {
+          "descriptors": [],
+          "rating": 3
+        }
+      }
+    },
     "cover_image_hash": "232d3c4a66b27f2bcae41682afebc0ef",
     "executables": [],
     "hook": true,
@@ -655701,7 +655737,9 @@
     "content_classification": {
       "agency_ratings": {
         "apple": {
-          "descriptors": [],
+          "descriptors": [
+            1
+          ],
           "rating": 2
         },
         "esrb": {
@@ -656876,8 +656914,8 @@
         "esrb": {
           "descriptors": [
             35,
-            26,
-            18
+            18,
+            26
           ],
           "rating": 3
         },
@@ -736078,7 +736116,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Horror"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -740425,7 +740465,7 @@
         },
         "pegi": {
           "descriptors": [],
-          "rating": 1
+          "rating": 3
         }
       }
     },
@@ -762378,7 +762418,8 @@
     "overlay_methods": null,
     "overlay_warn": false,
     "themes": [
-      "Comedy"
+      "Comedy",
+      "Fantasy"
     ],
     "third_party_skus": [
       {
@@ -765398,6 +765439,17 @@
   },
   {
     "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [
+            3,
+            29
+          ],
+          "rating": 3
+        }
+      }
+    },
     "cover_image_hash": "a68a6d7ee18e6ba0003731b6f2ff367b",
     "executables": [],
     "hook": true,
@@ -773159,7 +773211,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Horror"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -786223,6 +786277,14 @@
   },
   {
     "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [],
+          "rating": 4
+        }
+      }
+    },
     "cover_image_hash": "2deb69edf427f72cf70864a83d296981",
     "executables": [],
     "hook": true,
@@ -810604,7 +810666,10 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Horror",
+      "Romance"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -825828,6 +825893,14 @@
   },
   {
     "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [],
+          "rating": 1
+        }
+      }
+    },
     "cover_image_hash": "03b43c9f5f8b0148c1d54e6e869837f8",
     "executables": [],
     "hook": true,
@@ -835476,7 +835549,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Horror"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -841663,7 +841738,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Horror"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -843314,6 +843391,7 @@
     "overlay_methods": null,
     "overlay_warn": false,
     "themes": [
+      "Horror",
       "Survival"
     ],
     "third_party_skus": [
@@ -855965,6 +856043,14 @@
   },
   {
     "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [],
+          "rating": 4
+        }
+      }
+    },
     "cover_image_hash": "4df629ab5113012f2b7619af182a607b",
     "executables": [],
     "hook": true,
@@ -857128,7 +857214,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Action"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -868091,6 +868179,865 @@
       {
         "distributor": "xbox",
         "id": "9N50JGHZ7M7K"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1588044686231339128",
+    "name": "Cousin's Playtime",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [],
+          "rating": 1
+        },
+        "pegi": {
+          "descriptors": [],
+          "rating": 1
+        }
+      }
+    },
+    "cover_image_hash": "e3bbd529c5250909e7f386d2fbd3eda7",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "cc7df05a08c5239fcdfeb21cc13a4dc8",
+    "id": "1588044717541826560",
+    "name": "You're Nuts!",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3854950"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9N95PQ5C2M1P"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P1Q7540BNKT"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "f2c26991ce13412a026bb1e8fb2d6657",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "a5ebffa9a6af1bedc39e7695d130d6cf",
+    "id": "1588044759136477225",
+    "name": "Startup!",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3761840"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1588044853965623357",
+    "name": "Dragon Up! Together",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [
+            8,
+            11,
+            4,
+            29
+          ],
+          "rating": 4
+        },
+        "pegi": {
+          "descriptors": [],
+          "rating": 5
+        }
+      }
+    },
+    "cover_image_hash": "3cf324efbce9fef70241592cfac99320",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "4e87ee026290fa47fcb7eb3e525a39f6",
+    "id": "1588044893647798382",
+    "name": "Sanitarium Enhanced",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Action",
+      "Horror",
+      "Survival"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4980620"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9MXK2BDBF8HS"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "2dd80d2be5ad168489f43114ca31586e",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "e640268ce5e1c8f8a5bc8f50dbe1fd9c",
+    "id": "1588044923414777876",
+    "name": "Whispers From Below",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Horror"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5149130"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "a424b440860436b269e7a521810eb2b0",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "85891d57edc3aacc9cc53c561f9684f3",
+    "id": "1588044946013823066",
+    "name": "Alice's Desktop Adventure",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4828800"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "9aed913afb41dd6d67554f5fc79a432c",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "dd31d256c61f31776e84a02be5e4496f",
+    "id": "1588045021410500740",
+    "name": "Ballpark Champions: Japanese Baseball Club Manager",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5274480"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "dc85a4c405a3034445de4f8ceddf886d",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "909387697bc9a5611ccd835696768599",
+    "id": "1588045038443561091",
+    "name": "Kiosco Simulator",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Business",
+      "Comedy"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5149680"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1588045050699317268",
+    "name": "Slavs: Tribes at War",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "fd5aec600d3417ce1f66d94522c154e4",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "e842179d5f97d13a0f7194886e745043",
+    "id": "1588045067044655106",
+    "name": "Wakefolk",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5433990"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "afee1cb8dfa7b5aabd7db86bd3feb6fa",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "496139908ac29a41034fe1717e8fc82e",
+    "id": "1588045080282009731",
+    "name": "Scrap Together",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5423140"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "8cc303b9a0fb00fa08636b4b20f2d6d8",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "9b01e4fe44d51342f82e3b337402f163",
+    "id": "1588045099278012540",
+    "name": "Snoutbreak",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Action"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5346000"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "fde786bd4ff51753642325d8b2e7114a",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "8e29c77cc175b42a546bb67844f031a3",
+    "id": "1588045110992703679",
+    "name": "Behopper",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Action",
+      "Sandbox"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5514440"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "4de152d5ab10c6cfe3f2d4b817232439",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "19a8e8953a70c7fdcd7c083c46d9d3f2",
+    "id": "1588045122673836135",
+    "name": "Just Another Soldier",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Action",
+      "Fantasy",
+      "Historical",
+      "Warfare"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5514020"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "f2d9b2bd9e57c870b08701179983779f",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "7d549b8bcb645cc74fc5d5a4c2558aca",
+    "id": "1588045169436131398",
+    "name": "Kill A Million Zombies",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5547240"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1588045187110801551",
+    "name": "Tiny Standup",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "3add37e7fffb2de477f39c6ee147a4fb",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "bd0ef7f5d322fabed125b1251c638afb",
+    "id": "1588045212838662155",
+    "name": "Dragon's Keep: Tidy Up the Treasure!",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5409830"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1588045233919099072",
+    "name": "Semaphore",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1588045238587367514",
+    "name": "Kicked Out",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "210e80d5d6ba7f21b366ff8883cd05fb",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "4f177d3fd458c010338590d3c8e73f8e",
+    "id": "1588045249815511101",
+    "name": "A Thousand Stamps",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5525500"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1588045262884970586",
+    "name": "Too Deep, Too Greedily",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "1cc4b2832ec9647e3afcc18ef44a0b25",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "7cc2902cc222cd4a0f73b92890ab3a28",
+    "id": "1588045275375603873",
+    "name": "Tidy Up the Cars Together",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5623600"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "bbe9a30844fffde2dc0f88a0c708d547",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "65f0699c216d570660cd7893b9b98a76",
+    "id": "1588045284448145569",
+    "name": "Live on TV!",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Action",
+      "Party"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5650960"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "6656af99fc1382954967fdd4bf6a5082",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "ab43ee45f49cdbbc445510dc44839c3d",
+    "id": "1588045291007905863",
+    "name": "KYIV 2027",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5660000"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "34aaffc57960ac023f8bd3cfc01f1fd5",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "622409d817fcf0d202278799e0083ede",
+    "id": "1588045298796859473",
+    "name": "Cinder Vigil",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Action"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5659500"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "eedee259019a107ad3e9e0ac2fb67f41",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "633533022d0bf6bfe92bf5700d2021bf",
+    "id": "1588045316710596739",
+    "name": "Sendokai Champions: Rising Senkun",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5260790"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "1f401ec418ef09c02c30a513b18619a9",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "b98830cbf8aa5b0e79acd5a6977fe42b",
+    "id": "1588045349006745650",
+    "name": "Little Shit Farm",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Sandbox"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5595110"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1588045370133585991",
+    "name": "Plastic Ocean",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "657502d4eaa331f9ea9f62072bd99fe0",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "c57429e8b531420efc72cb839ab90853",
+    "id": "1588045391629254807",
+    "name": "Don't Let Them Land Inc.",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Action",
+      "Comedy"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5697880"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "cd03b653b0035aeda7e524072f59d28d",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "76751933e895270a04a3512b77a6e26e",
+    "id": "1588045421308158043",
+    "name": "Drain The Pool!",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5770790"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [
+            8,
+            42
+          ],
+          "rating": 3
+        }
+      }
+    },
+    "cover_image_hash": "e2da0a7e1d067db565cd566b2ff7d43b",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "99b74d2c282ad4a6438ee3a093c9bc6d",
+    "id": "1588045463917961308",
+    "name": "Boom and Bust: A Minister’s Dilemma",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5783200"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "51fa26ec042ff8d8045c0a13732c1201",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "4b62d59dc633dcd156e2eefb3bd7e838",
+    "id": "1588045482524152040",
+    "name": "Frutiger Sportsplex",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5793160"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "b1f3ce136b00f6e49d0e45cf45f0337b",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "c750b51290651639c110fe04f32b9d7b",
+    "id": "1588045494075129876",
+    "name": "Overtime Is Mandatory",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Horror"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5873970"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "6e824c77e9eff925753b7a25308f05d1",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "e9c02a9eb9f95ebd9fb1593baddd748a",
+    "id": "1588045508746809477",
+    "name": "INTAKE",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5582660"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [
+            29
+          ],
+          "rating": 3
+        }
+      }
+    },
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1588045516913119472",
+    "name": "Hırt Simulator",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [
+            18,
+            15
+          ],
+          "rating": 4
+        }
+      }
+    },
+    "cover_image_hash": "54e5a07727a07aef6528f394a21a8e4c",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "7813cd5fa727a71f010d997605c6c303",
+    "id": "1588045522764038195",
+    "name": "W4IFU Station",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1588045535447617576",
+    "name": "Hero Making Tycoon",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1588045545845555290",
+    "name": "Survivalcraft 2",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1588045560034754631",
+    "name": "Medarot Classics Plus: Kabuto Version",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": "a857fef9e98ebe7afef2c24ac5fc0b48",
+    "id": "1588045579970416724",
+    "name": "Rolled Out!",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "873270"
       }
     ]
   }
