@@ -86943,7 +86943,12 @@
     "content_classification": {
       "agency_ratings": {
         "apple": {
-          "descriptors": [],
+          "descriptors": [
+            3,
+            9,
+            11,
+            1
+          ],
           "rating": 4
         },
         "esrb": {
@@ -89067,7 +89072,11 @@
     "content_classification": {
       "agency_ratings": {
         "apple": {
-          "descriptors": [],
+          "descriptors": [
+            1,
+            3,
+            15
+          ],
           "rating": 4
         },
         "esrb": {
@@ -90147,7 +90156,10 @@
     "content_classification": {
       "agency_ratings": {
         "apple": {
-          "descriptors": [],
+          "descriptors": [
+            1,
+            15
+          ],
           "rating": 4
         },
         "esrb": {
@@ -195007,7 +195019,10 @@
     "content_classification": {
       "agency_ratings": {
         "apple": {
-          "descriptors": [],
+          "descriptors": [
+            1,
+            3
+          ],
           "rating": 4
         },
         "esrb": {
@@ -223682,9 +223697,9 @@
         "esrb": {
           "descriptors": [
             1,
-            6,
+            30,
             38,
-            30
+            6
           ],
           "rating": 2
         }
@@ -259019,8 +259034,8 @@
       "agency_ratings": {
         "esrb": {
           "descriptors": [
-            10,
             26,
+            10,
             3
           ],
           "rating": 4
@@ -266677,6 +266692,7 @@
         },
         "esrb": {
           "descriptors": [
+            25,
             1,
             30
           ],
@@ -448492,7 +448508,10 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Historical",
+      "Warfare"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -629574,6 +629593,10 @@
             9
           ],
           "rating": 3
+        },
+        "pegi": {
+          "descriptors": [],
+          "rating": 3
         }
       }
     },
@@ -661514,7 +661537,9 @@
     "content_classification": {
       "agency_ratings": {
         "apple": {
-          "descriptors": [],
+          "descriptors": [
+            1
+          ],
           "rating": 2
         },
         "esrb": {
@@ -739870,7 +739895,10 @@
     "content_classification": {
       "agency_ratings": {
         "apple": {
-          "descriptors": [],
+          "descriptors": [
+            1,
+            13
+          ],
           "rating": 4
         },
         "esrb": {
@@ -764699,6 +764727,10 @@
     "content_classification": {
       "agency_ratings": {
         "esrb": {
+          "descriptors": [],
+          "rating": 1
+        },
+        "pegi": {
           "descriptors": [],
           "rating": 1
         }
@@ -866160,7 +866192,7 @@
     "hook": true,
     "icon_hash": "f16c63fcb519d55e524af7c2782fa081",
     "id": "1585147302098509875",
-    "name": "Dan Dan the Tier List Together!",
+    "name": "DAN DAN THE TIER LIST TOGETHER!",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
@@ -868184,10 +868216,10 @@
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "e3000a7f2bd990fa8578d4750655cf55",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "05f7116a3ee5192c87eba45a8378348c",
     "id": "1588044686231339128",
     "name": "Cousin's Playtime",
     "overlay": false,
@@ -868195,7 +868227,12 @@
     "overlay_methods": null,
     "overlay_warn": false,
     "themes": [],
-    "third_party_skus": []
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4293020"
+      }
+    ]
   },
   {
     "aliases": [],
@@ -868259,18 +868296,25 @@
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "f1e9e8a37fb96f2b24fdfdecf67406f8",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "bf32bb5e27c7aaf2bcc28fe452d109d7",
     "id": "1588044853965623357",
     "name": "Dragon Up! Together",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
-    "third_party_skus": []
+    "themes": [
+      "Fantasy"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4772980"
+      }
+    ]
   },
   {
     "aliases": [],
@@ -868404,18 +868448,26 @@
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "eac515825409b36ceea535db8080c28f",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "4cf78623222992159658e2157ad58f9b",
     "id": "1588045050699317268",
     "name": "Slavs: Tribes at War",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
-    "third_party_skus": []
+    "themes": [
+      "Historical",
+      "Warfare"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5317860"
+      }
+    ]
   },
   {
     "aliases": [],
@@ -868549,10 +868601,10 @@
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "017aadd89ee88f3a4ee7d52fd0101dfd",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "b5e19835e2e3f5d1c13a20386f480f07",
     "id": "1588045187110801551",
     "name": "Tiny Standup",
     "overlay": false,
@@ -868560,7 +868612,12 @@
     "overlay_methods": null,
     "overlay_warn": false,
     "themes": [],
-    "third_party_skus": []
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5481150"
+      }
+    ]
   },
   {
     "aliases": [],
@@ -868599,10 +868656,10 @@
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "1c3fd975b9e5d77a16a72c6abf62a8df",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "b8817d2d04c9f633a67afdca887fc84b",
     "id": "1588045238587367514",
     "name": "Kicked Out",
     "overlay": false,
@@ -868610,7 +868667,12 @@
     "overlay_methods": null,
     "overlay_warn": false,
     "themes": [],
-    "third_party_skus": []
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5599050"
+      }
+    ]
   },
   {
     "aliases": [],
@@ -868634,18 +868696,25 @@
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "ab0353f416e664ce414f2b62cd84e32c",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "aadd059ee8440d311785d74a5b19db02",
     "id": "1588045262884970586",
     "name": "Too Deep, Too Greedily",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
-    "third_party_skus": []
+    "themes": [
+      "Fantasy"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5437400"
+      }
+    ]
   },
   {
     "aliases": [],
@@ -868776,10 +868845,10 @@
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "908d0216fbc4662d57d6a4d51e59d937",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "531405b0102ef46dd855d38a4e89942f",
     "id": "1588045370133585991",
     "name": "Plastic Ocean",
     "overlay": false,
@@ -868787,7 +868856,12 @@
     "overlay_methods": null,
     "overlay_warn": false,
     "themes": [],
-    "third_party_skus": []
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5699290"
+      }
+    ]
   },
   {
     "aliases": [],
@@ -868978,7 +869052,19 @@
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [
+            29,
+            3,
+            37
+          ],
+          "rating": 3
+        }
+      }
+    },
+    "cover_image_hash": "76c8fca2daf7b6ac8868f413f94b06c9",
     "executables": [],
     "hook": true,
     "icon_hash": null,
@@ -868993,6 +869079,16 @@
   },
   {
     "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [
+            9
+          ],
+          "rating": 2
+        }
+      }
+    },
     "cover_image_hash": null,
     "executables": [],
     "hook": true,
@@ -869008,17 +869104,19 @@
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "61586ace0c4429fdd188ed0d3aacffd7",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "309ca6f9337843b711c21b7b34fb8b03",
     "id": "1588045560034754631",
-    "name": "Medarot Classics Plus: Kabuto Version",
+    "name": "Medarot Classics Plus Kabuto Version",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Science fiction"
+    ],
     "third_party_skus": []
   },
   {
@@ -869040,5 +869138,30 @@
         "id": "873270"
       }
     ]
+  },
+  {
+    "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [
+            35
+          ],
+          "rating": 1
+        }
+      }
+    },
+    "cover_image_hash": "acb8b01432a51770648c55b3074e811e",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "1eb1040ac71fd704aee27629333ae78e",
+    "id": "1588407147669225596",
+    "name": "Mystery Avatar Tiles",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
   }
 ]

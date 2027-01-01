@@ -556058,7 +556058,7 @@
   },
   {
     "id": "1585147302098509875",
-    "name": "Dan Dan the Tier List Together!",
+    "name": "DAN DAN THE TIER LIST TOGETHER!",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -558285,7 +558285,12 @@
     "name": "Cousin's Playtime",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4293020"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -558296,7 +558301,12 @@
     "name": "Dragon Up! Together",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4772980"
+      }
+    ],
     "id_igdb": "427374",
     "cover": "codzg0",
     "artwork": [
@@ -558310,7 +558320,12 @@
     "name": "Slavs: Tribes at War",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5317860"
+      }
+    ],
     "id_igdb": "424333",
     "cover": "cod68m",
     "artwork": [
@@ -558323,7 +558338,12 @@
     "name": "Tiny Standup",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5481150"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -558347,7 +558367,12 @@
     "name": "Kicked Out",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5599050"
+      }
+    ],
     "id_igdb": "230417",
     "cover": "co5yw6",
     "artwork": null,
@@ -558358,7 +558383,12 @@
     "name": "Too Deep, Too Greedily",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5437400"
+      }
+    ],
     "id_igdb": "438800",
     "cover": "coe2ag",
     "artwork": null,
@@ -558369,7 +558399,12 @@
     "name": "Plastic Ocean",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5699290"
+      }
+    ],
     "id_igdb": null,
     "cover": null,
     "artwork": null,
@@ -558423,7 +558458,7 @@
   },
   {
     "id": "1588045560034754631",
-    "name": "Medarot Classics Plus: Kabuto Version",
+    "name": "Medarot Classics Plus Kabuto Version",
     "aliases": [],
     "executables": [],
     "third_party_skus": [],
@@ -558431,5 +558466,16 @@
     "cover": "co4uf2",
     "artwork": null,
     "url": "medarot-classics-plus-kabuto-version"
+  },
+  {
+    "id": "1588407147669225596",
+    "name": "Mystery Avatar Tiles",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
   }
 ]
