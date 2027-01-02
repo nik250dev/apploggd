@@ -319991,7 +319991,7 @@
   },
   {
     "id": "1439431303278760017",
-    "name": "PAW Patrol Mighty Pups: Save Adventure Bay!",
+    "name": "Paw Patrol Mighty Pups: Save Adventure Bay!",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -507847,6 +507847,10 @@
       {
         "distributor": "steam",
         "id": "4656000"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P80X661L0QT"
       }
     ],
     "id_igdb": "404342",
@@ -555872,7 +555876,7 @@
   },
   {
     "id": "1585146786496909432",
-    "name": "DMTG",
+    "name": "Dark Machine: The Game",
     "aliases": [],
     "executables": [],
     "third_party_skus": [
@@ -558354,7 +558358,12 @@
     "name": "Semaphore",
     "aliases": [],
     "executables": [],
-    "third_party_skus": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5615210"
+      }
+    ],
     "id_igdb": "437057",
     "cover": "coe2xw",
     "artwork": [
@@ -558470,6 +558479,176 @@
   {
     "id": "1588407147669225596",
     "name": "Mystery Avatar Tiles",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1588769265866248272",
+    "name": "100 Cats Lost in Russia Find & Color",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3911720"
+      }
+    ],
+    "id_igdb": "433571",
+    "cover": "codvvs",
+    "artwork": [
+      "ar76dv"
+    ],
+    "url": "100-cats-lost-in-russia-find-and-color"
+  },
+  {
+    "id": "1588769344156991602",
+    "name": "Moon Runner",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "1755240"
+      }
+    ],
+    "id_igdb": "199125",
+    "cover": "co5yg4",
+    "artwork": [
+      "ar1ltf"
+    ],
+    "url": "moon-runner"
+  },
+  {
+    "id": "1588769398641135676",
+    "name": "RadCity",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4181440"
+      }
+    ],
+    "id_igdb": "381608",
+    "cover": "cob1ju",
+    "artwork": [
+      "ar76jm",
+      "ar76jl",
+      "ar76jk"
+    ],
+    "url": "radcity"
+  },
+  {
+    "id": "1588769519906725919",
+    "name": "Find The Needle Together",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5439110"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1588769541528490105",
+    "name": "Idle War Legion: WW2",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5480090"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1588769574642384927",
+    "name": "1,000,000 Zombies",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5673600"
+      }
+    ],
+    "id_igdb": "433733",
+    "cover": "codw6d",
+    "artwork": [
+      "ar7ast"
+    ],
+    "url": "1000-000-zombies"
+  },
+  {
+    "id": "1588769585044398241",
+    "name": "Auto Supply Simulator",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5735060"
+      }
+    ],
+    "id_igdb": "433396",
+    "cover": "codvis",
+    "artwork": [
+      "ar766d"
+    ],
+    "url": "auto-supply-simulator"
+  },
+  {
+    "id": "1588769608637222933",
+    "name": "FOB Thunder",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2287400"
+      }
+    ],
+    "id_igdb": "440061",
+    "cover": "coe3yj",
+    "artwork": [
+      "ar7egi",
+      "ar7egh"
+    ],
+    "url": "fob-thunder"
+  },
+  {
+    "id": "1588769654032048218",
+    "name": "TBC: Task Bar Chronicle",
+    "aliases": [],
+    "executables": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4948810"
+      }
+    ],
+    "id_igdb": null,
+    "cover": null,
+    "artwork": null,
+    "url": null
+  },
+  {
+    "id": "1588769686693224602",
+    "name": "The Last Elevator",
     "aliases": [],
     "executables": [],
     "third_party_skus": [],

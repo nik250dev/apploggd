@@ -223697,9 +223697,9 @@
         "esrb": {
           "descriptors": [
             1,
-            30,
+            6,
             38,
-            6
+            30
           ],
           "rating": 2
         }
@@ -483859,7 +483859,7 @@
     "hook": true,
     "icon_hash": "121dd7f9061de7dcde0484f130e73d09",
     "id": "1439431303278760017",
-    "name": "PAW Patrol Mighty Pups: Save Adventure Bay!",
+    "name": "Paw Patrol Mighty Pups: Save Adventure Bay!",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
@@ -652132,7 +652132,9 @@
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Educational"
+    ],
     "third_party_skus": []
   },
   {
@@ -801231,7 +801233,9 @@
     "content_classification": {
       "agency_ratings": {
         "esrb": {
-          "descriptors": [],
+          "descriptors": [
+            9
+          ],
           "rating": 1
         },
         "pegi": {
@@ -801255,6 +801259,10 @@
       {
         "distributor": "steam",
         "id": "4656000"
+      },
+      {
+        "distributor": "xbox",
+        "id": "9P80X661L0QT"
       }
     ]
   },
@@ -865840,12 +865848,14 @@
     "hook": true,
     "icon_hash": "76cb5ff355c2b405dc99c7113aa6f50a",
     "id": "1585146786496909432",
-    "name": "DMTG",
+    "name": "Dark Machine: The Game",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
+    "themes": [
+      "Action"
+    ],
     "third_party_skus": [
       {
         "distributor": "steam",
@@ -868641,18 +868651,26 @@
   },
   {
     "aliases": [],
-    "cover_image_hash": null,
+    "cover_image_hash": "c097007e2393a9114ec78bfd582697cd",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "b104a16de84d63f1ceb5f510a83d03c9",
     "id": "1588045233919099072",
     "name": "Semaphore",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
     "overlay_warn": false,
-    "themes": [],
-    "third_party_skus": []
+    "themes": [
+      "Horror",
+      "Mystery"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5615210"
+      }
+    ]
   },
   {
     "aliases": [],
@@ -869067,7 +869085,7 @@
     "cover_image_hash": "76c8fca2daf7b6ac8868f413f94b06c9",
     "executables": [],
     "hook": true,
-    "icon_hash": null,
+    "icon_hash": "47772a2f9c9d32697fdb2d3ecf7c925c",
     "id": "1588045535447617576",
     "name": "Hero Making Tycoon",
     "overlay": false,
@@ -869157,6 +869175,220 @@
     "icon_hash": "1eb1040ac71fd704aee27629333ae78e",
     "id": "1588407147669225596",
     "name": "Mystery Avatar Tiles",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": []
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "6b0de412fd7d3fade3b7484142762ed2",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "dd47c7531428a012dd752f640f1328e0",
+    "id": "1588769265866248272",
+    "name": "100 Cats Lost in Russia Find & Color",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "3911720"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "55aeb27fd9d5515e69bc1a61216af42d",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "2bc941672ad32e3d6b93ac935bd8ead9",
+    "id": "1588769344156991602",
+    "name": "Moon Runner",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Action"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "1755240"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "ca2273833fe2d8ddc890e290c7a00b69",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "42547b4ed1bad6302df8cddec7534e9f",
+    "id": "1588769398641135676",
+    "name": "RadCity",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Science fiction"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4181440"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "7f3a299342940e6a9801353f0d9ce96b",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "4f811b4cce53b53a092e6f197d895a5a",
+    "id": "1588769519906725919",
+    "name": "Find The Needle Together",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5439110"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "155a3812a1ce28c7e09f1636794deb3f",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "cafb473155d361f08a69ea84213990cb",
+    "id": "1588769541528490105",
+    "name": "Idle War Legion: WW2",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5480090"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "9f61f78e615bc4b2024722dda1d27f40",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "1074e458547e4ea1190a310473deb2d1",
+    "id": "1588769574642384927",
+    "name": "1,000,000 Zombies",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Action",
+      "Science fiction"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5673600"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "d769390497e1eef13aebb2167082f97e",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "c1f2614c8b8f51af9d17eb0b4c3c9b29",
+    "id": "1588769585044398241",
+    "name": "Auto Supply Simulator",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [
+      "Business"
+    ],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "5735060"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "7509752c2da9d3625899edb70594193c",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "91305d15aff8c4d05c8eb9db64236a7d",
+    "id": "1588769608637222933",
+    "name": "FOB Thunder",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "2287400"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "cover_image_hash": "fc678f65db4618fd9ae52b0e6133f05c",
+    "executables": [],
+    "hook": true,
+    "icon_hash": "fb6a3c079f13e0bfaa03c5f3a1d4a2ef",
+    "id": "1588769654032048218",
+    "name": "TBC: Task Bar Chronicle",
+    "overlay": false,
+    "overlay_compatibility_hook": false,
+    "overlay_methods": null,
+    "overlay_warn": false,
+    "themes": [],
+    "third_party_skus": [
+      {
+        "distributor": "steam",
+        "id": "4948810"
+      }
+    ]
+  },
+  {
+    "aliases": [],
+    "content_classification": {
+      "agency_ratings": {
+        "esrb": {
+          "descriptors": [
+            29
+          ],
+          "rating": 3
+        }
+      }
+    },
+    "cover_image_hash": null,
+    "executables": [],
+    "hook": true,
+    "icon_hash": null,
+    "id": "1588769686693224602",
+    "name": "The Last Elevator",
     "overlay": false,
     "overlay_compatibility_hook": false,
     "overlay_methods": null,
